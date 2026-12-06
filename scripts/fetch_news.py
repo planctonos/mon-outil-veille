@@ -1,11 +1,20 @@
 import os
+import re
+import html
 import json
 import time
+import asyncio
 from datetime import datetime, timezone, timedelta
+import requests
 import feedparser
+from bs4 import BeautifulSoup
 from google import genai
+from twikit import Client as TwikitClient
 
-# 1. Configuration des sources par thème
+# ==========================================
+# CONFIGURATION DES SOURCES
+# ==========================================
+
 SOURCES = {
     "Crypto": [
         {"name": "Journal du Coin", "url": "https://journalducoin.com/feed/"},
@@ -31,27 +40,145 @@ SOURCES = {
     ]
 }
 
-# Mots-clés à exclure automatiquement (anti-bruit)
+# Comptes X ciblés pour la rubrique MultiversX
+X_ACCOUNTS_MULTIVERSX = ["MultiversX", "beniaminmincu"]
+
+# Mots-clés ignorés automatiquement
 BLACKLIST = ["price prediction", "prédiction de prix", "x100", "sponsored", "sponsorisé"]
 
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"
+}
+
+# ==========================================
+# UTILITAIRES DE NETTOYAGE ET FILTRAGE
+# ==========================================
+
+def clean_html(raw_text):
+    """Supprime les balises HTML et normalise les espaces."""
+    if not raw_text:
+        return ""
+    no_tags = re.sub(r"<[^>]+>", " ", raw_text)
+    return re.sub(r"\s+", " ", html.unescape(no_tags)).strip()
+
 def is_recent(entry, hours=36):
-    """Vérifie si l'article a été publié dans les dernières X heures."""
+    """Vérifie si une entrée RSS date de moins de X heures."""
     published = entry.get("published_parsed") or entry.get("updated_parsed")
     if not published:
-        return True  # Conserve par défaut si pas de date
+        return True
     pub_dt = datetime.fromtimestamp(time.mktime(published), tz=timezone.utc)
     return (datetime.now(timezone.utc) - pub_dt) <= timedelta(hours=hours)
+
+def is_tweet_recent(created_at_str, hours=48):
+    """Vérifie la fraîcheur d'un tweet (format Twitter : 'Wed Oct 10 20:19:24 +0000 2026')."""
+    if not created_at_str:
+        return True
+    try:
+        dt = datetime.strptime(created_at_str, "%a %b %d %H:%M:%S %z %Y")
+        return (datetime.now(timezone.utc) - dt) <= timedelta(hours=hours)
+    except Exception:
+        return True
+
+# ==========================================
+# COLLECTE X (TWIKIT + SECOURS RECHERCHE)
+# ==========================================
+
+async def fetch_x_via_twikit(usernames):
+    """Récupère les posts via Twikit avec les cookies de session."""
+    auth_token = os.environ.get("X_AUTH_TOKEN")
+    ct0 = os.environ.get("X_CT0")
+    if not auth_token or not ct0:
+        print("Secrets X_AUTH_TOKEN / X_CT0 absents : passage en mode secours.")
+        return []
+
+    client = TwikitClient("fr-FR")
+    client.set_cookies({"auth_token": auth_token, "ct0": ct0})
+    posts = []
+
+    for username in usernames:
+        try:
+            user = await client.get_user_by_screen_name(username)
+            tweets = await user.get_tweets("Tweets", count=8)
+            for tweet in tweets:
+                # Ignore les retweets purs pour ne garder que les annonces directes
+                if getattr(tweet, "retweeted_tweet", None):
+                    continue
+                if not is_tweet_recent(getattr(tweet, "created_at", ""), hours=48):
+                    continue
+
+                clean_text = re.sub(r"\s+", " ", tweet.text).strip()
+                posts.append({
+                    "source": f"X @{username}",
+                    "title": clean_text[:220] + ("..." if len(clean_text) > 220 else ""),
+                    "link": f"https://x.com/{username}/status/{tweet.id}",
+                    "snippet": clean_text[:300],
+                    "date": getattr(tweet, "created_at", "")
+                })
+            print(f"OK via Twikit pour @{username} ({len(posts)} posts cumulés)")
+            await asyncio.sleep(3)  # Pause de courtoisie anti-détection
+        except Exception as e:
+            print(f"Erreur Twikit sur @{username} : {e}")
+
+    return posts
+
+def fetch_x_fallback_search(usernames):
+    """Secours automatique via flux RSS de recherche indexée si Twikit échoue."""
+    posts = []
+    seen_links = set()
+
+    for username in usernames:
+        search_urls = [
+            f"https://www.bing.com/search?q=site%3Ax.com%2F{username}%2Fstatus&format=rss",
+            f"https://news.google.com/rss/search?q=site:x.com/{username}&hl=en-US&gl=US&ceid=US:en"
+        ]
+        for url in search_urls:
+            try:
+                res = requests.get(url, headers=HEADERS, timeout=15)
+                parsed = feedparser.parse(res.content)
+                for entry in parsed.entries[:5]:
+                    title = clean_html(entry.get("title", ""))
+                    title = re.sub(r"\s+(/ X|on X|sur X).*$", "", title).strip()
+                    link = entry.get("link", "").strip()
+                    if title and link and link not in seen_links:
+                        seen_links.add(link)
+                        posts.append({
+                            "source": f"X @{username} (Index)",
+                            "title": title[:220] + ("..." if len(title) > 220 else ""),
+                            "link": link,
+                            "snippet": clean_html(entry.get("summary", ""))[:300],
+                            "date": entry.get("published", "")
+                        })
+                if any(p["source"].startswith(f"X @{username}") for p in posts):
+                    break
+            except Exception as e:
+                print(f"Erreur secours recherche pour @{username} : {e}")
+
+    return posts
+
+def get_multiversx_x_posts():
+    """Orchestre la récupération X : Twikit en priorité, recherche indexée en repli."""
+    posts = asyncio.run(fetch_x_via_twikit(X_ACCOUNTS_MULTIVERSX))
+    if not posts:
+        print("Bascule sur le secours de recherche indexée pour X...")
+        posts = fetch_x_fallback_search(X_ACCOUNTS_MULTIVERSX)
+    return posts
+
+# ==========================================
+# COLLECTE RSS CLASSIQUE
+# ==========================================
 
 def fetch_category_articles(feeds):
     articles = []
     seen_titles = set()
     for feed_info in feeds:
         try:
-            parsed = feedparser.parse(feed_info["url"])
+            res = requests.get(feed_info["url"], headers=HEADERS, timeout=15)
+            parsed = feedparser.parse(res.content)
             for entry in parsed.entries[:15]:
-                title = entry.get("title", "").strip()
+                title = clean_html(entry.get("title", ""))
                 link = entry.get("link", "").strip()
-                summary = entry.get("summary", entry.get("description", ""))[:300]
+                summary = clean_html(entry.get("summary", entry.get("description", "")))[:300]
 
                 if not title or title.lower() in seen_titles:
                     continue
@@ -61,17 +188,20 @@ def fetch_category_articles(feeds):
                     continue
 
                 seen_titles.add(title.lower())
-                published_str = entry.get("published", entry.get("updated", ""))
                 articles.append({
                     "source": feed_info["name"],
                     "title": title,
                     "link": link,
                     "snippet": summary,
-                    "date": published_str
+                    "date": entry.get("published", entry.get("updated", ""))
                 })
         except Exception as e:
-            print(f"Erreur sur {feed_info['name']}: {e}")
-    return articles[:20]  # Limite aux 20 plus pertinents par thème
+            print(f"Erreur RSS sur {feed_info['name']} : {e}")
+    return articles
+
+# ==========================================
+# SYNTHÈSE IA GEMINI
+# ==========================================
 
 def generate_ai_summary(client, category, articles):
     if not articles:
@@ -79,7 +209,7 @@ def generate_ai_summary(client, category, articles):
     
     articles_text = "\n".join([f"- [{a['source']}] {a['title']}" for a in articles])
     prompt = (
-        f"Tu es un analyste de veille concis et objectif. Voici les titres récents pour la rubrique '{category}' :\n"
+        f"Tu es un analyste de veille concis et objectif. Voici les titres et posts récents pour la rubrique '{category}' :\n"
         f"{articles_text}\n\n"
         "Rédige en français une synthèse claire en 3 à 4 points clés maximum (puces courtes) "
         "qui résume l'essentiel à retenir aujourd'hui. Va droit au but, sans formule d'introduction."
@@ -93,6 +223,10 @@ def generate_ai_summary(client, category, articles):
     except Exception as e:
         return f"Synthèse IA indisponible ({e})."
 
+# ==========================================
+# POINT D'ENTRÉE PRINCIPAL
+# ==========================================
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key) if api_key else None
@@ -103,9 +237,16 @@ def main():
     }
 
     for category, feeds in SOURCES.items():
-        print(f"Collecte : {category}...")
+        print(f"--- Collecte : {category} ---")
         articles = fetch_category_articles(feeds)
-        ai_summary = generate_ai_summary(client, category, articles) if client else "Clé API manquante."
+
+        if category == "MultiversX":
+            x_posts = get_multiversx_x_posts()
+            articles = x_posts + articles
+
+        articles = articles[:25]
+        ai_summary = generate_ai_summary(client, category, articles) if client else "Clé API Gemini manquante."
+        
         output["categories"][category] = {
             "summary": ai_summary,
             "articles": articles
