@@ -194,7 +194,6 @@ def fetch_category_articles(feeds):
             res = requests.get(feed_info["url"], headers=HEADERS, timeout=15)
             parsed = feedparser.parse(res.content)
             for entry in parsed.entries[:15]:
-                # Arrêt dès que le quota pour cette source est atteint
                 if feed_count >= MAX_PER_FEED:
                     break
 
@@ -226,28 +225,70 @@ def fetch_category_articles(feeds):
     return articles
 
 # ==========================================
-# SYNTHÈSE IA GEMINI
+# TRI ÉDITORIAL & SYNTHÈSE IA GEMINI
 # ==========================================
 
-def generate_ai_summary(client, category, articles):
+def analyze_and_rank_articles(client, category, articles):
+    """Trie les articles du plus important au moins important et génère la synthèse via Gemini."""
     if not articles:
-        return "Aucune actualité majeure détectée sur les dernières 36 heures."
-    
-    articles_text = "\n".join([f"- [{a['source']}] {a['title']}" for a in articles])
+        return "Aucune actualité majeure détectée sur les dernières 36 heures.", articles
+
+    if not client:
+        return "Clé API Gemini manquante.", articles
+
+    indexed_list = "\n".join([
+        f"[{i}] ({a['source']}) {a['title']}"
+        for i, a in enumerate(articles)
+    ])
+
+    criteria = {
+        "MultiversX": "Priorise les annonces techniques majeures (mises à jour protocole, hardforks, gouvernance, partenariats officiels) avant les discussions communautaires mineures.",
+        "Crypto": "Priorise l'actualité macroéconomique, la régulation, les failles de sécurité majeures et les mouvements institutionnels avant les faits divers.",
+        "France": "Priorise les décisions politiques, économiques et faits de société majeurs avant les faits divers locaux.",
+        "International": "Priorise les événements géopolitiques, diplomatiques et économiques mondiaux majeurs."
+    }.get(category, "Priorise les informations les plus structurantes et impactantes.")
+
     prompt = (
-        f"Tu es un analyste de veille concis et objectif. Voici les titres et posts récents pour la rubrique '{category}' :\n"
-        f"{articles_text}\n\n"
-        "Rédige en français une synthèse claire en 3 à 4 points clés maximum (puces courtes) "
-        "qui résume l'essentiel à retenir aujourd'hui. Va droit au but, sans formule d'introduction."
+        f"Tu es un rédacteur en chef exigeant. Voici {len(articles)} articles/posts récents pour la rubrique '{category}' :\n\n"
+        f"{indexed_list}\n\n"
+        f"Consigne de tri : {criteria}\n\n"
+        "Tâche :\n"
+        f"1. Classe TOUS les index de 0 à {len(articles) - 1} du plus important au moins important.\n"
+        "2. Rédige en français une synthèse claire en 3 à 4 puces courtes résumant l'essentiel à retenir aujourd'hui (sans formule d'introduction).\n\n"
+        "Réponds UNIQUEMENT au format JSON strict suivant :\n"
+        '{"ordered_indices": [2, 0, 1], "summary": "- Point 1\\n- Point 2"}'
     )
+
     try:
         response = client.models.generate_content(
             model="gemini-3.5-flash-lite",
-            contents=prompt
+            contents=prompt,
+            config={
+                "response_mime_type": "application/json"
+            }
         )
-        return response.text.strip()
+        result = json.loads(response.text.strip())
+        ordered_indices = result.get("ordered_indices", [])
+        summary = result.get("summary", "").strip()
+
+        # Reconstruction sécurisée de la liste triée (sans perte ni doublon)
+        sorted_articles = []
+        seen = set()
+        for idx in ordered_indices:
+            if isinstance(idx, int) and 0 <= idx < len(articles) and idx not in seen:
+                sorted_articles.append(articles[idx])
+                seen.add(idx)
+
+        # Complète à la fin avec les éventuels articles omis par l'IA
+        for i, article in enumerate(articles):
+            if i not in seen:
+                sorted_articles.append(article)
+
+        return summary or "Synthèse indisponible.", sorted_articles
+
     except Exception as e:
-        return f"Synthèse IA indisponible ({e})."
+        print(f"Erreur tri/synthèse Gemini sur {category} : {e}")
+        return f"Synthèse IA indisponible ({e}).", articles
 
 # ==========================================
 # POINT D'ENTRÉE PRINCIPAL
@@ -271,11 +312,11 @@ def main():
             articles = x_posts + articles
 
         articles = articles[:MAX_TOTAL_CATEGORY]
-        ai_summary = generate_ai_summary(client, category, articles) if client else "Clé API Gemini manquante."
+        ai_summary, sorted_articles = analyze_and_rank_articles(client, category, articles)
         
         output["categories"][category] = {
             "summary": ai_summary,
-            "articles": articles
+            "articles": sorted_articles
         }
 
     with open("news.json", "w", encoding="utf-8") as f:
