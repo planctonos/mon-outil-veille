@@ -12,8 +12,12 @@ from google import genai
 from twikit import Client as TwikitClient
 
 # ==========================================
-# CONFIGURATION DES SOURCES
+# CONFIGURATION DES SOURCES & QUOTAS
 # ==========================================
+
+MAX_PER_FEED = 5          # Maximum d'articles conservés par source RSS
+MAX_PER_X_ACCOUNT = 5     # Maximum de posts conservés par compte X
+MAX_TOTAL_CATEGORY = 25   # Plafond global par onglet
 
 SOURCES = {
     "Crypto": [
@@ -87,7 +91,7 @@ def is_tweet_recent(created_at_str, hours=48):
 # ==========================================
 
 async def fetch_x_via_twikit(usernames):
-    """Récupère les posts via Twikit avec les cookies de session."""
+    """Récupère les posts via Twikit avec un plafond par compte."""
     auth_token = os.environ.get("X_AUTH_TOKEN")
     ct0 = os.environ.get("X_CT0")
     if not auth_token or not ct0:
@@ -99,11 +103,13 @@ async def fetch_x_via_twikit(usernames):
     posts = []
 
     for username in usernames:
+        account_count = 0
         try:
             user = await client.get_user_by_screen_name(username)
-            tweets = await user.get_tweets("Tweets", count=8)
+            tweets = await user.get_tweets("Tweets", count=10)
             for tweet in tweets:
-                # Ignore les retweets purs pour ne garder que les analyses/annonces directes
+                if account_count >= MAX_PER_X_ACCOUNT:
+                    break
                 if getattr(tweet, "retweeted_tweet", None):
                     continue
                 if not is_tweet_recent(getattr(tweet, "created_at", ""), hours=48):
@@ -117,8 +123,10 @@ async def fetch_x_via_twikit(usernames):
                     "snippet": clean_text[:300],
                     "date": getattr(tweet, "created_at", "")
                 })
-            print(f"OK via Twikit pour @{username} ({len(posts)} posts cumulés)")
-            await asyncio.sleep(3)  # Pause de courtoisie anti-détection
+                account_count += 1
+
+            print(f"OK via Twikit pour @{username} ({account_count} posts retenus)")
+            await asyncio.sleep(3)
         except Exception as e:
             print(f"Erreur Twikit sur @{username} : {e}")
 
@@ -130,6 +138,7 @@ def fetch_x_fallback_search(usernames):
     seen_links = set()
 
     for username in usernames:
+        account_count = 0
         search_urls = [
             f"https://www.bing.com/search?q=site%3Ax.com%2F{username}%2Fstatus&format=rss",
             f"https://news.google.com/rss/search?q=site:x.com/{username}&hl=en-US&gl=US&ceid=US:en"
@@ -138,7 +147,9 @@ def fetch_x_fallback_search(usernames):
             try:
                 res = requests.get(url, headers=HEADERS, timeout=15)
                 parsed = feedparser.parse(res.content)
-                for entry in parsed.entries[:5]:
+                for entry in parsed.entries:
+                    if account_count >= MAX_PER_X_ACCOUNT:
+                        break
                     title = clean_html(entry.get("title", ""))
                     title = re.sub(r"\s+(/ X|on X|sur X).*$", "", title).strip()
                     link = entry.get("link", "").strip()
@@ -151,7 +162,8 @@ def fetch_x_fallback_search(usernames):
                             "snippet": clean_html(entry.get("summary", ""))[:300],
                             "date": entry.get("published", "")
                         })
-                if any(p["source"].startswith(f"X @{username}") for p in posts):
+                        account_count += 1
+                if account_count > 0:
                     break
             except Exception as e:
                 print(f"Erreur secours recherche pour @{username} : {e}")
@@ -169,17 +181,23 @@ def get_x_posts(usernames):
     return posts
 
 # ==========================================
-# COLLECTE RSS CLASSIQUE
+# COLLECTE RSS CLASSIQUE (AVEC QUOTA PAR SOURCE)
 # ==========================================
 
 def fetch_category_articles(feeds):
     articles = []
     seen_titles = set()
+
     for feed_info in feeds:
+        feed_count = 0
         try:
             res = requests.get(feed_info["url"], headers=HEADERS, timeout=15)
             parsed = feedparser.parse(res.content)
             for entry in parsed.entries[:15]:
+                # Arrêt dès que le quota pour cette source est atteint
+                if feed_count >= MAX_PER_FEED:
+                    break
+
                 title = clean_html(entry.get("title", ""))
                 link = entry.get("link", "").strip()
                 summary = clean_html(entry.get("summary", entry.get("description", "")))[:300]
@@ -199,8 +217,12 @@ def fetch_category_articles(feeds):
                     "snippet": summary,
                     "date": entry.get("published", entry.get("updated", ""))
                 })
+                feed_count += 1
+
+            print(f"  -> {feed_info['name']} : {feed_count} article(s)")
         except Exception as e:
             print(f"Erreur RSS sur {feed_info['name']} : {e}")
+
     return articles
 
 # ==========================================
@@ -248,7 +270,7 @@ def main():
             x_posts = get_x_posts(X_ACCOUNTS[category])
             articles = x_posts + articles
 
-        articles = articles[:25]
+        articles = articles[:MAX_TOTAL_CATEGORY]
         ai_summary = generate_ai_summary(client, category, articles) if client else "Clé API Gemini manquante."
         
         output["categories"][category] = {
