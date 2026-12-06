@@ -26,8 +26,10 @@ jobs:
       - name: Exécution du script de collecte et résumé IA
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+          X_CT0: ${{ secrets.X_CT0 }}
         run: python scripts/fetch_news.py
-
+      
       - name: Sauvegarde de news.json sur le dépôt
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
