@@ -1,8 +1,8 @@
 {
-  "updated_at": "06/12/2026 à 21:34 UTC",
+  "updated_at": "06/12/2026 à 21:38 UTC",
   "categories": {
     "Crypto": {
-      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "summary": "* **Chute brutale des marchés et tensions sur les liquidités :** Le Bitcoin est brièvement tombé sous les 44 000 dollars, entraînant des sorties massives sur les ETF spot et une volatilité extrême (« peak fear »), tandis que l'Iran restreint les retraits sur plusieurs plateformes.\n* **Alerte majeure sur la cryptographie :** Une annonce conjointe d'OpenAI et Anthropic concernant des vulnérabilités dans le chiffrement Internet a provoqué des craintes (rapidement nuancées), amplifiées par des inquiétudes similaires de Vitalik Buterin et de la Fondation Ethereum sur la sécurité des validateurs.\n* **Débat autour de Satoshi Nakamoto et de la gouvernance :** Les déclarations de Michael Sur les BTC de Satoshi et les rumeurs sur un mouvement de ces fonds ont agité la communauté et relancé le débat sur la résistance du Bitcoin face aux menaces quantiques.\n* **Actualité réglementaire et judiciaire :** Le site Brixhub est visé par la justice pour des affaires de « cryptorapts », le FinCEN américain reporte des sanctions contre l'exchange MEXC, et le rachat du *Journal du Coin* par des promoteurs de casinos et memecoins fait polémique.",
       "articles": [
         {
           "source": "Journal du Coin",
@@ -151,7 +151,7 @@
       "articles": []
     },
     "France": {
-      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "summary": "* **Politique nationale :** Démarrage de campagne pour Raphaël Glucksmann à Paris et percée de David Lisnard dans les sondages pour la présidentielle 2027, tandis que le socle électoral de Marine Le Pen montre des signes d'érosion.\n* **Relations internationales & UE :** Marine Le Pen rencontre Giorgia Meloni à Rome pour sceller une alliance souverainiste européenne avec l'Italie et l'Espagne.\n* **Justice et Affaires :** Renvoi de Vincent Bolloré devant le tribunal correctionnel pour « corruption d'agent public étranger » au Togo.",
       "articles": [
         {
           "source": "Le Monde",
@@ -296,7 +296,7 @@
       ]
     },
     "International": {
-      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "summary": "* **Crise politique en Israël :** Annonce historique de Gadi Eisenkot, qui se dit en mesure de former un gouvernement, sur fond de confirmation par Israël de la mort de Nafez Sabih, chef militaire du Hamas à Gaza.\n* **Vie politique internationale et nationale :** Le président gambien Adama Barrow rempile pour un troisième mandat, tandis qu'en France, la campagne électorale mobilise les camps politiques (meetings de Fabien Roussel et Raphaël Glucksmann).\n* **Géopolitique et influences :** L'expansion de l'Église orthodoxe au Kenya est identifiée comme une stratégie d'influence russe.\n* **Technologie, climat et société :** Meta a supprimé 1,5 million de comptes de mineurs en Australie, un rapport alerte sur de futurs records liés à la crise climatique en 2026, et le polyester dépasse désormais le coton sur le plan textile.",
       "articles": [
         {
           "source": "Courrier International",
