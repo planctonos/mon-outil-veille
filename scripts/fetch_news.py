@@ -40,8 +40,10 @@ SOURCES = {
     ]
 }
 
-# Comptes X ciblés pour la rubrique MultiversX
-X_ACCOUNTS_MULTIVERSX = ["MultiversX", "beniaminmincu"]
+# Comptes X ciblés par rubrique
+X_ACCOUNTS = {
+    "MultiversX": ["MultiversX", "beniaminmincu", "BitcoinCouteau"]
+}
 
 # Mots-clés ignorés automatiquement
 BLACKLIST = ["price prediction", "prédiction de prix", "x100", "sponsored", "sponsorisé"]
@@ -101,7 +103,7 @@ async def fetch_x_via_twikit(usernames):
             user = await client.get_user_by_screen_name(username)
             tweets = await user.get_tweets("Tweets", count=8)
             for tweet in tweets:
-                # Ignore les retweets purs pour ne garder que les annonces directes
+                # Ignore les retweets purs pour ne garder que les analyses/annonces directes
                 if getattr(tweet, "retweeted_tweet", None):
                     continue
                 if not is_tweet_recent(getattr(tweet, "created_at", ""), hours=48):
@@ -156,12 +158,14 @@ def fetch_x_fallback_search(usernames):
 
     return posts
 
-def get_multiversx_x_posts():
+def get_x_posts(usernames):
     """Orchestre la récupération X : Twikit en priorité, recherche indexée en repli."""
-    posts = asyncio.run(fetch_x_via_twikit(X_ACCOUNTS_MULTIVERSX))
+    if not usernames:
+        return []
+    posts = asyncio.run(fetch_x_via_twikit(usernames))
     if not posts:
-        print("Bascule sur le secours de recherche indexée pour X...")
-        posts = fetch_x_fallback_search(X_ACCOUNTS_MULTIVERSX)
+        print(f"Bascule sur le secours de recherche indexée pour {usernames}...")
+        posts = fetch_x_fallback_search(usernames)
     return posts
 
 # ==========================================
@@ -240,8 +244,8 @@ def main():
         print(f"--- Collecte : {category} ---")
         articles = fetch_category_articles(feeds)
 
-        if category == "MultiversX":
-            x_posts = get_multiversx_x_posts()
+        if category in X_ACCOUNTS:
+            x_posts = get_x_posts(X_ACCOUNTS[category])
             articles = x_posts + articles
 
         articles = articles[:25]
