@@ -1,0 +1,36 @@
+name: Mise à jour quotidienne de la veille
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # Tous les jours à 06:00 UTC
+  workflow_dispatch:     # Permet aussi de lancer la mise à jour manuellement en 1 clic
+
+permissions:
+  contents: write
+
+jobs:
+  build-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupération du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installation des dépendances
+        run: pip install -r requirements.txt
+
+      - name: Exécution du script de collecte et résumé IA
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_news.py
+
+      - name: Sauvegarde de news.json sur le dépôt
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add news.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualisation quotidienne de la veille" && git push)
