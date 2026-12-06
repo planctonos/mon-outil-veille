@@ -1,1 +1,444 @@
-{}
+{
+  "updated_at": "06/12/2026 à 21:34 UTC",
+  "categories": {
+    "Crypto": {
+      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "articles": [
+        {
+          "source": "Journal du Coin",
+          "title": "Bitcoin sous les 50 000 dollars pour la première fois depuis 2024, puis sous 44 000 dans la nuit",
+          "link": "https://journalducoin.com/actualites/bitcoin-sous-50000-dollars-premiere-depuis-2024-nuit-44000/",
+          "snippet": "<p>Le seuil symbolique a cédé. Vendredi 4 décembre en fin de journée, le bitcoin est repassé sous les 50 000 dollars, ce qui ne s&#8217;était plus produit depuis août 2024. La baisse s&#8217;est prolongée pendant la nuit : samedi matin, la première des cryptomonnaies évoluait sous les 45 000 dollars",
+          "date": "Sat, 05 Dec 2026 11:30:00 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Gel des bitcoins de Satoshi : Saylor fait marche arrière ?",
+          "link": "https://cryptoast.fr/bitcoin-quantique-michael-saylor-gel-btc-perdus/",
+          "snippet": "<p>Deux jours après avoir estimé qu’une mise à jour de Bitcoin devrait maintenir les BTC perdus hors de circulation, Michael Saylor a précisé sa position. Le président exécutif de Strategy soutient la recherche de solutions post-quantiques, mais dit n’appuyer pour l’heure aucune proposition de modif",
+          "date": "Sun, 06 Dec 2026 20:26:09 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "OpenAI et Anthropic ont-ils révélé un secret de la NSA sur le trafic Internet chiffré ?",
+          "link": "https://cryptoast.fr/openai-anthropic-nsa-secret-trafic-internet-chiffre/",
+          "snippet": "<p>La NSA serait-elle capable de déchiffrer une partie du trafic Internet depuis 2015 ? Le communiqué d’OpenAI et d’Anthropic, suivi de près par l’annonce de Google Chrome sur les certificats P-256, nourrit cette théorie. Les deux laboratoires ont bien découvert des faiblesses cryptographiques préex",
+          "date": "Sun, 06 Dec 2026 17:39:55 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Alerte de la NSA : ce que révèle le nouveau communiqué d’OpenAI et Anthropic",
+          "link": "https://cryptoast.fr/alerte-nsa-nouveau-communique-openai-anthropic-bitcoin/",
+          "snippet": "<p>Trois jours après l’alerte de la NSA qui a secoué le marché crypto, OpenAI et Anthropic confirment dans un communiqué commun avoir découvert séparément des faiblesses cryptographiques. Les deux entreprises écartent une menace immédiate pour le public et avancent leur migration post-quantique au p",
+          "date": "Sun, 06 Dec 2026 11:04:56 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Le site Brixhub, utilisé pour des cryptorapts, dans le viseur de la justice",
+          "link": "https://cryptoast.fr/brixhub-cryptorapts-trois-mises-en-examen/",
+          "snippet": "<p>La justice cherche à faire fermer Brixhub, un moteur de recherche qui revend des données personnelles volées et aurait servi à préparer des enlèvements liés aux cryptomonnaies. Trois hommes ont été mis en examen, dont un placé en détention provisoire.</p>\n<p>L’article <a href=\"https://cryptoast.f",
+          "date": "Sun, 06 Dec 2026 10:12:16 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "EXCLUSIF - Le Journal du Coin vendu, l’acheteur serait lié à Clickout, qui promeut casinos et memecoins",
+          "link": "https://cryptoast.fr/exclusif-le-journal-du-coin-vendu-lacheteur-serait-lie-a-clickout-qui-promeut-casinos-et-memecoins/",
+          "snippet": "<p>Le Journal du Coin, l’un des principaux médias crypto francophones, change de propriétaire. Plusieurs éléments relient désormais le site à Clickout Media, un groupe dont la stratégie d’acquisition de médias pour promouvoir des memecoins et des casinos en ligne fait l’objet de nombreuses critiques",
+          "date": "Sat, 05 Dec 2026 17:07:35 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Comment protéger Bitcoin contre la menace quantique ? Les pistes étudiées par les développeurs",
+          "link": "https://cryptoast.fr/comment-proteger-bitcoin-contre-la-menace-quantique-les-pistes-etudiees-par-les-developpeurs/",
+          "snippet": "<p>Après une alerte américaine sur les progrès de l’IA en cryptographie, neuf développeurs de Bitcoin visent fin janvier 2027 pour rédiger des propositions de protection post-quantique. Deux pistes sont déjà à l’étude : réduire l’exposition des clés publiques et changer la façon dont les transaction",
+          "date": "Sat, 05 Dec 2026 13:00:38 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Bitcoin : Saylor réclame le gel des BTC de Satoshi Nakamoto - Vers une nouvelle crise de gouvernance ?",
+          "link": "https://cryptoast.fr/bitcoin-saylor-reclame-gel-btc-satoshi-nakamoto-vers-nouvelle-crise-gouvernance/",
+          "snippet": "<p>Le fondateur de Strategy, Michael Saylor, estime que le risque quantique servira essentiellement à renforcer le Bitcoin et à augmenter la rareté des BTC. Une vision qui semble reposer sur la volonté de geler les avoirs de Satoshi Nakamoto, qui relance la perspective d’une possible crise de gouver",
+          "date": "Sat, 05 Dec 2026 12:00:42 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Les bitcoins de Satoshi Nakamoto ont-ils vraiment bougé ?",
+          "link": "https://cryptoast.fr/bitcoins-satoshi-nakamoto-ont-ils-bouge/",
+          "snippet": "<p>Satoshi Nakamoto a-t-il déplacé ses bitcoins ? Une transaction portant sur 50 BTC minés en 2009 a relancé les spéculations, après le transfert de 800 BTC restés intacts pendant près de 17 ans. Que révèle la blockchain sur l’origine de ces fonds ?</p>\n<p>L’article <a href=\"https://cryptoast.fr/bit",
+          "date": "Sat, 05 Dec 2026 11:31:33 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "ETF Bitcoin spot : plus de 1,25 milliard de dollars de sorties en deux jours",
+          "link": "https://cryptoast.fr/etf-bitcoin-spot-125-milliard-dollars-sorties/",
+          "snippet": "<p>Les ETF Bitcoin spot américains ont enregistré plus de 1,25 milliard de dollars de sorties nettes en deux séances. Vendredi, l’IBIT de BlackRock a concentré 528 millions de dollars de retraits, tandis que les ETF Ether ont enchaîné une 14e séance dans le rouge.</p>\n<p>L’article <a href=\"https://c",
+          "date": "Sat, 05 Dec 2026 11:00:48 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Bitcoin : qui a lancé cette rumeur P=BQP qui vient de faire trembler la crypto ?",
+          "link": "https://cryptoast.fr/bitcoin-qui-lance-rumeur-pbqp-vient-faire-trembler-crypto/",
+          "snippet": "<p>De récentes rumeurs laissent penser que des modèles d’IA avancés seraient capables de rivaliser avec l’informatique quantique, mettant possiblement en péril certaines règles cryptographiques actuelles. Qui est à l’origine de cette information douteuse, qui vient de projeter le Bitcoin sous les 45",
+          "date": "Sat, 05 Dec 2026 10:00:33 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+          "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+          "snippet": "",
+          "date": "Sun, 06 Dec 2026 19:30:00 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+          "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+          "snippet": "",
+          "date": "Sun, 06 Dec 2026 16:31:23 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+          "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "snippet": "",
+          "date": "Sat, 05 Dec 2026 17:56:00 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+          "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+          "snippet": "",
+          "date": "Sat, 05 Dec 2026 16:10:48 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+          "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+          "snippet": "",
+          "date": "Sat, 05 Dec 2026 14:28:51 +0000"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+          "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+          "snippet": "",
+          "date": "Sat, 05 Dec 2026 13:00:00 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+          "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+          "snippet": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+          "date": "Sun, 06 Dec 2026 20:13:40 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "snippet": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+          "date": "Sun, 06 Dec 2026 17:14:44 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "snippet": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+          "date": "Sat, 05 Dec 2026 21:31:28 +0000"
+        }
+      ]
+    },
+    "MultiversX": {
+      "summary": "Aucune actualité majeure détectée sur les dernières 36 heures.",
+      "articles": []
+    },
+    "France": {
+      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "articles": [
+        {
+          "source": "Le Monde",
+          "title": "Sondage présidentielle 2027 : David Lisnard confirme sa percée, le socle de Marine Le Pen s’effrite",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+          "snippet": "A moins de cinq mois du premier tour, notre deuxième enquête électorale illustre une nouvelle fois la domination de la candidate du RN et de Jean-Luc Mélenchon. La bataille est intense à droite et au centre pour tenter de casser ce duel, alors que les sondés sont toujours aussi préoccupés par leur p",
+          "date": "Sun, 06 Dec 2026 18:00:07 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+          "snippet": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendrait officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf années à ce poste depuis 1996.",
+          "date": "Sun, 06 Dec 2026 20:16:28 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+          "snippet": "Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une possible réorientation de l’Union européenne.",
+          "date": "Sun, 06 Dec 2026 20:24:33 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "« La Norvège a ouvert trop grand les portes » : en Arctique, les provocations russes dans l’archipel du Svalbard mettent à mal la politique à bas bruit d’Oslo",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/la-norvege-a-ouvert-trop-grand-les-portes-en-arctique-les-provocations-russes-dans-l-archipel-du-svalbard-mettent-a-mal-la-politique-a-bas-bruit-d-oslo_6818782_3210.html",
+          "snippet": "Un hélicoptère russe au ras des toits, une croix orthodoxe dressée, une radio clandestine : face à la présence croissante des Russes dans cette zone de l’extrême Nord, Oslo n’entend plus se laisser faire et réaffirme sa souveraineté. Quitte à bousculer la cohabitation singulière, vieille d’un siècle",
+          "date": "Sun, 06 Dec 2026 06:30:18 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+          "snippet": "La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de leurs ports principaux.",
+          "date": "Sun, 06 Dec 2026 17:00:06 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "« Créer de ses mains, c’est une forme de liberté » : ces diplômés qui ont tout quitté pour devenir ébéniste, pâtissier, coutelier ou maraîcher",
+          "link": "https://www.lemonde.fr/m-perso/article/2026/12/06/creer-de-ses-mains-c-est-une-forme-de-liberte-ces-diplomes-qui-ont-tout-quitte-pour-devenir-ebeniste-patissier-coutelier-ou-maraicher_6818831_4497916.html",
+          "snippet": "Passés par de grandes écoles, ex-cadres dirigeants, consultants en stratégie : ils avaient, en apparence, des salaires, des titres et des trajectoires enviables. Ils ont pourtant tout quitté pour reprendre à zéro, souvent en apprentissage, un métier manuel qu’ils n’imaginaient pas exercer un jour. D",
+          "date": "Sun, 06 Dec 2026 16:30:03 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Ce qu’il faut retenir de l’actualité du week-end des 5 et 6 décembre",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-decembre_6818853_4355770.html",
+          "snippet": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
+          "date": "Sun, 06 Dec 2026 19:36:55 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Qualifications pour l’Euro 2028 : les Bleus de Zinédine Zidane dans le groupe de la Pologne ou de l’Irlande",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/qualifications-pour-l-euro-2028-les-bleus-de-zinedine-zidane-dans-le-groupe-de-la-pologne-ou-de-l-irlande_6818852_3242.html",
+          "snippet": "En fonction de leur résultat face à l’Espagne, en quart de finale de la Ligue des nations, les Français affronteront la République tchèque, la Pologne et les îles Féroé, ou l’Irlande, la Macédoine du Nord et l’Arménie, après le tirage au sort effectué dimanche, à Belfast.",
+          "date": "Sun, 06 Dec 2026 19:30:16 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Guyane : la restitution des ancêtres kali’nas et arawaks « n’est pas la fin d’un long processus », mais le début d’un combat pour la reconnaissance des peuples autochtones",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/06/guyane-la-restitution-des-ancetres-kali-nas-et-arawaks-n-est-pas-la-fin-d-un-long-processus-mais-le-debut-d-un-combat-pour-la-reconnaissance-des-peuples-autochtones_6818838_823448.html",
+          "snippet": "Huit dépouilles d’Amérindiens ont été déclassées des collections du Musée de l’homme et rapatriées vendredi en Guyane pour y être inhumées traditionnellement. Pour les leaders autochtones, il s’agit d’une étape vers une reconnaissance politique plus large des droits de leur peuple.",
+          "date": "Sun, 06 Dec 2026 17:13:50 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+          "link": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
+          "snippet": "Le commandant en chef de l’armée ukrainienne a tenu dimanche une d’une conférence de presse. L’offensive russe dans l’est de l’Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs. Volodymyr Zelensky e",
+          "date": "Sun, 06 Dec 2026 20:10:32 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "« La FIFA n’existe pas pour servir son président », affirme Philippe Diallo, qui se pose comme l’anti-Infantino",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/la-fifa-n-existe-pas-pour-servir-son-president-affirme-philippe-diallo-qui-se-pose-comme-l-anti-infantino_6818854_3242.html",
+          "snippet": "Lors du premier discours officiel de sa candidature, dimanche, à Belfast (Royaume-Uni), le Français a fustigé la pratique du pouvoir de l’actuel président de l’instance mondiale, auquel il ambitionne de succéder, en mars 2027.",
+          "date": "Sun, 06 Dec 2026 19:47:25 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
+          "snippet": "Malgré des promesses non tenues sur la limitation des mandats, Adama Barrow s’impose face à une opposition fragmentée dans un contexte de préoccupations économiques et sociales persistantes.",
+          "date": "Sun, 06 Dec 2026 21:09:56 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
+          "snippet": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique.",
+          "date": "Sun, 06 Dec 2026 16:06:46 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "A Hongkong, le procès du meurtre de l’influenceuse Abby Choi Tin-fung fascine et horrifie la population",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/a-hongkong-le-proces-du-meurtre-de-l-influenceuse-abby-choi-tin-fung-fascine-et-horrifie-la-population_6818847_3210.html",
+          "snippet": "Après cinquante-deux jours d’audience, l’ex-mari, Alex Kwong, l’ex-beau-père, Kwong Kau, et l’ex-beau-frère, Anthony Kwong, de la mannequin ont été condamnés à la prison à perpétuité pour le meurtre et le démembrement de la jeune femme, vendredi 4 décembre, par la Haute Cour de Hongkong.",
+          "date": "Sun, 06 Dec 2026 18:24:33 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "En F1, le chambardement promis par la nouvelle réglementation de 2026 a bien eu lieu",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/en-f1-le-chambardement-promis-par-la-nouvelle-reglementation-de-2026-a-bien-eu-lieu_6818836_3242.html",
+          "snippet": "Cette saison, les monoplaces ont fait peau neuve. Allégées de 30 kilos, elles sont également plus courtes, plus fines et, surtout, équipées d’un moteur à 50 % électrique. A travers ces modifications, la Fédération internationale de l’automobile entendait favoriser le spectacle sur la piste.",
+          "date": "Sun, 06 Dec 2026 17:00:14 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+          "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campage, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour croire à une embellie dans les sondages.",
+          "date": "Sun, 06 Dec 2026 19:26:05 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+          "link": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La candidate du RN à la présidentielle dit voir dans l'UE une \"organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance\".",
+          "date": "Sun, 06 Dec 2026 17:39:53 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+          "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+          "snippet": "L'ancien général dispose d'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l'Assemblée israélienne. S'il l'obtient, il deviendra le quinzième premier ministre de l'Etat d'Israël et succédera à Benyamin Nétanyahou, en poste depuis décembre 2022.",
+          "date": "Sun, 06 Dec 2026 21:11:29 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+          "link": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
+          "snippet": "À Port-au-Prince en Haïti, des soldats salvadoriens patrouillent dans des quartiers longtemps contrôlés par les gangs armés. Envoyés par le président Nayib Bukele, ils permettent à certains habitants de rentrer chez eux, mais la menace criminelle des gangs reste omniprésente.",
+          "date": "Sun, 06 Dec 2026 21:31:53 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileur qui fait parler les plus grands criminels",
+          "link": "https://www.franceinfo.fr/replay-radio/cold-cases-la-science-face-au-crime/expliquer-n-est-pas-excuser-audrey-renard-la-profileur-qui-fait-parler-les-plus-grands-criminels_8317473.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Alors que plusieurs affaires de \"cold cases\" font la une de l’actualité, un autre service clé se trouve au cœur de ces investigations : un pôle de la gendarmerie nationale qui étudie le profil des criminels. Audrey Renard, profiler, le dirige. Elle s'est notamment plongée au cours de sa carrière dan",
+          "date": "Sun, 06 Dec 2026 21:23:29 +0100"
+        }
+      ]
+    },
+    "International": {
+      "summary": "Synthèse IA indisponible (404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}).",
+      "articles": [
+        {
+          "source": "Courrier International",
+          "title": "Des chercheurs belges trouvent la formule pour des boissons sans alcool au parfait goût… d’alcool",
+          "link": "https://www.courrierinternational.com/article/sciences-des-chercheurs-belges-trouvent-la-formule-pour-des-boissons-sans-alcool-au-parfait-gout-d-alcool_293142",
+          "snippet": "Une équipe belge a, en combinant des composés chimiques naturels, réussi à reconstituer l’arôme, la texture, la sensation en bouche et la sensation de chaleur de l’alcool…. L’alcool sans l’ivresse, en somme.",
+          "date": "Sun, 06 Dec 2026 17:54:59 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "J’ai osé emmener ma fille à mon cours de sport, et maintenant elle m’accompagnera partout",
+          "link": "https://www.courrierinternational.com/article/le-courrier-des-parents-j-ai-ose-emmener-ma-fille-a-mon-cours-de-sport-et-maintenant-elle-m-accompagnera-partout_280076",
+          "snippet": "Une journaliste espagnole du site d’information “Público” s’interroge sur l’exclusion de plus en plus systématique de l’espace public des enfants, de plus en plus cantonnés à des espaces qui leur sont réservés. Pour ce nouveau rendez-vous, chaque dimanche, “Courrier international” sélectionne dans l",
+          "date": "Sun, 06 Dec 2026 17:29:58 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "2026, une année de malheureux records liés à la crise climatique",
+          "link": "https://www.courrierinternational.com/une/une-du-jour-2026-une-annee-de-malheureux-records-lies-a-la-crise-climatique_292636",
+          "snippet": "“Green & Blue”, le supplément du quotidien italien “La Repubblica” revient sur douze mois de crise climatique et environnementale.",
+          "date": "Sun, 06 Dec 2026 16:05:45 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Au Kenya, l’expansion de l’Église orthodoxe est aussi une stratégie d’influence russe",
+          "link": "https://www.courrierinternational.com/article/reportage-au-kenya-l-expansion-de-l-eglise-orthodoxe-est-aussi-une-strategie-d-influence-russe_258294",
+          "snippet": "En quatre ans, l’Église orthodoxe russe est passée d’une présence quasi nulle en Afrique à plus de 350 paroisses et 250 ecclésiastiques répartis dans 34 pays, indique “The New World”. Une expansion qui profite du manque de moyens de l’Église orthodoxe grecque tout en séduisant les Africains par son ",
+          "date": "Sun, 06 Dec 2026 15:18:25 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Le polyester a doublé le coton",
+          "link": "https://www.courrierinternational.com/grand-format/infographie-le-polyester-a-double-le-coton_288478",
+          "snippet": "La nature fournit des matières premières pour toutes sortes de tissus depuis des temps immémoriaux. Mais l’avenir appartient probablement au synthétique.",
+          "date": "Sun, 06 Dec 2026 14:15:03 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Quinn Shephard, créatrice de la série “The Body” : “J’étais attirée par le désir d’extase”",
+          "link": "https://www.courrierinternational.com/article/netflix-quinn-shephard-creatrice-de-la-serie-the-body-j-etais-attiree-par-le-desir-d-extase_291441",
+          "snippet": "La série “The Body”, sur les lycéennes d’un établissement catholique, cartonne sur Netflix. Interrogée par “The New York Times”, Quinn Shephard, sa créatrice, raconte le parcours sinueux de la production. Et comment celle-ci a changé son rapport à la foi.",
+          "date": "Sun, 06 Dec 2026 14:12:05 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "En Australie, Meta a supprimé 1,5 million de comptes de mineurs",
+          "link": "https://www.courrierinternational.com/article/chiffre-du-jour-en-australie-meta-a-supprime-1-5-million-de-comptes-de-mineurs_293109",
+          "snippet": "L’Australie a inscrit dans la loi l’interdiction des réseaux sociaux aux adolescents de moins de 16 ans. Reste que la chasse aux comptes ouverts par des mineurs est difficile. Meta annonce avoir supprimé 750 000 d’entre eux depuis juillet, soit un total de 1,5 million en presque un an.",
+          "date": "Sun, 06 Dec 2026 13:35:51 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Le “podstakannik”, une chronique métallique de la Russie",
+          "link": "https://www.courrierinternational.com/article/patrimoine-le-podstakannik-une-chronique-metallique-de-la-russie_290925",
+          "snippet": "À l’occasion de l’anniversaire de la société qui le produit, le magazine russe “Profil” met à l’honneur le “podstakannik”, porte-verre métallique qui accompagne en Russie les usagers du train. Né à la fin du XIXe siècle, cet ustensile du quotidien est aussi “un véritable objet d’art décoratif”, qui,",
+          "date": "Sun, 06 Dec 2026 13:21:09 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Cinquante ans de progrès en matière de cancer, en chiffres",
+          "link": "https://www.courrierinternational.com/grand-format/sante-cinquante-ans-de-progres-en-matiere-de-cancer-en-chiffres_289915",
+          "snippet": "Nouveaux traitements, techniques chirurgicales perfectionnées, dosages ajustés… En un demi-siècle, le taux de survie à certaines formes de cancer s’est considérablement amélioré aux États-Unis.",
+          "date": "Sun, 06 Dec 2026 12:25:07 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "“Fool Night”, un anime dystopique au style époustouflant",
+          "link": "https://www.courrierinternational.com/stories/serie-fool-night-un-anime-dystopique-au-style-epoustouflant_292451",
+          "snippet": "Sortie le 26 novembre sur Netflix, la série “Fool Night” est adaptée des mangas du même nom. Cet anime plonge le spectateur dans un monde où les humains acceptent de se transformer en plantes pour survivre. La superbe direction artistique est saluée par la presse spécialisée.",
+          "date": "Sun, 06 Dec 2026 11:53:08 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "En Colombie, la méthode incendiaire d’Abelardo de la Espriella",
+          "link": "https://www.courrierinternational.com/article/opinion-en-colombie-la-methode-incendiaire-d-abelardo-de-la-espriella_289974",
+          "snippet": "Le président colombien puise son inspiration à la fois chez Jair Bolsonaro, Nayib Bukele et Javier Milei, et surtout chez le président équatorien. Comme lui, Daniel Noboa a fait de la guerre contre la criminalité une forme de gouvernement. L’important n’est pas l’idéologie mais la méthode : désigner",
+          "date": "Sun, 06 Dec 2026 11:28:08 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "La nouvelle normalité des pays du Golfe, où “la vie n’est plus ce qu’elle était avant”",
+          "link": "https://www.courrierinternational.com/article/geopolitique-la-nouvelle-normalite-des-pays-du-golfe-ou-la-vie-n-est-plus-ce-qu-elle-etait-avant_289919",
+          "snippet": "Passée en basse intensité depuis quelques mois, la guerre entre les États-Unis et l’Iran a bouleversé les pétromonarchies de la région, dont le modèle économique a été fragilisé, et la vie quotidienne de leurs habitants. Elles cherchent désormais à s’adapter à cette nouvelle réalité en espérant que ",
+          "date": "Sun, 06 Dec 2026 11:05:11 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Israël annonce la mort de Nafez Sabih, chef militaire du Hamas à Gaza",
+          "link": "https://www.courrierinternational.com/article/moyen-orient-israel-annonce-la-mort-de-nafez-sabih-chef-militaire-du-hamas-a-gaza_293076",
+          "snippet": "Nafez Sabih est le cinquième chef de la branche militaire du Hamas tué par Israël depuis octobre 2023, ont annoncé Benyamin Nétanyahou et le ministre de la Défense Israël Katz. Tsahal poursuit ses opérations dans l’enclave malgré un cessez-le-feu en vigueur depuis plus d’un an.",
+          "date": "Sun, 06 Dec 2026 10:35:53 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Le hippie de Cologne devenu hôtelier à Bahia",
+          "link": "https://www.courrierinternational.com/article/portrait-le-hippie-de-cologne-devenu-hotelier-a-bahia_290323",
+          "snippet": "Horst Drechsler a quitté l’Allemagne en 1982 et a trouvé sur une île du nord-est du Brésil la liberté dont il rêvait, raconte “Der Spiegel”. Mais, quarante ans plus tard, son auberge est devenue un hôtel chic, et l’île ne lui ressemble plus.",
+          "date": "Sun, 06 Dec 2026 10:01:13 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "“Le pic Le Pen”, “retournement de veste” : la semaine de campagne électorale vue de l’étranger",
+          "link": "https://www.courrierinternational.com/article/sacres-francais-le-pic-le-pen-retournement-de-veste-la-semaine-de-campagne-electorale-vue-de-l-etranger_292816",
+          "snippet": "Cette semaine, dans notre newsletter consacrée à ce que la presse étrangère écrit de meilleur et de pire sur l’Hexagone : sacrée campagne (encore vingt semaines) !",
+          "date": "Sun, 06 Dec 2026 08:08:06 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
+          "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+          "snippet": "Edition spéciale consacrée à l'annonce par Gadi Eisenkot de la formation d'un gouvernement \"d'urgence\" minoritaire en Israël, en remplacement du gouvernement sortant dirigé par Benyamin Netanyahou. Avec l'invité d'Au Cœur de l'info, le journaliste et ancien ministre israélien de la Santé Nitzan Horo",
+          "date": "Sun, 06 Dec 2026 20:35:18 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+          "link": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
+          "snippet": "Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l'issue de l'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow dirige depuis 10 ans la Gambie, qui n'a connu que trois prési",
+          "date": "Sun, 06 Dec 2026 19:43:33 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "🔴 Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+          "link": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+          "snippet": "",
+          "date": "Sun, 06 Dec 2026 19:25:32 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "\"On ira jusqu'au bout\" : au meeting de Roussel, les communistes font bloc derrière leur candidat",
+          "link": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+          "snippet": "Fabien Roussel a lancé dimanche sa campagne présidentielle en terrain conquis à Avion, dans le bassin minier du Pas-de-Calais. Accueilli par une foule en liesse, le candidat communiste a écarté toute alliance avec les Insoumis, malgré des sondages qui le créditent de moins de 2 % des intentions de v",
+          "date": "Sun, 06 Dec 2026 18:48:34 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
+          "link": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+          "snippet": "",
+          "date": "Sun, 06 Dec 2026 17:44:21 GMT"
+        }
+      ]
+    }
+  }
+}
