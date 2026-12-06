@@ -19,35 +19,9 @@ MAX_PER_FEED = 5          # Maximum d'articles conservés par source RSS
 MAX_PER_X_ACCOUNT = 5     # Maximum de posts conservés par compte X
 MAX_TOTAL_CATEGORY = 25   # Plafond global par onglet
 
-SOURCES = {
-    "Crypto": [
-        {"name": "Journal du Coin", "url": "https://journalducoin.com/feed/"},
-        {"name": "Cryptoast", "url": "https://cryptoast.fr/feed/"},
-        {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
-        {"name": "The Block", "url": "https://www.theblock.co/rss.xml"}
-    ],
-    "MultiversX": [
-        {"name": "MultiversX Agora", "url": "https://agora.multiversx.com/latest.rss"},
-        {"name": "Reddit r/MultiversX", "url": "https://www.reddit.com/r/MultiversX/.rss"},
-        {"name": "Medium MultiversX", "url": "https://medium.com/feed/@MultiversX"},
-        {"name": "GitHub Releases", "url": "https://github.com/multiversx/mx-chain-go/releases.atom"}
-    ],
-    "France": [
-        {"name": "Le Monde", "url": "https://www.lemonde.fr/rss/une.xml"},
-        {"name": "Franceinfo", "url": "https://www.francetvinfo.fr/titres.rss"},
-        {"name": "Les Échos", "url": "https://services.lesechos.fr/rss/les-echos-a-la-une.xml"}
-    ],
-    "International": [
-        {"name": "Courrier International", "url": "https://www.courrierinternational.com/feed/all/rss.xml"},
-        {"name": "France 24", "url": "https://www.france24.com/fr/rss"},
-        {"name": "BBC News World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"}
-    ]
-}
-
-# Comptes X ciblés par rubrique
-X_ACCOUNTS = {
-    "MultiversX": ["MultiversX", "beniaminmincu", "BitcoinCouteau"]
-}
+def load_sources_config():
+    with open("sources.json", "r", encoding="utf-8") as f:
+        return json.load(f)
 
 # Mots-clés ignorés automatiquement
 BLACKLIST = ["price prediction", "prédiction de prix", "x100", "sponsored", "sponsorisé"]
@@ -293,22 +267,23 @@ def analyze_and_rank_articles(client, category, articles):
 # ==========================================
 # POINT D'ENTRÉE PRINCIPAL
 # ==========================================
-
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     client = genai.Client(api_key=api_key) if api_key else None
+    config = load_sources_config()
 
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%d/%m/%Y à %H:%M UTC"),
         "categories": {}
     }
 
-    for category, feeds in SOURCES.items():
+    for category, cat_cfg in config.items():
         print(f"--- Collecte : {category} ---")
-        articles = fetch_category_articles(feeds)
+        articles = fetch_category_articles(cat_cfg.get("feeds", []))
 
-        if category in X_ACCOUNTS:
-            x_posts = get_x_posts(X_ACCOUNTS[category])
+        x_accounts = cat_cfg.get("x_accounts", [])
+        if x_accounts:
+            x_posts = get_x_posts(x_accounts)
             articles = x_posts + articles
 
         articles = articles[:MAX_TOTAL_CATEGORY]
@@ -321,7 +296,6 @@ def main():
 
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Fichier news.json mis à jour avec succès.")
 
 if __name__ == "__main__":
     main()
