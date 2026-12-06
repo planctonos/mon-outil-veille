@@ -1,0 +1,36 @@
+{
+  "Crypto": {
+    "feeds": [
+      { "name": "Journal du Coin", "url": "https://journalducoin.com/feed/" },
+      { "name": "Cryptoast", "url": "https://cryptoast.fr/feed/" },
+      { "name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/" },
+      { "name": "The Block", "url": "https://www.theblock.co/rss.xml" }
+    ],
+    "x_accounts": []
+  },
+  "MultiversX": {
+    "feeds": [
+      { "name": "MultiversX Agora", "url": "https://agora.multiversx.com/latest.rss" },
+      { "name": "Reddit r/MultiversX", "url": "https://www.reddit.com/r/MultiversX/.rss" },
+      { "name": "Medium MultiversX", "url": "https://medium.com/feed/@MultiversX" },
+      { "name": "GitHub Releases", "url": "https://github.com/multiversx/mx-chain-go/releases.atom" }
+    ],
+    "x_accounts": ["MultiversX", "beniaminmincu", "BitcoinCouteau"]
+  },
+  "France": {
+    "feeds": [
+      { "name": "Le Monde", "url": "https://www.lemonde.fr/rss/une.xml" },
+      { "name": "Franceinfo", "url": "https://www.francetvinfo.fr/titres.rss" },
+      { "name": "Les Échos", "url": "https://services.lesechos.fr/rss/les-echos-a-la-une.xml" }
+    ],
+    "x_accounts": []
+  },
+  "International": {
+    "feeds": [
+      { "name": "Courrier International", "url": "https://www.courrierinternational.com/feed/all/rss.xml" },
+      { "name": "France 24", "url": "https://www.france24.com/fr/rss" },
+      { "name": "BBC News World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" }
+    ],
+    "x_accounts": []
+  }
+}
