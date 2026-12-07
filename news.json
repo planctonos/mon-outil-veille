@@ -1,83 +1,90 @@
 {
-  "updated_at": "07/12/2026 à 07:58 UTC",
+  "updated_at": "07/12/2026 à 18:59 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Menaces sur la cryptographie : la NSA s'interroge sur l'IA et Vitalik Buterin juge la sécurité des validateurs Ethereum insuffisants.\n- Fuites institutionnelles : les ETF Bitcoin spot enregistrent des sorties massives de 1,8 milliard de dollars.\n- Sécurité et risques quantiques : la protection contre les menaces quantiques et les failles de sécurité préoccupent l'écosystème.\n- Justice : le site Brixhub visé par la justice dans le cadre d'affaires de cryptorapts.",
+      "summary": "- Alerte critique de l'Ethereum Foundation concernant la vulnérabilité de la courbe BN254, impactant Tornado Cash et plusieurs protocoles.\n- Mobilisation majeure des géants (BlackRock, Coinbase, Strategy) et déclarations d'Elon Musk face à la menace quantique.\n- Poursuite des investissements institutionnels massifs dans Bitcoin et expansion des infrastructures on-chain (DTCC, Broadridge).\n- Innovation fiscale autour de la confidentialité avec les Zero-Knowledge Proofs (ZKP).",
       "articles": [
         {
-          "source": "The Block",
-          "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-          "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-          "snippet": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
-          "date": "Sun, 06 Dec 2026 21:53:21 +0000"
+          "source": "Journal du Coin",
+          "title": "BN254 n’est plus sûre selon l’Ethereum Foundation, les utilisateurs de Tornado Cash invités à retirer leurs fonds",
+          "link": "https://journalducoin.com/actualites/ethereum-foundation-bn254-non-sure-tornado-cash-retraits/",
+          "snippet": "Une alerte rare de la part de l’Ethereum Foundation. Dimanche 6 décembre, deux de ses chercheurs ont demandé de considérer la courbe elliptique BN254 comme non sûre, y compris face à des attaques classiques. Les utilisateurs de Tornado Cash sont invités à retirer leurs fonds dans les semaines à veni",
+          "date": "Mon, 07 Dec 2026 11:30:00 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "OpenAI et Anthropic ont-ils révélé un secret de la NSA sur le trafic Internet chiffré ?",
-          "link": "https://cryptoast.fr/openai-anthropic-nsa-secret-trafic-internet-chiffre/",
-          "snippet": "La NSA serait-elle capable de déchiffrer une partie du trafic Internet depuis 2015 ? Le communiqué d’OpenAI et d’Anthropic, suivi de près par l’annonce de Google Chrome sur les certificats P-256, nourrit cette théorie. Les deux laboratoires ont bien découvert des faiblesses cryptographiques préexist",
-          "date": "Sun, 06 Dec 2026 17:39:55 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Alerte de la NSA : ce que révèle le nouveau communiqué d’OpenAI et Anthropic",
-          "link": "https://cryptoast.fr/alerte-nsa-nouveau-communique-openai-anthropic-bitcoin/",
-          "snippet": "Trois jours après l’alerte de la NSA qui a secoué le marché crypto, OpenAI et Anthropic confirment dans un communiqué commun avoir découvert séparément des faiblesses cryptographiques. Les deux entreprises écartent une menace immédiate pour le public et avancent leur migration post-quantique au prem",
-          "date": "Sun, 06 Dec 2026 11:04:56 +0000"
+          "title": "La Fondation Ethereum alerte les utilisateurs de plusieurs protocoles et juge une courbe elliptique non sûre",
+          "link": "https://cryptoast.fr/fondation-ethereum-alerte-courbe-elliptique-bn254-tornado-cash-railgun/",
+          "snippet": "La Fondation Ethereum a publié une alerte de sécurité majeure ce 6 décembre. La courbe elliptique BN254, utilisée notamment par Tornado Cash, RAILGUN et Privacy Pools, devrait désormais être considérée comme « non sûre ». Les utilisateurs de ces protocoles de confidentialité sont invités à retirer c",
+          "date": "Mon, 07 Dec 2026 14:18:14 +0000"
         },
         {
           "source": "The Block",
-          "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-          "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-          "snippet": "The figure was surpassed only by the $2.6 billion in net outflows registered in the final week of February 2025.",
-          "date": "Mon, 07 Dec 2026 06:11:51 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-          "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-          "snippet": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
-          "date": "Sun, 06 Dec 2026 22:39:01 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-          "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-          "snippet": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
-          "date": "Sun, 06 Dec 2026 20:13:40 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-          "snippet": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
-          "date": "Sun, 06 Dec 2026 17:14:44 +0000"
+          "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+          "snippet": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
+          "date": "Mon, 07 Dec 2026 16:17:54 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Bitcoin : de plus en plus de détenteurs de BTC se protègent du risque quantique",
-          "link": "https://cryptoast.fr/bitcoin-detenteurs-btc-se-protegent-risque-quantique/",
-          "snippet": "Face à la crise cryptographique qui déstabilise actuellement le marché des cryptomonnaies, de plus en plus de détenteurs de Bitcoin s’organisent pour protéger leurs BTC. Une situation qui permet de passer sous la barre des 7 millions d’unités exposées, alors que Binance transfère 15 milliards de dol",
-          "date": "Mon, 07 Dec 2026 06:30:29 +0000"
+          "title": "« Bitcoin s'en sortira très bien » : Elon Musk rassurant face au risque quantique",
+          "link": "https://cryptoast.fr/bitcoin-risque-quantique-elon-musk/",
+          "snippet": "Alors que les découvertes d’OpenAI et d’Anthropic en cryptographie ont ravivé les craintes des investisseurs, Elon Musk se veut rassurant. Interrogé par Tim Pool après la chute du marché crypto, le patron de Tesla estime que Bitcoin a encore largement le temps de s’adapter. Plusieurs pistes sont déj",
+          "date": "Mon, 07 Dec 2026 11:52:43 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+          "snippet": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
+          "date": "Mon, 07 Dec 2026 15:38:54 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+          "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+          "snippet": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
+          "date": "Mon, 07 Dec 2026 16:30:15 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+          "link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+          "snippet": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
+          "date": "Mon, 07 Dec 2026 16:46:42 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+          "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+          "snippet": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
+          "date": "Mon, 07 Dec 2026 18:40:03 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Gel des bitcoins de Satoshi : Saylor fait marche arrière ?",
-          "link": "https://cryptoast.fr/bitcoin-quantique-michael-saylor-gel-btc-perdus/",
-          "snippet": "Deux jours après avoir estimé qu’une mise à jour de Bitcoin devrait maintenir les BTC perdus hors de circulation, Michael Saylor a précisé sa position. Le président exécutif de Strategy soutient la recherche de solutions post-quantiques, mais dit n’appuyer pour l’heure aucune proposition de modifica",
-          "date": "Sun, 06 Dec 2026 20:26:09 +0000"
+          "title": "Impôts : comment les ZKP permettent de prouver sa contribution sans révéler le montant exact",
+          "link": "https://cryptoast.fr/impotcible-zkp-prouver-impot-sans-reveler-montant/",
+          "snippet": "Peut-on prouver que son impôt dépasse un certain seuil sans révéler le montant exact ? Avec Impôtcible, Nicolas Bacca, cofondateur de Ledger, utilise un avis d’imposition pour montrer à quoi servent les preuves à divulgation nulle de connaissance (ZKP). L’article Impôts : comment les ZKP permettent ",
+          "date": "Mon, 07 Dec 2026 17:12:25 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Le site Brixhub, utilisé pour des cryptorapts, dans le viseur de la justice",
-          "link": "https://cryptoast.fr/brixhub-cryptorapts-trois-mises-en-examen/",
-          "snippet": "La justice cherche à faire fermer Brixhub, un moteur de recherche qui revend des données personnelles volées et aurait servi à préparer des enlèvements liés aux cryptomonnaies. Trois hommes ont été mis en examen, dont un placé en détention provisoire. L’article Le site Brixhub, utilisé pour des cryp",
-          "date": "Sun, 06 Dec 2026 10:12:16 +0000"
+          "title": "Noël chez Ledger : jusqu'à 30 % de réduction et 10 $ en BTC offerts sur les signers",
+          "link": "https://cryptoast.fr/noel-chez-ledger-jusqua-30-de-reduction-et-10-en-btc-offerts-sur-les-signers/",
+          "snippet": "Ledger lance son offre de Noël. Du 7 au 20 décembre 2026, le fabricant français réduit jusqu'à 30 % le prix de ses portefeuilles crypto, du Ledger Flex au Nano S Plus. En passant par notre lien, vous recevez en plus 10 $ en Bitcoin pour chaque Flex et Nano Gen5 en couleur achetés. L’article Noël che",
+          "date": "Mon, 07 Dec 2026 15:00:48 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Projet d’enlèvement de Kylian Mbappé : un mode opératoire qui rappelle les cryptorapts",
+          "link": "https://cryptoast.fr/projet-enlevement-kylian-mbappe-cryptorapts/",
+          "snippet": "Six jeunes de 15 à 18 ans ont été interpellés dans une enquête qui a révélé un projet d’enlèvement visant Kylian Mbappé. Le rôle prêté au commanditaire, qui aurait dirigé le groupe depuis sa cellule, rappelle plusieurs affaires de cryptorapts en France. L’article Projet d’enlèvement de Kylian Mbappé",
+          "date": "Mon, 07 Dec 2026 18:06:48 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Déploiement de la mise à jour majeure Supernova avec une activation des validateurs prévue le 10 septembre.\n- Accélération de la transition vers une cryptographie résistante aux attaques quantiques pour sécuriser l'écosystème.\n- Expansion de l'adoption du Finance Computer avec de nouveaux cas d'usage comme MoneyGold.\n- Rappel fondamental de l'importance du sharding pour la scalabilité à long terme des blockchains.",
+      "summary": "- Sortie officielle de la mise à jour majeure Supernova, avec une activation des validateurs prévenue pour le 10 septembre.\n- Avancées notables dans la transition du réseau vers une cryptographie résistante aux ordinateurs quantiques.\n- Présentation de VibeOX, un nouvel outil alpha sur Lightspeed Chain permettant de créer des applications par simple invite textuelle.\n- Poursuite de l'accompagnement des créateurs via les sessions de mentorat 'Builders Office Hours' axées sur la stratégie Web3.",
       "articles": [
         {
           "source": "X @MultiversX (Index)",
@@ -87,39 +94,11 @@
           "date": "Fri, 04 Sep 2026 07:00:00 GMT"
         },
         {
-          "source": "X @beniaminmincu (Index)",
-          "title": "MULTIVERSX IS ACCELERATING ITS POST-QUANTUM SECURITY TRANSITION A few weeks ago, I wrote the following: “Cryptography underpins trillions in financial transactions, the digital identities of billions, and the critical in...",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhZGcxVzRqRXVrU3ZibkRRTHpiZnFzamhDajRWbGotblhZUWZmMXhFZWh1QmFOXzUwUER6d2ZmeU5Sc1RMYldhaDdzM1NwR3FHQmFLeEdSODlFZTdBZE44VkU4YTI?oc=5",
-          "snippet": "MULTIVERSX IS ACCELERATING ITS POST-QUANTUM SECURITY TRANSITION A few weeks ago, I wrote the following: “Cryptography underpins trillions in financial transactions, the digital identities of billions, and the critical infrastructure on which modern X",
-          "date": "Fri, 04 Dec 2026 22:45:19 GMT"
-        },
-        {
           "source": "X @MultiversX (Index)",
           "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
           "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
           "date": "Fri, 04 Dec 2026 17:55:50 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "More businesses are going live with the Finance Computer every week. If you run a business and want your money to move faster, drop us a line. https://t.co/TiwNf6oJUc - X",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xRlpfa25uelV0aXRHVk51MWRNWS1pMW9qTUVIOGE2S0pTUjNxUXpielREa3RCeWtfU2lkTE1GN25pSEZMZnE3OW5ReUpMWnlyZGlTbEpBY1g3SF9qd2JvdTJka24?oc=5",
-          "snippet": "More businesses are going live with the Finance Computer every week. If you run a business and want your money to move faster, drop us a line. https://t.co/TiwNf6oJUc X",
-          "date": "Mon, 30 Nov 2026 09:03:19 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Finance is getting radically simpler. What once took months to integrate now takes days. Today, MoneyGold is live with @FinanceCompute! Faster checkout. Better conversions. More revenue. - X",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYVdOUmxVNVpBVFo4ME5HdTNpeWU3T01UWW1jSU1MS0djNDVZT0dmQTBnV0loV0lPcnpqYjc1V1VUb3ZWOFZxTzVKcFBBZ0JBVlVIemx5eHJxang2Mkk5Ulpxd0M?oc=5",
-          "snippet": "Finance is getting radically simpler. What once took months to integrate now takes days. Today, MoneyGold is live with @FinanceCompute! Faster checkout. Better conversions. More revenue. X",
-          "date": "Mon, 30 Nov 2026 09:00:06 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "education, opens the mind. Daniel gets the most crucial point: every blockchain without sharding, is doomed to break down and fail. read that again, slowly, ten times. and think about it. there is no way around the scali...",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jQmJLTHh1N3dCOUp3M180eHRXWE5Pc05kUzdwb3BfbDFpS0k1YXpTTFgtMXU4Zk55NE9Mc0QyZWF3aUNuMlhHR3ZBZ2d1b3MtTDk1R1g0V2Q3Y01MMnR0U1FwRHc?oc=5",
-          "snippet": "education, opens the mind. Daniel gets the most crucial point: every blockchain without sharding, is doomed to break down and fail. read that again, slowly, ten times. and think about it. there is no way around the scaling law. wake up, build, #EGLDSqueeze. X",
-          "date": "Fri, 26 Jul 2024 07:00:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
@@ -136,203 +115,231 @@
           "date": "Mon, 22 Jan 2024 08:00:00 GMT"
         },
         {
-          "source": "X @beniaminmincu (Index)",
-          "title": "https://t.co/Z8klm8cN4O - X",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BcExnZVZhd1pieVRTZnRHak5USVUzTHJhbm1zX2FueWpZejFKa05idXFVS3A1bE5VZzVoWndKelRvRTNLc3RDY2hsT0RLdC1NQ0l4dm1JVFlJRzA3amFKeXV5MFY?oc=5",
-          "snippet": "https://t.co/Z8klm8cN4O X",
-          "date": "Fri, 04 Dec 2026 22:46:36 GMT"
-        },
-        {
           "source": "X @MultiversX (Index)",
           "title": "Multiversᕽ (@MultiversX)",
           "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE0zNEd3NXVIaDcyT1NNS3c1QjFQVU1FVXBLbGJ4YklqNXNEVnRwZ1BqX1ZxdkIzMW1EUUY0Tw?oc=5",
           "snippet": "Multiversᕽ (@MultiversX) on X X",
           "date": "Tue, 17 Oct 2023 08:44:54 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Restaurants on 5th Avenue Brooklyn | NewYorkMeal",
+          "link": "https://www.newyorkmeal.com/s1632836/5th-Avenue-Brooklyn",
+          "snippet": "If you're looking for a variety of food options, 5th Avenue Brooklyn has it all. From diners to bakeries, Mexican restaurants to sushi spots, there's something for everyone.",
+          "date": "dim., 06 déc. 2026 20:04:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "THE 10 BEST Lunch Restaurants in Brooklyn (UPDATED 2026)",
+          "link": "https://www.tripadvisor.com/Restaurants-g60827-zfp30-Brooklyn_New_York.html",
+          "snippet": "Best Lunch Restaurants in Brooklyn, New York: Find Tripadvisor traveler reviews of THE BEST Brooklyn Lunch Restaurants and search by price, location, and more.",
+          "date": "lun., 07 déc. 2026 15:52:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "11 Incredible LUNCH Spots in Brooklyn (+ Map!)",
+          "link": "https://newyorktravelguides.com/lunch-in-brooklyn/",
+          "snippet": "From panini sandwiches to authentic Mexican tacos to Roman-style pizza, you can get delicious food at the lunch spots in Brooklyn!",
+          "date": "lun., 07 déc. 2026 04:39:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Best Lunch Restaurants in Downtown Brooklyn - OpenTable",
+          "link": "https://www.opentable.com/features/best-lunch-restaurants-downtown-brooklyn-ny",
+          "snippet": "Book now at Lunch restaurants near me in Downtown Brooklyn on OpenTable. Explore reviews, menus & photos and find the perfect spot for any occasion.",
+          "date": "lun., 07 déc. 2026 15:52:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Taco Bell® Lunch Near Me in Brooklyn, NY",
+          "link": "https://locations.tacobell.com/ny/brooklyn/5118-5th-avenue/lunch.html",
+          "snippet": "It features ingredients like our slow-roasted chicken, signature pico de gallo, fresh purple cabbage, a crispy white corn shell and flavorful avocado verde salsa in your favorite Taco Bell forms. If you're looking for a great lunch option close to the Brooklyn area, Taco Bell is where it's at!",
+          "date": "dim., 29 nov. 2026 06:51:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Raphaël Glucksmann accentue son ancrage à gauche et lance sa campagne présidentielle en vue de 2027.\n- Le gouvernement tente de désamorcer la crise lycéenne et étudiante avec de nouvelles annonces ministérielles.\n- L'industrialien Vincent Bolloré est renvoyé en justice pour des soupçons de corruption d'agent public au Togo.\n- L'inauguration des nouveaux vitraux de Notre-Dame de Paris suscite la polémique auprès des défenseurs du patrimoine.",
+      "summary": "- Annonces du gouvernement concernant les lycées, l'enseignement supérieur et les bourses.\n- Stratégie et tensions des candidats à la présidentielle 2027 face aux journalistes.\n- Récit des relations complexes entre Emmanuel Macron et le monde culturel.\n- Faits divers et actualité judiciaire marquant l'opinion publique.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
-          "snippet": "Dimanche, pour son premier meeting depuis sa victoire à la primaire de la gauche sociale-démocrate, le candidat a durci son discours, renvoyant dos à dos la candidate du RN et le leader « insoumis », tout en multipliant les gages sociaux et institutionnels.",
-          "date": "Mon, 07 Dec 2026 05:30:09 +0100"
+          "title": "Ce qu’il faut retenir des annonces du gouvernement sur les lycées et l’enseignement supérieur",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/07/ce-qu-il-faut-retenir-des-annonces-du-gouvernement-sur-les-lycees-et-l-enseignement-superieur_6819150_823448.html",
+          "snippet": "Le premier ministre, Sébastien Lecornu, a déclaré, lundi, que les budgets de l’éducation et de l’enseignement supérieur allaient ensemble augmenter de 2 milliards d’euros.",
+          "date": "Mon, 07 Dec 2026 18:28:20 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ?",
-          "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Après de premières annonces mi-octobre, le Premier ministre détaille lundi son plan pour tenter de mettre un terme aux mobilisations lycéennes. Franceinfo a pu consulter un document de travail.",
-          "date": "Mon, 07 Dec 2026 08:46:55 +0100"
+          "title": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+          "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028.",
+          "date": "Mon, 07 Dec 2026 18:02:07 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Notre-Dame de Paris : Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale, voulus par l’Eglise mais critiqués par les défenseurs du patrimoine",
-          "link": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
-          "snippet": "Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich.",
-          "date": "Mon, 07 Dec 2026 07:28:25 +0100"
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors du grand oral devant la presse",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
+          "snippet": "A l’invitation de l’Association de la presse présidentielle, huit candidats à l’élection ont défendu, lundi à Paris, leurs conceptions de la liberté d’informer, de l’indépendance des journalistes et du pluralisme des médias.",
+          "date": "Mon, 07 Dec 2026 19:27:26 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\"",
+          "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le candidat de LFI était interrogé lundi, à l'instar d'autres prétendants à l'Elysée, par l'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme dans les médias.",
+          "date": "Mon, 07 Dec 2026 13:46:54 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
-          "snippet": "La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de leurs ports principaux.",
-          "date": "Sun, 06 Dec 2026 17:00:06 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
-          "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campagne, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour croire à une embellie dans les sondages.",
-          "date": "Mon, 07 Dec 2026 06:09:36 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo",
-          "link": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le milliardaire, qui encourt dix ans de prison, comparaît à partir de lundi pour des faits remontant à la période 2009-2011. Il est soupçonné d'avoir corrompu le président togolais Faure Gnassingbé pour remporter des contrats sur le port de Lomé.",
-          "date": "Mon, 07 Dec 2026 05:55:49 +0100"
+          "title": "Le récit du divorce entre Emmanuel Macron et la culture : « J’ai cru comme beaucoup d’autres qu’il se battrait pour des questions culturelles, on s’est trompés »",
+          "link": "https://www.lemonde.fr/culture/article/2026/12/07/le-recit-du-divorce-entre-emmanuel-macron-et-la-culture-j-ai-cru-comme-beaucoup-d-autres-qu-il-se-battrait-pour-des-questions-culturelles-on-s-est-trompes_6819155_3246.html",
+          "snippet": "Après dix années marquées par une présidentialisation exacerbée de la culture, le chef de l’Etat laisse derrière lui un ministère fragilisé par la valse des portefeuilles et des auteurs inquiets pour leurs droits face à l’intelligence artificielle.",
+          "date": "Mon, 07 Dec 2026 19:00:10 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Léonard, tatoueur, 2 500 euros par mois : « Ce n’est pas le travail dur qui paye, c’est le travail intelligent »",
-          "link": "https://www.lemonde.fr/campus/article/2026/12/07/leonard-tatoueur-2-500-euros-par-mois-ce-n-est-pas-le-travail-dur-qui-paye-c-est-le-travail-intelligent_6819062_4401467.html",
-          "snippet": "« La bonne paye ». Chaque semaine, « Le Monde » parle d’argent avec les jeunes. Que signifie « bien gagner sa vie » ? Comment se projettent-ils dans l’avenir ? Cette semaine, Léonard Sautron raconte comment après l’armée, les dettes et les petits boulots, il a fait de sa passion du dessin son métier",
-          "date": "Mon, 07 Dec 2026 05:30:28 +0100"
+          "title": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+          "snippet": "A l’image de David Lisnard, dont des tweets datant des années 2010 ont été exhumés, les candidats à l’Elysée s’attaquent par archives numériques interposées. Une pratique très répandue mais encore peu avouable.",
+          "date": "Mon, 07 Dec 2026 06:30:07 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "« La guerre en Ukraine aggrave les séquelles démographiques de l’effondrement de l’URSS, alors que Vladimir Poutine prétend en effacer les traces »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/07/la-guerre-en-ukraine-aggrave-les-sequelles-demographiques-de-l-effondrement-de-l-urss-alors-que-vladimir-poutine-pretend-en-effacer-les-traces_6819064_3232.html",
-          "snippet": "Plus de 700 000 soldats russes auraient été tués depuis février 2022, selon un bilan non officiel du conflit en Ukraine. Cette saignée accentue le déclin de la population, avec de graves conséquences sur la croissance potentielle du pays, souligne dans sa chronique Stéphane Lauer, éditorialiste au «",
-          "date": "Mon, 07 Dec 2026 05:38:36 +0100"
+          "title": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
+          "link": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
+          "snippet": "Arrivé en tête lors des élections régionales du 6 septembre, le candidat du parti Alternative für Deutschland pourrait être élu « ministre-président » du Land de Saxe-Anhalt, mardi 8 décembre.",
+          "date": "Mon, 07 Dec 2026 19:00:19 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "En Israël, l'exploit politique de Gadi Eisenkot qui est parvenu à former un \"gouvernement d'urgence minoritaire\"",
-          "link": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-l-exploit-politique-de-gadi-eisenkot-qui-est-parvenu-a-former-un-gouvernement-d-urgence-minoritaire_8295317.html#xtor=RSS-3-[lestitres]",
-          "snippet": "L'ancien général israélien a annoncé dimanche être désormais en capacité de prendre les mannettes. S'il obtient un vote de confiance de la Knesset, il deviendra mercredi le 15e Premier ministre de l'État d'Israël et succédera à Benyamin Nétanyahou.",
-          "date": "Mon, 07 Dec 2026 07:36:23 +0100"
+          "title": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
+          "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les parents d'une étudiante grenobloise ont déposé plainte contre X pour homicide involontaire pour comprendre pourquoi son appel de détresse aux urgences n'a pas donné lieu à une intervention plus rapide.",
+          "date": "Mon, 07 Dec 2026 17:54:29 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Les recherches pour retrouver le vol MH370 disparu ont repris dans l'océan Indien",
-          "link": "https://www.franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le 8 mars 2014, un Boeing 777 de Malaysia Airlines, qui reliait la capitale malaisienne Kuala Lumpur à Pékin, avec 239 personnes à bord, a disparu des écrans radars. Le mystère reste entier depuis.",
-          "date": "Mon, 07 Dec 2026 07:16:38 +0100"
+          "title": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+          "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le \"routard du crime\", Francis Heaulme, est mort lundi à 67 ans en détention, avant d'avoir pu comparaître pour un douzième meurtre dont il était accusé, celui de Jean-Joseph Clément, commis en 1989 dans le Vaucluse.",
+          "date": "Mon, 07 Dec 2026 17:10:27 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Le prix Clémentine Vergnaud 2026 décerné au podcast \"Là où les croix tombent\"",
+          "link": "https://www.franceinfo.fr/economie/medias/le-prix-clementine-vergnaud-2026-decerne-au-podcast-la-ou-les-croix-tombent_8318796.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Ce concours de podcasts est dédié aux étudiants en école de journalisme reconnue. Il met à l'honneur le reportage et le témoignage, deux marqueurs forts du travail de Clémentine Vergnaud, journaliste de franceinfo disparue le 23 décembre 2023.",
+          "date": "Mon, 07 Dec 2026 19:21:17 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Crise politique majeure en Israël : Gabi Eisenkot affirme pouvoir remplacer Benyamin Nétanyahou en formant un gouvernement minoritaire.\n- Tensions au Moyen-Orient et au Royaume-Uni : un avion de chasse abattu près d'Ormuz relève d'un tir ami américain, tandis que Volodymyr Zelensky met en garde Londres contre la menace russe.\n- Économie et aide internationale : l'ONU lance un appel de fonds humanitaire de 37 milliards de dollars pour 2027 et Wall Street inaugure de nouveaux horaires d'échanges en Asie.\n- Actualité judiciaire et internationale : le milliardaire Vincent Bolloré est jugé à Paris pour corruption au Togo.",
+      "summary": "- Évolution de la situation politique en Israël avec l'avenir de Benjamin Nétanyahou en question et les manœuvres de Gadi Eisenkot.\n- Tensions géopolitiques au Proche-Orient, marquées par les répercussions face au Hezbollah au Liban et l'évolution du conflit en Ukraine.\n- Actualité judiciaire et diplomatique internationale, notamment l'affaire Vincent Bolloré concernant les ports africains et la situation humanitaire en Haïti.",
       "articles": [
         {
-          "source": "BBC News World",
-          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "snippet": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-          "date": "Mon, 07 Dec 2026 01:32:32 GMT"
-        },
-        {
           "source": "Courrier International",
-          "title": "En Israël, Gabi Eisenkot affirme pouvoir former un gouvernement minoritaire et destituer Benyamin Nétanyahou",
-          "link": "https://www.courrierinternational.com/article/politique-en-israel-gabi-eisenkot-affirme-pouvoir-former-un-gouvernement-minoritaire-et-destituer-benyamin-netanyahou_293208",
-          "snippet": "Au terme d’un mois de négociations et de revirements, l’ancien général de 66 ans a réuni une coalition hétéroclite, qui pourra compter sur le soutien extérieur des partis arabes. Il lui reste à obtenir la confiance de la Knesset pour succéder au Premier ministre sortant.",
-          "date": "Mon, 07 Dec 2026 05:59:55 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Arabie saoudite, tir ami à Ormuz, Chuck Schumer : les informations de la nuit",
-          "link": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-arabie-saoudite-tir-ami-a-ormuz-chuck-schumer-les-informations-de-la-nuit_293241",
-          "snippet": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-          "date": "Mon, 07 Dec 2026 06:00:06 +0100"
+          "title": "Est-ce vraiment la fin de l’ère Nétanyahou en Israël ?",
+          "link": "https://www.courrierinternational.com/article/analyse-est-ce-vraiment-la-fin-de-l-ere-netanyahou-en-israel_293338",
+          "snippet": "Après avoir dominé la politique israélienne ces trois dernières décennies, Benyamin Nétanyahou est sur le point d’être évincé du pouvoir. Mais ce politicien chevronné et indéboulonnable est bien décidé à orchestrer son retour. Même s’il paraît cette fois-ci plus ardu, estime le quotidien britannique",
+          "date": "Mon, 07 Dec 2026 19:27:21 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-          "date": "Mon, 07 Dec 2026 00:45:21 GMT"
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "date": "Mon, 07 Dec 2026 15:21:07 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "snippet": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-          "date": "Mon, 07 Dec 2026 07:41:57 GMT"
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+          "date": "Mon, 07 Dec 2026 13:10:26 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Opération Baleine : l’Ukraine annonce avoir gagné du terrain avec sa nouvelle contre-offensive",
+          "link": "https://www.courrierinternational.com/article/guerre-operation-baleine-l-ukraine-annonce-avoir-gagne-du-terrain-avec-sa-nouvelle-contre-offensive_293538",
+          "snippet": "Les autorités ukrainiennes ont annoncé que l’armée menait depuis dix mois une opération de longue haleine appelée “Baleine”, qui n’avait pas été rendue publique, et se sont félicitées de son succès. Elle aurait permis la reprise de 37 localités et privé l’armée russe de l’initiative sur la ligne de ",
+          "date": "Mon, 07 Dec 2026 18:32:19 +0100"
         },
         {
           "source": "France 24",
-          "title": "L'ONU lance une levée de fonds de 37 milliards de dollars pour l'aide humanitaire en 2027",
-          "link": "https://www.france24.com/fr/europe/20261207-onu-lance-lev%C3%A9e-fonds-37-milliards-dollars-pour-aide-humanitaire-2027",
-          "snippet": "Pour faire face aux souffrances liées aux conflits, aux urgences climatiques et aux épidémies, l'ONU demande une aide de 37 milliards de dollars pour venir en aide à 148 millions de personnes en 2027.",
-          "date": "Mon, 07 Dec 2026 06:52:40 GMT"
+          "title": "Face au Hezbollah, l’État va-t-il céder ?",
+          "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der",
+          "snippet": "Au Liban, les partisans du Hezbollah poursuivent leur mobilisation contre le gouvernement depuis sept jours. À l’origine de cette crise : la décision des autorités de saisir la justice dans une affaire d’explosifs appartenant au mouvement. Le gouvernement peut-il tenir tête au Hezbollah et aller jus",
+          "date": "Mon, 07 Dec 2026 17:42:32 GMT"
         },
         {
           "source": "France 24",
-          "title": "Le milliardaire français Vincent Bolloré jugé à Paris pour corruption au Togo",
-          "link": "https://www.france24.com/fr/france/20261207-le-milliardaire-fran%C3%A7ais-vincent-bollor%C3%A9-jug%C3%A9-%C3%A0-paris-pour-corruption-au-togo",
-          "snippet": "Vincent Bolloré, à la tête de l'une des premières fortunes de France, est jugé à partir de lundi au tribunal de Paris. Le milliardaire de 74 ans est soupçonné d'avoir corrompu le président du Togo entre 2009 et 2011 en échange de contrats portuaires.",
-          "date": "Mon, 07 Dec 2026 05:43:32 GMT"
+          "title": "Liban : des partisans du Hezbollah bloquent la route de l’aéroport de Beyrouth",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-liban-des-partisans-du-hezbollah-bloquent-la-route-de-l-a%C3%A9roport-de-beyrouth",
+          "snippet": "Des partisans du Hezbollah ont bloqué dimanche soir la route de l'aéroport international de Beyrouth, protestant, pour la sixième journée consécutive, contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président à ne pas aggraver les tensions dans le pays.",
+          "date": "Mon, 07 Dec 2026 17:11:19 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Pour répondre à la colère étudiante, Sébastien Lecornu fait des concessions aux lycéens",
+          "link": "https://www.courrierinternational.com/article/politique-pour-repondre-a-la-colere-etudiante-sebastien-lecornu-fait-des-concessions-aux-lyceens_293571",
+          "snippet": "Accompagné des ministres de l’Éducation nationale et de l’Enseignement supérieur, Sébastien Lecornu a dévoilé, lundi 7 décembre, une batterie de réformes éducatives pour mettre fin à la crise en cours depuis septembre. Des annonces qui s’inscrivent dans un contexte budgétaire tendu alors que la loi ",
+          "date": "Mon, 07 Dec 2026 19:41:22 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Afrique : Vincent Bolloré devant la justice pour l’affaire dite des « ports africains »",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-afrique-vincent-bollor%C3%A9-devant-la-justice-pour-l-affaire-dite-des-ports-africains",
+          "snippet": "L’homme d'affaires français, Vincent Bolloré, comparait devant le tribunal judiciaire de Paris pour ses activités en Afrique. Il est accusé de corruption et complicité d'abus de confiance au Togo et en Guinée. Le milliardaire aurait financé les campagnes de Faure Gnassingbé et d'Alpha Condé et bénéf",
+          "date": "Mon, 07 Dec 2026 17:31:14 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
+          "link": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador",
+          "snippet": "Alors que les troupes salvadoriennes poursuivent leurs opérations en Haïti, le centre hospitalier de Fontaine, situé à Cité Soleil, au nord de Port-au-Prince, craint d’être touché par des frappes de façon accidentelle. Pour éviter un tel scénario, des croix blanches ont été peintes sur son toit et u",
+          "date": "Mon, 07 Dec 2026 18:13:27 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Le pic d'El Niño est atteint: quelles conséquences pour le climat?",
+          "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261207-le-pic-d-el-ni%C3%B1o-est-atteint-quelles-cons%C3%A9quences-pour-le-climat",
+          "snippet": "Le pic du super El Niño est atteint. Il provoque une anomalie de +3,8°C dans le Pacifique. Il provoque des pluies diluviennes en Equateur, où il a fait 45 morts en 3 mois. Il est aussi à l'origine des records de chaleur en Australie ou dans la région de Shanghai en Chine. Ce phénomène a des effets c",
+          "date": "Mon, 07 Dec 2026 17:47:53 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-          "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-          "date": "Mon, 07 Dec 2026 04:25:00 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Les recherches pour retrouver l'appareil du vol MH370 disparu ont repris",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261207-les-recherches-pour-retrouver-l-appareil-du-vol-mh370-disparu-ont-repris",
-          "snippet": "Les opérations de recherche pour retrouver l'appareil du vol MH370 de Malaysia Airlines, dont la disparition est toujours inexpliquée depuis plus de 12 ans, ont repris dimanche, ont annoncé les autorités malaisiennes. Ces recherches relancent l'espoir des familles de victimes.",
-          "date": "Mon, 07 Dec 2026 05:59:21 GMT"
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+          "date": "Mon, 07 Dec 2026 17:49:22 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Rosalind Franklin, victime de la misogynie, oubliée du prix Nobel",
-          "link": "https://www.courrierinternational.com/article/histoire-rosalind-franklin-victime-de-la-misogynie-oubliee-du-prix-nobel_286221",
-          "snippet": "XXᵉ siècle — Londres. Cette chercheuse a beau avoir réalisé le premier cliché de l’ADN, sa contribution à la découverte de sa structure en double hélice a longtemps été minimisée. Une nouvelle étude lui rend justice.",
-          "date": "Mon, 07 Dec 2026 05:17:12 +0100"
+          "title": "Après son “succès parisien”, tout n’est pas perdu pour Raphaël Glucksmann",
+          "link": "https://www.courrierinternational.com/article/vu-de-l-etranger-apres-son-succes-parisien-tout-n-est-pas-perdu-pour-raphael-glucksmann_293347",
+          "snippet": "Lors de son premier meeting de campagne à Paris, le dimanche 6 décembre, Raphaël Glucksmann a surpris les observateurs de la presse internationale. Luttant dans une campagne “à l’arrêt”, il a créé la surprise avec un discours volontairement international et une “pugnacité” étonnante.",
+          "date": "Mon, 07 Dec 2026 19:11:42 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "Au Liban, la dépénalisation de l’homosexualité doit aussi être une priorité",
-          "link": "https://www.courrierinternational.com/article/opinion-au-liban-la-depenalisation-de-l-homosexualite-doit-aussi-etre-une-priorite_290172",
-          "snippet": "Le 16 novembre, le quotidien “An-Nahar” a appelé à abroger la loi criminalisant les relations sexuelles “contre-nature”. Certains ont estimé que ce combat n’est “pas la priorité du moment”, alors que le pays est confronté à la guerre et à de multiples crises. Dans une tribune publiée sur le site “Ra",
-          "date": "Mon, 07 Dec 2026 05:29:11 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Liban: \"Jusqu'où ira le bras de fer entre le Hezbollah et le gouvernement?\"",
-          "link": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261207-liban-jusqu-o%C3%B9-ira-le-bras-de-fer-entre-le-hezbollah-et-le-gouvernement",
-          "snippet": "A la une de la presse, ce lundi 7 décembre, la poursuite des manifestations des partisans du Hezbollah, au Liban. La diffusion, gratuitement en ligne, à partir d’aujourd’hui, du documentaire israélien «NAZA» par The Guardian. La rencontre, en Italie, entre Giorgia Meloni et Marine Le Pen. Et un cade",
-          "date": "Mon, 07 Dec 2026 07:03:49 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Comment se passe la révolution mélenchoniste dans la banlieue lyonnaise ?",
-          "link": "https://www.courrierinternational.com/article/reportage-comment-se-passe-la-revolution-melenchoniste-dans-la-banlieue-lyonnaise_292643",
-          "snippet": "En mars 2026, Vaulx-en-Velin et Saint-Fons, deux villes de la métropole lyonnaise, ont basculé dans le camp de La France insoumise. Elles comptent parmi les premières communes de France à avoir élu un maire LFI. Comment s’y porte la révolution ? Le quotidien suisse “Le Temps” est allé voir sur place",
-          "date": "Mon, 07 Dec 2026 05:41:02 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Ligue 1 : Marseille nouveau dauphin de Paris après sa victoire face à Nice",
-          "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261207-ligue-1-marseille-nouveau-dauphin-de-paris-apr%C3%A8s-sa-victoire-face-%C3%A0-nice",
-          "snippet": "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’).",
-          "date": "Mon, 07 Dec 2026 06:20:12 GMT"
+          "title": "Slovénie : le rejet de la réforme de la protection sociale, un camouflet pour Janez Jansa",
+          "link": "https://www.courrierinternational.com/article/politique-slovenie-le-rejet-de-la-reforme-de-la-protection-sociale-un-camouflet-pour-janez-jansa_293506",
+          "snippet": "Les Slovènes ont rejeté, le 6 décembre, par référendum, une loi omnibus prévoyant une série de réformes économiques, fiscales et sociales. Alors que le Premier ministre de droite Janez Jansa avertit les opposants au texte qu’ils pourraient bientôt regretter leur choix, les syndicats saluent le rejet",
+          "date": "Mon, 07 Dec 2026 18:49:37 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-          "date": "Sun, 06 Dec 2026 16:45:33 GMT"
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+          "date": "Mon, 07 Dec 2026 17:08:23 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "snippet": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "date": "Mon, 07 Dec 2026 16:30:23 GMT"
         }
       ]
     }
