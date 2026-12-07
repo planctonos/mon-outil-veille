@@ -1,4 +1,4 @@
-const CACHE_NAME = "ma-veille-v1";
+const CACHE_NAME = "ma-veille-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -25,18 +25,24 @@ self.addEventListener("activate", (event) => {
 
 // Interception des requêtes : Réseau d'abord, puis Cache hors-ligne
 self.addEventListener("fetch", (event) => {
-  // On ne met jamais en cache les appels vers l'API GitHub
-  if (event.request.method !== "GET" || event.request.url.includes("api.github.com")) {
+  // Ignore les extensions navigateur (chrome-extension://), les requêtes non-GET et l'API GitHub
+  if (
+    !event.request.url.startsWith("http") ||
+    event.request.method !== "GET" ||
+    event.request.url.includes("api.github.com")
+  ) {
     return;
   }
 
   event.respondWith(
     fetch(event.request)
       .then((networkResponse) => {
-        const clone = networkResponse.clone();
-        caches.open(CACHE_NAME).then((cache) => {
-          cache.put(event.request, clone);
-        });
+        if (networkResponse && networkResponse.status === 200) {
+          const clone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => {
+            cache.put(event.request, clone);
+          });
+        }
         return networkResponse;
       })
       .catch(() => caches.match(event.request))
