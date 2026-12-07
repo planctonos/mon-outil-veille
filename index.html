@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ma Veille Quotidienne</title>
+
+  <!-- Support PWA (Installation mobile & Hors-ligne) -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Ma Veille" />
+
   <style>
     :root {
       --bg: #0f172a;
@@ -18,6 +26,7 @@
       --ai-bg: #172554;
       --border: #334155;
       --success: #22c55e;
+      --danger: #ef4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -25,7 +34,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding: 1.5rem 1rem 4rem;
+      padding: 1.25rem 1rem 4rem;
     }
     .container { max-width: 860px; margin: 0 auto; }
 
@@ -36,12 +45,45 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 0.75rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
       padding-bottom: 1rem;
       border-bottom: 1px solid var(--border);
     }
-    h1 { font-size: 1.5rem; font-weight: 700; }
-    .meta { font-size: 0.85rem; color: var(--muted); }
+    .header-left h1 { font-size: 1.45rem; font-weight: 700; }
+    .meta { font-size: 0.82rem; color: var(--muted); }
+    .header-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+    /* Boutons standards */
+    .btn {
+      background: var(--surface);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s;
+    }
+    .btn:hover { background: var(--surface-hover); color: var(--text); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: #7dd3fc; color: #0f172a; }
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.4);
+      padding: 0.25rem 0.6rem;
+      font-size: 0.8rem;
+    }
+    .btn-danger:hover { background: var(--danger); color: #fff; }
 
     /* Onglets */
     .tabs {
@@ -54,11 +96,11 @@
       background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border);
-      padding: 0.55rem 1rem;
+      padding: 0.55rem 0.95rem;
       border-radius: 8px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       display: flex;
       align-items: center;
       gap: 0.45rem;
@@ -74,7 +116,7 @@
       background: rgba(15, 23, 42, 0.25);
       padding: 0.1rem 0.45rem;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
     }
     .tab-btn:not(.active) .badge-count {
       background: var(--border);
@@ -84,55 +126,91 @@
     /* Barre d'outils (Recherche + Filtres de lecture) */
     .toolbar {
       display: flex;
-      gap: 0.6rem;
+      gap: 0.55rem;
       flex-wrap: wrap;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
     }
-    .search-bar {
-      flex: 1;
-      min-width: 220px;
-      padding: 0.65rem 1rem;
+    .input-field {
+      padding: 0.6rem 0.9rem;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.95rem;
+      font-size: 0.92rem;
     }
-    .search-bar:focus { outline: 2px solid var(--accent); border-color: transparent; }
-    .tool-btn {
-      background: var(--surface);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      padding: 0.65rem 0.95rem;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 0.88rem;
-      font-weight: 500;
-      transition: all 0.15s;
-    }
-    .tool-btn:hover { background: var(--surface-hover); color: var(--text); }
+    .input-field:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .search-bar { flex: 1; min-width: 200px; }
     .tool-btn.active {
       background: #0284c7;
       color: #fff;
       border-color: #38bdf8;
     }
 
+    /* Notification / Toast */
+    .status-banner {
+      display: none;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      margin-bottom: 1.2rem;
+      font-size: 0.9rem;
+      background: #1e3a8a;
+      border: 1px solid var(--accent);
+      color: var(--text);
+    }
+    .status-banner.error {
+      background: rgba(127, 29, 29, 0.7);
+      border-color: var(--danger);
+    }
+
+    /* Panneau de gestion des sources & GitHub */
+    .settings-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .settings-panel.open { display: block; }
+    .settings-section { margin-bottom: 1.4rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
+    .settings-section:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .settings-section h3 { font-size: 1rem; color: var(--accent); margin-bottom: 0.75rem; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.6rem;
+      margin-bottom: 0.75rem;
+    }
+    .source-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--bg);
+      border-radius: 6px;
+      margin-bottom: 0.45rem;
+      font-size: 0.88rem;
+    }
+    .source-item-info { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .source-item-url { color: var(--muted); font-size: 0.78rem; margin-left: 0.4rem; }
+
     /* Encart Synthèse IA */
     .ai-box {
       background: var(--ai-bg);
       border-left: 4px solid var(--accent);
-      padding: 1.25rem 1.4rem;
+      padding: 1.2rem 1.35rem;
       border-radius: 8px;
-      margin-bottom: 1.75rem;
+      margin-bottom: 1.6rem;
     }
     .ai-box h2 {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--accent);
-      margin-bottom: 0.65rem;
+      margin-bottom: 0.6rem;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-    .ai-content { font-size: 0.96rem; color: var(--text-secondary); }
+    .ai-content { font-size: 0.95rem; color: var(--text-secondary); }
     .ai-content ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.45rem; }
     .ai-content strong { color: var(--text); }
 
@@ -140,16 +218,13 @@
     .article-list { display: flex; flex-direction: column; gap: 0.85rem; }
     .article-card {
       background: var(--surface);
-      padding: 1rem 1.25rem;
+      padding: 1rem 1.2rem;
       border-radius: 10px;
       border: 1px solid var(--border);
       transition: opacity 0.2s, border-color 0.15s;
     }
     .article-card:hover { border-color: var(--accent); }
-    .article-card.read {
-      opacity: 0.48;
-      background: #161f33;
-    }
+    .article-card.read { opacity: 0.48; background: #161f33; }
     .card-header {
       display: flex;
       justify-content: space-between;
@@ -157,12 +232,7 @@
       gap: 0.5rem;
       margin-bottom: 0.4rem;
     }
-    .source-group {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
+    .source-group { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
     .article-source {
       font-size: 0.76rem;
       font-weight: 700;
@@ -177,10 +247,16 @@
       border-radius: 4px;
       text-transform: none;
     }
-    .article-date {
-      font-size: 0.78rem;
-      color: var(--muted);
+    .badge-top {
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.05rem 0.4rem;
+      border-radius: 4px;
     }
+    .article-date { font-size: 0.78rem; color: var(--muted); }
     .read-toggle {
       background: transparent;
       border: 1px solid var(--border);
@@ -192,29 +268,26 @@
       white-space: nowrap;
     }
     .read-toggle:hover { border-color: var(--accent); color: var(--text); }
-    .article-card.read .read-toggle {
-      border-color: var(--success);
-      color: var(--success);
-    }
+    .article-card.read .read-toggle { border-color: var(--success); color: var(--success); }
     .article-title a {
       color: var(--text);
       text-decoration: none;
-      font-size: 1.06rem;
+      font-size: 1.04rem;
       font-weight: 600;
       display: block;
       line-height: 1.45;
     }
     .article-title a:hover { color: var(--accent); }
     .article-snippet {
-      margin-top: 0.5rem;
-      font-size: 0.9rem;
+      margin-top: 0.45rem;
+      font-size: 0.89rem;
       color: var(--muted);
       line-height: 1.5;
     }
     .empty {
       color: var(--muted);
       text-align: center;
-      padding: 2.5rem 1rem;
+      padding: 2.2rem 1rem;
       background: var(--surface);
       border-radius: 10px;
       border: 1px dashed var(--border);
@@ -224,16 +297,54 @@
 <body>
   <div class="container">
     <header>
-      <h1>Ma Veille Personnelle</h1>
-      <div class="meta" id="last-update">Chargement...</div>
+      <div class="header-left">
+        <h1>Ma Veille Personnelle</h1>
+        <div class="meta" id="last-update">Chargement...</div>
+      </div>
+      <div class="header-actions">
+        <button class="btn" id="refresh-workflow-btn" title="Lancer une collecte GitHub Actions maintenant">↻ Actualiser</button>
+        <button class="btn" id="toggle-settings-btn">⚙ Sources</button>
+      </div>
     </header>
+
+    <div class="status-banner" id="status-banner"></div>
+
+    <!-- Panneau de paramétrage GitHub & Sources -->
+    <section class="settings-panel" id="settings-panel">
+      <div class="settings-section">
+        <h3>1. Connexion GitHub (enregistrée uniquement sur cet appareil)</h3>
+        <div class="form-grid">
+          <input type="text" class="input-field" id="gh-owner" placeholder="Pseudo GitHub (ex: JeanDupont)" />
+          <input type="text" class="input-field" id="gh-repo" placeholder="Nom du dépôt (ex: mon-outil-veille)" />
+          <input type="password" class="input-field" id="gh-token" placeholder="Token GitHub (github_pat_...)" />
+        </div>
+        <button class="btn btn-primary" id="save-gh-config-btn">Enregistrer la connexion</button>
+      </div>
+
+      <div class="settings-section">
+        <h3>2. Sources de la rubrique : <span id="settings-cat-label">Crypto</span></h3>
+        <div id="current-sources-list" style="margin-bottom: 1rem;"></div>
+
+        <div class="form-grid">
+          <select class="input-field" id="new-source-type">
+            <option value="rss">Flux RSS / Atom</option>
+            <option value="x">Compte X (@utilisateur)</option>
+          </select>
+          <input type="text" class="input-field" id="new-source-name" placeholder="Nom affiché (ou @pseudo X)" />
+          <input type="url" class="input-field" id="new-source-url" placeholder="URL du flux RSS (https://...)" />
+        </div>
+        <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+          <button class="btn btn-primary" id="add-source-btn">+ Ajouter et sauvegarder</button>
+        </div>
+      </div>
+    </section>
 
     <div class="tabs" id="tabs-container"></div>
 
     <div class="toolbar">
-      <input type="text" class="search-bar" id="search-input" placeholder="Filtrer par mot-clé ou source..." />
-      <button class="tool-btn" id="hide-read-btn" title="Afficher uniquement les articles non lus">Masquer les lus</button>
-      <button class="tool-btn" id="mark-all-btn" title="Marquer toute cette rubrique comme lue">Tout marquer lu</button>
+      <input type="text" class="input-field search-bar" id="search-input" placeholder="Filtrer par mot-clé ou source..." />
+      <button class="btn tool-btn" id="hide-read-btn">Masquer les lus</button>
+      <button class="btn tool-btn" id="mark-all-btn">Tout marquer lu</button>
     </div>
 
     <div class="ai-box">
@@ -246,23 +357,36 @@
 
   <script>
     let newsData = null;
+    let sourcesData = null;
     let currentCategory = "Crypto";
     let hideRead = false;
     const readLinks = new Set(JSON.parse(localStorage.getItem("readArticles") || "[]"));
 
+    // Configuration GitHub stockée localement sur l'appareil
+    const ghConfig = JSON.parse(localStorage.getItem("ghVeilleConfig") || '{"owner":"","repo":"","token":""}');
+    document.getElementById("gh-owner").value = ghConfig.owner;
+    document.getElementById("gh-repo").value = ghConfig.repo;
+    document.getElementById("gh-token").value = ghConfig.token;
+
+    function showStatus(msg, isError = false, autoHideMs = 6000) {
+      const banner = document.getElementById("status-banner");
+      banner.textContent = msg;
+      banner.className = `status-banner ${isError ? "error" : ""}`;
+      banner.style.display = "block";
+      if (autoHideMs > 0) {
+        setTimeout(() => { banner.style.display = "none"; }, autoHideMs);
+      }
+    }
+
     function saveReadState() {
-      // Garde les 1000 derniers liens pour éviter de saturer le localStorage
       const trimmed = [...readLinks].slice(-1000);
       localStorage.setItem("readArticles", JSON.stringify(trimmed));
     }
 
     function toggleRead(link, forceState = null) {
       const shouldBeRead = forceState !== null ? forceState : !readLinks.has(link);
-      if (shouldBeRead) {
-        readLinks.add(link);
-      } else {
-        readLinks.delete(link);
-      }
+      if (shouldBeRead) readLinks.add(link);
+      else readLinks.delete(link);
       saveReadState();
       renderTabs();
       renderContent();
@@ -272,8 +396,7 @@
       if (!dateStr) return "";
       const parsed = new Date(dateStr);
       if (isNaN(parsed.getTime())) return "";
-      const diffMs = Date.now() - parsed.getTime();
-      const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
+      const diffHours = Math.floor((Date.now() - parsed.getTime()) / (1000 * 60 * 60));
       if (diffHours < 1) return "À l'instant";
       if (diffHours < 24) return `Il y a ${diffHours} h`;
       return parsed.toLocaleDateString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
@@ -290,17 +413,15 @@
       const listItems = lines
         .filter(l => l.startsWith("- ") || l.startsWith("* "))
         .map(l => `<li>${l.slice(2)}</li>`);
-      if (listItems.length > 0) {
-        return `<ul>${listItems.join("")}</ul>`;
-      }
-      return `<p>${escaped.replace(/\n/g, "<br>")}</p>`;
+      return listItems.length > 0 ? `<ul>${listItems.join("")}</ul>` : `<p>${escaped.replace(/\n/g, "<br>")}</p>`;
     }
 
     function renderTabs() {
       const container = document.getElementById("tabs-container");
       container.innerHTML = "";
-      Object.keys(newsData.categories).forEach(cat => {
-        const articles = newsData.categories[cat].articles;
+      const categories = newsData ? Object.keys(newsData.categories) : Object.keys(sourcesData || {});
+      categories.forEach(cat => {
+        const articles = newsData?.categories[cat]?.articles || [];
         const unreadCount = articles.filter(a => !readLinks.has(a.link)).length;
         const btn = document.createElement("button");
         btn.className = `tab-btn ${cat === currentCategory ? "active" : ""}`;
@@ -309,12 +430,14 @@
           currentCategory = cat;
           renderTabs();
           renderContent();
+          renderSourcesManager();
         };
         container.appendChild(btn);
       });
     }
 
     function renderContent() {
+      if (!newsData || !newsData.categories[currentCategory]) return;
       const catData = newsData.categories[currentCategory];
       const query = document.getElementById("search-input").value.toLowerCase();
 
@@ -336,9 +459,10 @@
         return;
       }
 
-      filtered.forEach(article => {
+      filtered.forEach((article, index) => {
         const isRead = readLinks.has(article.link);
         const isX = article.source.startsWith("X @");
+        const isPriority = index < 3 && !query && !hideRead;
         const dateLabel = formatRelativeDate(article.date);
         const showSnippet = article.snippet && article.snippet.length > article.title.length + 15;
 
@@ -347,6 +471,7 @@
         card.innerHTML = `
           <div class="card-header">
             <div class="source-group">
+              ${isPriority ? `<span class="badge-top">À la une</span>` : ""}
               <span class="article-source ${isX ? "is-x" : ""}">${article.source}</span>
               ${dateLabel ? `<span class="article-date">• ${dateLabel}</span>` : ""}
             </div>
@@ -369,6 +494,184 @@
       });
     }
 
+    // ==========================================
+    // GESTION DES SOURCES & API GITHUB
+    // ==========================================
+
+    function renderSourcesManager() {
+      document.getElementById("settings-cat-label").textContent = currentCategory;
+      const container = document.getElementById("current-sources-list");
+      container.innerHTML = "";
+
+      if (!sourcesData || !sourcesData[currentCategory]) {
+        container.innerHTML = `<div class="meta">Fichier sources.json introuvable ou non chargé.</div>`;
+        return;
+      }
+
+      const catSources = sourcesData[currentCategory];
+
+      // Comptes X
+      (catSources.x_accounts || []).forEach((username, idx) => {
+        const row = document.createElement("div");
+        row.className = "source-item";
+        row.innerHTML = `
+          <div class="source-item-info"><strong>X @${username}</strong></div>
+          <button class="btn btn-danger">Supprimer</button>
+        `;
+        row.querySelector("button").onclick = async () => {
+          catSources.x_accounts.splice(idx, 1);
+          await syncSourcesWithGitHub();
+        };
+        container.appendChild(row);
+      });
+
+      // Flux RSS
+      (catSources.feeds || []).forEach((feed, idx) => {
+        const row = document.createElement("div");
+        row.className = "source-item";
+        row.innerHTML = `
+          <div class="source-item-info">
+            <strong>${feed.name}</strong>
+            <span class="source-item-url">${feed.url}</span>
+          </div>
+          <button class="btn btn-danger">Supprimer</button>
+        `;
+        row.querySelector("button").onclick = async () => {
+          catSources.feeds.splice(idx, 1);
+          await syncSourcesWithGitHub();
+        };
+        container.appendChild(row);
+      });
+    }
+
+    async function syncSourcesWithGitHub() {
+      const cfg = JSON.parse(localStorage.getItem("ghVeilleConfig") || "{}");
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        showStatus("Renseignez d'abord votre pseudo, dépôt et token GitHub ci-dessus.", true);
+        return;
+      }
+
+      showStatus("Enregistrement de sources.json sur GitHub...", false, 0);
+      const apiUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/sources.json`;
+      const headers = {
+        "Authorization": `Bearer ${cfg.token}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      };
+
+      try {
+        const getRes = await fetch(apiUrl, { headers });
+        if (!getRes.ok) throw new Error("Impossible de lire sources.json sur GitHub (vérifiez le token/dépôt).");
+        const fileData = await getRes.json();
+
+        const jsonString = JSON.stringify(sourcesData, null, 2);
+        const base64Content = btoa(unescape(encodeURIComponent(jsonString)));
+
+        const putRes = await fetch(apiUrl, {
+          method: "PUT",
+          headers,
+          body: JSON.stringify({
+            message: `Mise à jour des sources (${currentCategory}) depuis l'app`,
+            content: base64Content,
+            sha: fileData.sha
+          })
+        });
+
+        if (!putRes.ok) throw new Error("Échec de l'écriture sur GitHub.");
+        renderSourcesManager();
+        showStatus("Sources mises à jour sur GitHub ! Cliquez sur '↻ Actualiser' pour lancer une collecte.", false, 7000);
+      } catch (err) {
+        showStatus(err.message, true, 8000);
+      }
+    }
+
+    async function triggerGitHubWorkflow() {
+      const cfg = JSON.parse(localStorage.getItem("ghVeilleConfig") || "{}");
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        document.getElementById("settings-panel").classList.add("open");
+        showStatus("Configurez votre connexion GitHub pour lancer l'actualisation à distance.", true);
+        return;
+      }
+
+      const btn = document.getElementById("refresh-workflow-btn");
+      btn.disabled = true;
+      btn.textContent = "⏳ Lancement...";
+
+      try {
+        const url = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/actions/workflows/veille.yml/dispatches`;
+        const res = await fetch(url, {
+          method: "POST",
+          headers: {
+            "Authorization": `Bearer ${cfg.token}`,
+            "Accept": "application/vnd.github+json"
+          },
+          body: JSON.stringify({ ref: "main" })
+        });
+
+        if (!res.ok) throw new Error("Échec du déclenchement (vérifiez la permission Actions: Read & Write).");
+        showStatus("Collecte lancée sur GitHub ! Rechargement automatique dans 45 secondes...", false, 45000);
+
+        setTimeout(async () => {
+          await loadData();
+          btn.disabled = false;
+          btn.textContent = "↻ Actualiser";
+          showStatus("Actualités rechargées !", false, 4000);
+        }, 45000);
+      } catch (err) {
+        showStatus(err.message, true, 8000);
+        btn.disabled = false;
+        btn.textContent = "↻ Actualiser";
+      }
+    }
+
+    // Événements UI
+    document.getElementById("toggle-settings-btn").addEventListener("click", () => {
+      document.getElementById("settings-panel").classList.toggle("open");
+      renderSourcesManager();
+    });
+
+    document.getElementById("save-gh-config-btn").addEventListener("click", () => {
+      const newCfg = {
+        owner: document.getElementById("gh-owner").value.trim(),
+        repo: document.getElementById("gh-repo").value.trim(),
+        token: document.getElementById("gh-token").value.trim()
+      };
+      localStorage.setItem("ghVeilleConfig", JSON.stringify(newCfg));
+      showStatus("Paramètres GitHub enregistrés sur cet appareil.");
+    });
+
+    document.getElementById("new-source-type").addEventListener("change", (e) => {
+      const urlInput = document.getElementById("new-source-url");
+      urlInput.style.display = e.target.value === "x" ? "none" : "block";
+    });
+
+    document.getElementById("add-source-btn").addEventListener("click", async () => {
+      if (!sourcesData) return;
+      const type = document.getElementById("new-source-type").value;
+      const nameInput = document.getElementById("new-source-name");
+      const urlInput = document.getElementById("new-source-url");
+
+      if (type === "x") {
+        const handle = nameInput.value.trim().replace(/^@/, "");
+        if (!handle) return showStatus("Indiquez un nom de compte X.", true);
+        sourcesData[currentCategory].x_accounts = sourcesData[currentCategory].x_accounts || [];
+        if (!sourcesData[currentCategory].x_accounts.includes(handle)) {
+          sourcesData[currentCategory].x_accounts.push(handle);
+        }
+      } else {
+        const name = nameInput.value.trim();
+        const url = urlInput.value.trim();
+        if (!name || !url) return showStatus("Indiquez le nom et l'URL du flux RSS.", true);
+        sourcesData[currentCategory].feeds = sourcesData[currentCategory].feeds || [];
+        sourcesData[currentCategory].feeds.push({ name, url });
+      }
+
+      nameInput.value = "";
+      urlInput.value = "";
+      await syncSourcesWithGitHub();
+    });
+
+    document.getElementById("refresh-workflow-btn").addEventListener("click", triggerGitHubWorkflow);
     document.getElementById("search-input").addEventListener("input", renderContent);
 
     document.getElementById("hide-read-btn").addEventListener("click", (e) => {
@@ -379,26 +682,42 @@
     });
 
     document.getElementById("mark-all-btn").addEventListener("click", () => {
-      const articles = newsData.categories[currentCategory].articles;
+      const articles = newsData?.categories[currentCategory]?.articles || [];
       articles.forEach(a => readLinks.add(a.link));
       saveReadState();
       renderTabs();
       renderContent();
     });
 
-    async function init() {
+    async function loadData() {
       try {
-        const response = await fetch("./news.json?t=" + Date.now());
-        newsData = await response.json();
+        const [newsRes, sourcesRes] = await Promise.all([
+          fetch("./news.json?t=" + Date.now()),
+          fetch("./sources.json?t=" + Date.now()).catch(() => null)
+        ]);
+        newsData = await newsRes.json();
+        if (sourcesRes && sourcesRes.ok) {
+          sourcesData = await sourcesRes.json();
+        }
         document.getElementById("last-update").textContent = `Mis à jour le ${newsData.updated_at}`;
         renderTabs();
         renderContent();
+        renderSourcesManager();
       } catch (err) {
         document.getElementById("last-update").textContent = "En attente de la première collecte...";
       }
     }
 
-    init();
+    // Enregistrement du Service Worker (PWA)
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.error("Erreur Service Worker :", err);
+        });
+      });
+    }
+
+    loadData();
   </script>
 </body>
 </html>
