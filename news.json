@@ -1,50 +1,50 @@
 {
-  "updated_at": "09/12/2026 à 20:31 UTC",
+  "updated_at": "10/12/2026 à 22:20 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Macroéconomie et régulation : La Fed relève ses taux malgré les pressions politiques, tandis que la DGCCRF sanctionne une entreprise pour publicité crypto non conforme.\n- Sécurité post-quantique : Une mobilisation majeure se met en place avec 83 entreprises (dont Coinbase et Ripple) qui s'engagent pour la sécurité post-quantique, un enjeu crucial pour l'avenir du Bitcoin.\n- Actualité des plateformes : Binance corrige une faille de sécurité critique, Revolut X lance les contrats à terme en Europe, et GameStop liquide l'intégralité de ses positions en bitcoins.",
+      "summary": "- Chute du Bitcoin sous les 50 000 dollars suite à la hausse des taux de la Fed et vagues massives de liquidations au T4.\n- Accélération de la transition vers la sécurité quantique pour le Bitcoin et Ethereum face aux menaces futures.\n- Implication croissante des acteurs institutionnels traditionnels (Société Générale-FORGE) et renforcement de la surveillance réglementaire (Maxine Waters).\n- Incidents de sécurité majeurs (violation de données chez Nestlé) et cessions d'actifs remarquées par de grandes entreprises (GameStop).",
       "articles": [
         {
-          "source": "The Block",
-          "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-          "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-          "snippet": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
-          "date": "Wed, 09 Dec 2026 20:23:39 +0000"
+          "source": "Cryptoast",
+          "title": "Le Bitcoin retombe sous les 50 000 dollars après la hausse des taux de la Fed",
+          "link": "https://cryptoast.fr/bitcoin-sous-50000-dollars-hausse-taux-fed/",
+          "snippet": "Après avoir dépassé les 51 000 dollars hier, le Bitcoin est retombé sous les 48 000 dollars ce jeudi, tandis que le Nasdaq et le S&P 500 cédaient plus de 2 % en séance. La Réserve fédérale américaine vient de relever son taux directeur et ses nouvelles projections laissent entrevoir deux hausses sup",
+          "date": "Thu, 10 Dec 2026 20:57:13 +0000"
         },
         {
           "source": "The Block",
-          "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-          "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-          "snippet": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
-          "date": "Wed, 09 Dec 2026 19:27:10 +0000"
+          "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+          "snippet": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+          "date": "Thu, 10 Dec 2026 18:41:19 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Comment protéger vos bitcoins contre la menace quantique ? Guide complet",
-          "link": "https://cryptoast.fr/comment-proteger-vos-bitcoins-contre-la-menace-quantique/",
-          "snippet": "Un ordinateur quantique suffisamment puissant pourrait un jour retrouver la clé privée de certaines adresses Bitcoin. Tous les bitcoins ne sont pourtant pas exposés de la même manière : tout dépend de la visibilité de votre clé publique sur la blockchain. Une grande partie de ce risque peut donc êtr",
-          "date": "Wed, 09 Dec 2026 14:30:08 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-          "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-          "snippet": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-          "date": "Wed, 09 Dec 2026 19:41:09 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
-          "snippet": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
-          "date": "Wed, 09 Dec 2026 17:53:01 +0000"
+          "title": "Coinbase prévoit de rendre les bitcoins qu’elle conserve résistants au quantique d’ici le 19 janvier 2027",
+          "link": "https://cryptoast.fr/coinbase-migration-post-quantique-bitcoin-janvier-2027/",
+          "snippet": "Face à la menace quantique qui agite le marché crypto depuis l’alerte de la NSA de début décembre, Coinbase prépare sa riposte. La plateforme d’échange détaille dans un communiqué sa migration vers des portefeuilles moins exposés à la menace quantique, rejoint le groupe de travail de Solana et finan",
+          "date": "Thu, 10 Dec 2026 14:45:10 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Après Binance, la DGCCRF sanctionne Chain of Events de 375 000 € pour publicité crypto non conforme",
-          "link": "https://cryptoast.fr/dgccrf-amende-375000-euros-chain-of-events-paris-blockchain-week-mica/",
-          "snippet": "La répression des fraudes poursuit son offensive contre la publicité crypto non conforme. Après Binance France, c'est au tour de Chain of Events d'écoper d'une amende administrative de 375 000 euros. On reproche à l'organisateur de la Paris Blockchain Week d'avoir mis en avant cinq plateformes dépou",
-          "date": "Wed, 09 Dec 2026 18:35:04 +0000"
+          "title": "Déclaré mort 556 fois, Bitcoin peut-il sortir renforcé de la menace quantique ?",
+          "link": "https://cryptoast.fr/bitcoin-mort-556-fois-menace-quantique/",
+          "snippet": "En 2011, alors que le bitcoin valait 2,55 dollars, The Economist annonçait l’éclatement de sa bulle. Quinze ans plus tard, l’hebdomadaire se demande à nouveau si Bitcoin est mort. Cette fois, la menace quantique pourrait pousser le réseau à renforcer la protection des fonds. L’article Déclaré mort 5",
+          "date": "Thu, 10 Dec 2026 11:00:14 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Société Générale-FORGE ouvre l’achat et la vente de Bitcoin, Solana et Ethereum aux institutionnels",
+          "link": "https://cryptoast.fr/sg-forge-achat-vente-cryptomonnaies-sg-markets/",
+          "snippet": "Société Générale-FORGE ouvre l’achat, la vente et l’échange de cryptomonnaies à ses clients institutionnels et professionnels. Depuis SG Markets, ils peuvent désormais négocier du Bitcoin, de l’Ether et du SOL, puis en confier la conservation à la filiale. L’article Société Générale-FORGE ouvre l’ac",
+          "date": "Thu, 10 Dec 2026 14:35:08 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+          "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+          "snippet": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
+          "date": "Thu, 10 Dec 2026 17:28:01 +0000"
         },
         {
           "source": "Journal du Coin",
@@ -54,257 +54,327 @@
           "date": "Wed, 09 Dec 2026 10:30:00 +0000"
         },
         {
-          "source": "Cryptoast",
-          "title": "Revolut X lance les contrats à terme crypto en Europe avec un levier jusqu’à x10",
-          "link": "https://cryptoast.fr/revolut-x-futures-crypto-effet-levier-europe/",
-          "snippet": "Revolut X lance les contrats à terme sur dix cryptomonnaies, dont le Bitcoin et l’Ether, avec un effet de levier pouvant atteindre x10. Le service est accessible 24 heures sur 24 dans plusieurs pays européens, mais sa disponibilité en France reste à confirmer. L’article Revolut X lance les contrats ",
-          "date": "Wed, 09 Dec 2026 14:25:43 +0000"
+          "source": "The Block",
+          "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+          "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+          "snippet": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+          "date": "Thu, 10 Dec 2026 18:57:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
-          "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-          "snippet": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
-          "date": "Wed, 09 Dec 2026 18:43:49 +0000"
+          "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+          "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+          "snippet": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
+          "date": "Thu, 10 Dec 2026 20:40:56 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
+          "link": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+          "snippet": "An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
+          "date": "Thu, 10 Dec 2026 17:40:03 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "David Lisnard double Marine Le Pen sur Polymarket et Kalshi: que révèlent les gros paris ?",
-          "link": "https://cryptoast.fr/david-lisnard-marine-le-pen-polymarket-gros-paris/",
-          "snippet": "David Lisnard a brièvement dépassé Marine Le Pen sur Polymarket. Selon les données recueillies par Cryptoast, cinq portefeuilles ont concentré 61 % des achats nets parmi les gros opérateurs qui ont misé en sa faveur. Cette concentration invite à la prudence sur la portée de la hausse. L’article Davi",
-          "date": "Wed, 09 Dec 2026 15:50:15 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "OKX distribue 300 000 $ en tokens Saturn : comment en obtenir ?",
-          "link": "https://cryptoast.fr/okx-distribue-300-000-en-tokens-saturn-comment-en-obtenir/",
-          "snippet": "OKX liste la crypto Saturn et lance au même moment un X Drops de 2 millions de tokens, soit environ 300 000 $, jusqu'au 14 décembre. Chaque participant peut recevoir jusqu'à 2 500 STRN par jour (environ 375 $). Voici comment participer et récupérer votre part. L’article OKX distribue 300 000 $ en to",
-          "date": "Wed, 09 Dec 2026 15:30:47 +0000"
+          "title": "Roy van Krimpen nommé COO d'OKX Europe : l'exchange vise la 1re place en Europe",
+          "link": "https://cryptoast.fr/roy-van-krimpen-nomme-coo-okx-europe-exchange-vise-la-1re-place-en-europe/",
+          "snippet": "OKX Europe a annoncé le 3 décembre la nomination de Roy van Krimpen au poste de Chief Operating Officer (COO). Déjà deuxième application de trading crypto la plus téléchargée en Europe cette année selon Sensor Tower, l'exchange affiche désormais un objectif clair : devenir la première plateforme cry",
+          "date": "Thu, 10 Dec 2026 12:30:41 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Déploiement réussi de la mise à jour Supernova sur le mainnet avec des blocs de 600ms et une finalité de 170ms.\n- Annonce de l'alpha de VibeOX sur une Lightspeed Chain, permettant la création d'applications par IA.\n- Commémoration du lancement historique du réseau principal le 30 juillet 2020.\n- Lancement des \"Builders Office Hours\" pour accompagner les fondateurs Web3 sur la stratégie et le développement.",
+      "summary": "- Flux d'actualités dominé par des publications liées à des index de recherche et outils web.\n- Annonces de gouvernance bancaire tierce recensées via les sources communautaires.\n- Absence d'annonces techniques majeures ou de mises à jour de protocole notables pour MultiversX sur cette période.",
       "articles": [
         {
           "source": "X @MultiversX (Index)",
-          "title": "Last week in MultiversX 🌍 🚀 Supernova is live on mainnet: 600ms blocks, averaging 170ms finality 📺 A New Genesis: the launch broadcast 🧮 Meet the Finance Computer + intro + explainer 📣 Mainnet v2.0.7.0 + v2.0.8.0 shipped...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FcHQ3bVg0RTNXLUJMV3N5RG5YZVJCZG9zNEhLZ19mekV4RjFFanAyejhLdzJUb3JJRlZKa211VTFjNHJDVzc1THJPZTN5MXQxSW5zR2RkTFJrQ1lxck0ySw?oc=5",
-          "snippet": "Last week in MultiversX 🌍 🚀 Supernova is live on mainnet: 600ms blocks, averaging 170ms finality 📺 A New Genesis: the launch broadcast 🧮 Meet the Finance Computer + intro + explainer 📣 Mainnet v2.0.7.0 + v2.0.8.0 shipped ahead of activation 📡 Superno X",
-          "date": "Mon, 14 Sep 2026 07:00:00 GMT"
+          "title": "Bing",
+          "link": "https://www.bing.com/webhp",
+          "snippet": "Bing helps you turn information into action, making it faster and easier to go from searching to doing.",
+          "date": "jeu., 10 déc. 2026 17:43:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play ...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OdEJlcmhWMHZqTDUwMHUyc3BJU2hIcTJOWFdTTE1HZTNZVFQ4MGJwQjBNM3NieldDNWpCbnBHNDI5TU1XOGJSeGxuZGFzazZSQUNzSXMxWEhvbWlvWW5vcw?oc=5",
-          "snippet": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play around as a guest. ✅ Live app creation X",
-          "date": "Thu, 05 Jun 2025 07:00:00 GMT"
+          "title": "Bing",
+          "link": "https://www.bing.com/RelatedSearch",
+          "snippet": "Bing",
+          "date": "mar., 08 déc. 2026 21:42:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Class of 2020. If your wallet's first transaction was in 2020, this is your class: the year mainnet launched. The genesis block was 30 July 2020, 14:00 UTC. What happened that year, event by event: 👇 - X",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80a3djMDBQYjVJT0VpdnhncVFmcTRtQlNQZGg5VzRkcGhlLTFTaHREX1hYeXZNSVc0QTlyazU0NmFMX05XNzhVck1lNEJoc29xS1hSd3Z6Q3p0S1dUM2ZQQ2E2cTdadXVXdnU4?oc=5",
-          "snippet": "Class of 2020. If your wallet's first transaction was in 2020, this is your class: the year mainnet launched. The genesis block was 30 July 2020, 14:00 UTC. What happened that year, event by event: 👇 X",
-          "date": "Thu, 03 Sep 2026 07:00:00 GMT"
+          "title": "Microsoft Edge Add-ons - bing+related+search+version",
+          "link": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
+          "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
+          "date": "mar., 08 déc. 2026 22:46:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Working on the launch strategy, looking to scale further, or simply in need of a brainstorming session? Builders Office Hours hosted by @SeverMM is here to help, with any non-technical aspect of your Web3 startup. Feel f...",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMGt4UXkyVUF5Slo4bFlSZHVNSl9DaHpMUU80UVJ5YlRrWm5kTkR6djgtS3NYYWExbzRYcU1xQUc1dmQ4VjhfVmhhR3IyczYzQ0ozQTBqcTZTaDc4dVVwOWZUQm9mUGllMkxJ?oc=5",
-          "snippet": "Working on the launch strategy, looking to scale further, or simply in need of a brainstorming session? Builders Office Hours hosted by @SeverMM is here to help, with any non-technical aspect of your Web3 startup. Feel free to book a time slot: https://t.co/YPni X",
-          "date": "Mon, 22 Jan 2024 08:00:00 GMT"
+          "title": "Search - Microsoft Bing",
+          "link": "https://www.ca.bing.com/",
+          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
+          "date": "mer., 09 déc. 2026 06:32:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Adoption, interesting - X",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QenlSQm5vd3pTbzlmM25Oa2c4ZlFsQjlVajVjU3lXSTA0MGhMakhVbnV2djBtb0dvVnNWOVU0ajVrRUMtNmtBZmxSRjUzN2R1QTFTSFdGOHdCTDl3N0RYTQ?oc=5",
-          "snippet": "Adoption, interesting X",
-          "date": "Tue, 08 Dec 2026 14:21:10 GMT"
+          "title": "Microsoft Bing | Get to know Bing",
+          "link": "https://www.microsoft.com/en-us/bing",
+          "snippet": "Faster, smarter browsing, tailored just for you: Discover a new level of browsing with Bing on Edge. Enjoy lightning-fast search results, enhanced privacy features, and personalized content that adapts to your needs.",
+          "date": "mar., 08 déc. 2026 14:04:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Search - Microsoft Bing",
+          "link": "https://edgeservices.bing.com/",
+          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
+          "date": "lun., 07 déc. 2026 21:22:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Search - Bing",
+          "link": "https://www.bing.com/DefaultSearchEngine",
+          "snippet": "Enjoy AI-powered search and earning Microsoft rewards with every search",
+          "date": "lun., 07 déc. 2026 17:18:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Bing Search Testing Related Searches Based On Your Browsing",
+          "link": "https://www.seroundtable.com/bing-related-searches-based-on-your-browsing-42302.html",
+          "snippet": "Bing is testing showing \"Related searches based on your browsing\" similar to how Google is/was showing this a few months ago. In Bing's test, this is below the Microsoft Ads in the search...",
+          "date": "jeu., 15 oct. 2026 07:08:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Guidance for retiring Microsoft Search in Bing for your organization",
+          "link": "https://learn.microsoft.com/en-us/microsoftsearch/retirement-microsoft-search-bing",
+          "snippet": "Even though Microsoft Search in Bing is retired, Microsoft Copilot Search is now available to quickly find relevant results from your organization. Copilot Search is an AI-powered universal search experience optimized for your organization.",
+          "date": "ven., 23 sept. 2022 06:37:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Search - Bing Blog | This is a place devoted to giving you deeper ...",
+          "link": "https://blogs.bing.com/search/",
+          "snippet": "This is a place devoted to giving you deeper insight into the news, trends, people and technology behind Bing.",
+          "date": "mer., 09 déc. 2026 04:44:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Triodos Bank appoints Marcel Zuidam as Chief Executive Officer",
+          "link": "https://www.triodos.com/en/press-releases/2024/triodos-bank-appoints-marcel-zuidam-as-chief-executive-officer",
+          "snippet": "Marcel Zuidam brings more than 30 years of experience in the banking industry. He joins from Nationale-Nederlanden Bank, where he has been the Chief Executive Officer since 2019. In this role he was responsible for the transformation to a digital bank with a broadened retail banking offering.",
+          "date": "mer., 09 déc. 2026 10:06:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Triodos Bank - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Triodos_Bank",
+          "snippet": "Triodos also offer conventional personal current accounts and business banking services. Triodos has an active international department, supporting microfinance initiatives across the developing world. Triodos is the only commercial bank in the UK to provide an annual list of all the loans the bank ",
+          "date": "jeu., 10 déc. 2026 07:28:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Marcel Zuidam - Chief Executive Officer at Triodos Bank | LinkedIn",
+          "link": "https://nl.linkedin.com/in/marcel-zuidam",
+          "snippet": "Chief Executive Officer at Triodos Bank · Ervaring: Triodos Bank · Locatie: Randstad · 500+ connecties op LinkedIn. Bekijk het profiel van Marcel Zuidam op LinkedIn, een professionele...",
+          "date": "mer., 09 déc. 2026 20:36:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "The Supervisory Board of Triodos Bank N.V. intends to ... - LinkedIn",
+          "link": "https://www.linkedin.com/posts/triodos-bank_the-supervisory-board-of-triodos-bank-nv-activity-7290622488063987712-dtoN",
+          "snippet": "Marcel Zuidam: \"I am excited to join Triodos Bank with its unique identity, as a values-based, impact driven organisation and the only B Corp certified bank in the Netherlands.",
+          "date": "jeu., 26 nov. 2026 10:36:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Mark Clayton - Chief Executive Officer, Triodos Bank UK | LinkedIn",
+          "link": "https://uk.linkedin.com/in/mark-e-j-clayton",
+          "snippet": "As Chief Executive Officer of Triodos Bank UK, I am proud to lead a mission‑driven bank committed to using finance to create positive social, environmental and economic impact. I am an...",
+          "date": "mer., 09 déc. 2026 14:24:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Emmanuel Macron envisage de modifier les dates de la présidentielle 2027 face à la pression.\n- Le Rassemblement national refuse de voter les motions de censure de la gauche sur le budget.\n- Alerte sur la cybersécurité face aux menaces croissantes de l'intelligence artificielle.\n- Disparition de Ginette Kolinka, grande figure de la mémoire de la Shoah, à 101 ans.",
+      "summary": "- Sébastien Lecornu annonce un effort budgétaire supplémentaire de 4 milliards d'euros pour 2027.\n- David Lisnard se positionne pour la présidentielle 2027 en plaidant pour une primaire de la droite.\n- La Cour de cassation fixe au 4 mars 2027 l'examen du pourvoi de Marine Le Pen.\n- Gadi Eisenkot est officiellement investi Premier ministre d'Israël, écartant Benyamin Nétanyahou.",
       "articles": [
         {
-          "source": "Le Monde",
-          "title": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
-          "snippet": "Le chef de l’Etat a demandé, mercredi 9 décembre, au ministre de l’intérieur, Laurent Nuñez, de « procéder à de nouvelles consultations » sur le calendrier électoral, alors que le choix du 2 mai pour la tenue du second tour du scrutin est vivement contesté depuis plusieurs semaines.",
-          "date": "Wed, 09 Dec 2026 18:37:16 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "EN DIRECT, budget 2027 : le groupe RN ne votera pas les motions de censure déposées par la gauche",
-          "link": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
-          "snippet": "Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur l’article liminaire de la première partie du projet de budget de la « Sécu », déclenchant le dépôt de deux motions de censure, qui seront examinées vendredi à 9 heures.",
-          "date": "Wed, 09 Dec 2026 20:19:45 +0100"
-        },
-        {
           "source": "Franceinfo",
-          "title": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
-          "link": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
-          "date": "Wed, 09 Dec 2026 19:31:27 +0100"
+          "title": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+          "link": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+          "snippet": "L'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 milliards initialement prévus.",
+          "date": "Thu, 10 Dec 2026 20:57:18 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
-          "link": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
-          "snippet": "Vulnérabilités, attaques automatisées, menaces sur le chiffrement : depuis plusieurs mois et les progrès exponentiels de l’intelligence artificielle en matière de cybersécurité, les signaux d’alerte se multiplient.",
-          "date": "Wed, 09 Dec 2026 19:30:00 +0100"
+          "title": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, continue de prôner une primaire de la droite et du centre",
+          "link": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
+          "snippet": "Le candidat Nouvelle Energie est l’invité de « L’Heure de vérité ». Il est revenu sur son intention supprimer 400 000 postes de fonctionnaires et la moitié des agences de l’Etat ou des services décentralisés l’État. Le candidat libéral a également défendu une part de capitalisation dans le système d",
+          "date": "Thu, 10 Dec 2026 18:35:22 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
-          "link": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le \"buzz Lisnard\" et l'organisation de sa campagne numérique.",
-          "date": "Wed, 09 Dec 2026 19:16:42 +0100"
+          "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+          "link": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
+          "date": "Thu, 10 Dec 2026 23:15:52 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Violemment attaqué, le chancelier Friedrich Merz se défend d’avoir contribué à la victoire du dirigeant d’extrême droite en Saxe-Anhalt",
-          "link": "https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-chancelier-friedrich-merz-se-defend-d-avoir-contribue-a-la-victoire-du-dirigeant-d-extreme-droite-en-saxe-anhalt_6819843_3210.html",
-          "snippet": "Alors que l’élection d’Ulrich Siegmund s’est faite avec les voix de cinq élus non issus de l’AfD, les regards se tournent vers le parti chrétien-démocrate du chancelier allemand. Celui-ci se retranche derrière le secret du vote.",
-          "date": "Wed, 09 Dec 2026 21:02:21 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Julien, un homme de 25 ans, a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
-          "date": "Wed, 09 Dec 2026 20:54:01 +0100"
+          "title": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+          "snippet": "Cette date serait retenue si aucune question prioritaire de constitutionnalité (QPC) n’est transmise au Conseil constitutionnel la semaine prochaine à l’issue de l’audience spécifique, a indiqué la Cour, jeudi, dans un communiqué.",
+          "date": "Thu, 10 Dec 2026 20:23:41 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
-          "link": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
-          "snippet": "Ballerines, musiciens, solistes, costumières, machinistes s’activaient dans le théâtre, en plein cœur historique de la capitale ukrainienne, quand, le 2 décembre, un drone à réaction russe s’est abattu à 15 mètres de l’édifice, tuant un instrumentiste. « Le Monde » a reconstitué l’après-midi funeste",
-          "date": "Wed, 09 Dec 2026 17:29:02 +0100"
+          "title": "EN DIRECT, Israël : Gadi Eisenkot officiellement investi chef du gouvernement par un vote de la Knesset",
+          "link": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
+          "snippet": "L’ancien général a obtenu jeudi la confiance du Parlement israélien et devient premier ministre, faisant de Benyamin Nétanyahou le nouveau chef de l’opposition. Lors d’un discours au Parlement, où il a été chahuté, M. Eisenkot s’est engagé à agir contre l’Iran et le Hamas palestinien, tout en oeuvra",
+          "date": "Thu, 10 Dec 2026 18:46:27 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-          "link": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.",
-          "date": "Wed, 09 Dec 2026 21:07:21 +0100"
+          "title": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+          "link": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Sur les 120 députés que compte la Knesset, 58 ont voté pour le nouveau gouvernement, et 50 contre, les 12 autres s'étant abstenus ou étant absents.",
+          "date": "Thu, 10 Dec 2026 21:28:32 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Creux bleutés, champ magnétique, glaces aux pôles... Les mystères de Mercure bientôt révélés par la sonde BepiColombo",
-          "link": "https://www.franceinfo.fr/sciences/astronomie/creux-bleutes-champ-magnetique-glaces-aux-poles-les-mysteres-de-mercure-bientot-reveles-par-la-sonde-bepicolombo_8321295.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Après un lancement en 2018, la mission des agences spatiales européenne et japonaise arrive enfin dans les environs de la première planète du système solaire.",
-          "date": "Wed, 09 Dec 2026 16:26:45 +0100"
+          "title": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
+          "link": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le nombre de sans-abri, en France hexagonale, a doublé en dix. La fondatrice de l'association Anne Lorient, ancienne sans-abri, explique les difficultés que rencontrent les sans domiciles fixes.",
+          "date": "Thu, 10 Dec 2026 20:01:47 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
+          "link": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
+          "snippet": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
+          "date": "Thu, 10 Dec 2026 21:00:53 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Comment vit-on à Kiev, sous les bombes russes ? Les sirènes y retentissent jusqu’à dix fois par jour. À chaque alerte, il faut mettre les enfants à l’abri et trouver les mots pour les rassurer. Les plus jeunes n’ont connu que la guerre. Notre équipe sur place a rencontré ces familles.",
+          "date": "Thu, 10 Dec 2026 21:42:11 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "En Afrique du Sud, le terrible scientifique « Dr. Death », un fantôme de l’apartheid qui ravive les blessures du passé",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/10/en-afrique-du-sud-le-terrible-scientifique-dr-death-un-fantome-de-l-apartheid-qui-ravive-les-blessures-du-passe_6820220_3212.html",
+          "snippet": "Wouter Basson, acquitté lors de la transition post-apartheid alors qu’il avait dirigé le programme secret d’armes chimiques et bactériologiques du pays, donne aujourd’hui des conférences lors desquelles il revient, sans remords, sur son rôle dans ce projet. Des prises de parole qui reposent la quest",
+          "date": "Thu, 10 Dec 2026 06:00:29 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques au Proche-Orient : le bras de fer entre le Hezbollah et l'État libanais se durcit, devenant un enjeu existentiel pour le gouvernement.\n- Diplomatie et politique internationale : vifs échanges entre Washington et Kiev après des critiques de Volodymyr Zelensky envers Donald Trump, et recompositions politiques en Israël.\n- Enjeux climatiques et énergétiques : inquiétudes mondiales face au niveau historiquement bas de la banquise et controverses autour du grand chantier nucléaire en France.\n- Stabilité européenne et sociale : vives critiques en Allemagne suite à l'accession de l'extrême droite (AfD) au pouvoir dans un Land de l'Est, et crise sanitaire et énergétique en Iran.",
+      "summary": "- Événement géopolitique majeur : Gadi Eisenkot renverse Benjamin Netanyahu et devient le nouveau Premier ministre d'Israël.\n- Le Canada durcit sa diplomatie et dévoile la création de son tout premier service de renseignement extérieur.\n- Escalade du conflit en Ukraine avec une frappe ukrainienne meurtrière sur la ville russe de Taganrog.\n- Le patron d'Anthropic, Dario Amodei, est désigné personnalité de l'année par le magazine \"Time\", soulignant l'impact mondial de l'IA.",
       "articles": [
         {
-          "source": "Courrier International",
-          "title": "Au Liban, le bras de fer entre le Hezbollah et l’État se durcit",
-          "link": "https://www.courrierinternational.com/article/politique-au-liban-le-bras-de-fer-entre-le-hezbollah-et-l-etat-se-durcit_294114",
-          "snippet": "Pour le neuvième jour consécutif, les manifestations orchestrées par le “parti de Dieu” se poursuivent au Liban, marquées par des blocages de routes, des pneus enflammés et des tensions avec les forces de l’ordre. L’enjeu de cette nouvelle épreuve de force est de taille, aussi bien pour le parti pro",
-          "date": "Wed, 09 Dec 2026 18:22:08 +0100"
-        },
-        {
           "source": "France 24",
-          "title": "Liban : l'État peut-il tenir tête au Hezbollah ?",
-          "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah",
-          "snippet": "La tension reste forte au Liban. Des partisans du Hezbollah bloquent plusieurs axes routiers, notamment l’accès à l’aéroport de Beyrouth. L’armée a rouvert certaines routes. Ce bras de fer avec le gouvernement intervient après le renvoi en justice de treize personnes soupçonnées de trafic d’explosif",
-          "date": "Wed, 09 Dec 2026 19:39:23 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
-          "link": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
-          "snippet": "La décision du pouvoir libanais de renvoyer devant la Cour de justice 13 personnes soupçonnées d'avoir acheminé en contrebande des explosifs pour le compte du Hezbollah a provoqué une vague de contestation, marquée par des manifestations et des blocages routiers à Beyrouth. Malgré les risques et les",
-          "date": "Wed, 09 Dec 2026 18:58:05 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Nucléaire : le “chantier énergétique du siècle” de Macron suscite la méfiance",
-          "link": "https://www.courrierinternational.com/article/vu-de-l-etranger-nucleaire-le-chantier-energetique-du-siecle-de-macron-suscite-la-mefiance_294166",
-          "snippet": "Mardi 8 décembre, le président de la République a annoncé la construction de huit réacteurs nucléaires EPR2 supplémentaires, en plus des six déjà prévus. Un projet qui vise à garantir la souveraineté énergétique de la France, mais qui laisse sceptique une partie de la presse internationale.",
-          "date": "Wed, 09 Dec 2026 19:22:14 +0100"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "date": "Wed, 09 Dec 2026 19:25:51 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-          "date": "Wed, 09 Dec 2026 15:45:58 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-          "date": "Wed, 09 Dec 2026 18:53:01 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "L’Italie importe-t-elle massivement du métal issu des ruines de Gaza ?",
-          "link": "https://www.courrierinternational.com/article/enquete-l-italie-importe-t-elle-massivement-du-metal-issu-des-ruines-de-gaza_294233",
-          "snippet": "Les quantités de ferraille arrivant dans les ports italiens en provenance d’Israël ont fortement augmenté ces derniers mois. Des débris qui pourraient provenir des décombres de la bande de Gaza, selon l’ONG Euro-Med Human Rights Monitor. Le quotidien italien “La Repubblica” a tenté d’en savoir plus.",
-          "date": "Wed, 09 Dec 2026 18:05:06 +0100"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "date": "Wed, 09 Dec 2026 12:49:43 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "La banquise atteint son plus bas niveau: quelles conséquences pour le climat?",
-          "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261209-la-banquise-atteint-son-plus-bas-niveau-quelles-cons%C3%A9quences-pour-le-climat",
-          "snippet": "Le rapport de référence sur la surveillance de la banquise conclut qu'elle décroît de plus en plus rapidement. En mars dernier elle atteignait une surface historiquement faible pour une sortie d'hiver. Donald Trump a tenté d'empêcher la publication de ces informations en conduisant l'agence américai",
-          "date": "Wed, 09 Dec 2026 18:16:32 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "🔴 La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-          "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+          "title": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
+          "link": "https://www.france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
           "snippet": "",
-          "date": "Wed, 09 Dec 2026 19:48:29 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-          "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-          "snippet": "Rescapée du camp d'Auschwitz-Birkenau, Ginette Kolinka est morte mercredi à l'âge de 101 ans. L'une des dernières déportées juives de France parcourait inlassablement les écoles depuis une vingtaine d'années pour raconter son histoire aux plus jeunes et les sensibiliser à la lutte contre toute forme",
-          "date": "Wed, 09 Dec 2026 19:47:32 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Au Canada, des écureuils voleurs de lumières ont-ils saboté une fête de noël ?",
-          "link": "https://www.courrierinternational.com/article/nature-au-canada-des-ecureuils-voleurs-de-lumieres-ont-ils-sabote-une-fete-de-noel_294280",
-          "snippet": "À Airdrie, ville canadienne située non loin de Calgary, les organisateurs d’un festival de lumières de Noël en plein air ont vu leurs illuminations disparaître des arbres où elles étaient placées. Les responsables de ce vol indigne ne seraient autres que des écureuils, assurent les locaux.",
-          "date": "Wed, 09 Dec 2026 19:31:34 +0100"
+          "date": "Thu, 10 Dec 2026 20:16:09 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-          "date": "Wed, 09 Dec 2026 19:29:10 GMT"
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+          "date": "Thu, 10 Dec 2026 21:51:00 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Israël : les nerfs d'acier de Gadi Eisenkot pour détrôner Benjamin Netanyahu",
+          "link": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+          "snippet": "L'ancien général Gadi Eisenkot a été désigné, jeudi, Premier ministre d'Israël avec la promesse de tourner la page du long règne de Benjamin Netanyahu, qui a profondément divisé le pays et terni son image à l'international. Au cours de la campagne électorale et de la difficile formation du gouvernem",
+          "date": "Thu, 10 Dec 2026 21:28:16 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Israël : les intox de Netanyahu pour saboter l'alliance entre Eisenkot et les partis arabes",
+          "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261210-isra%C3%ABl-les-intox-de-netanyahu-pour-saboter-l-alliance-entre-eisenkot-et-les-partis-arabes",
+          "snippet": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël après avoir obtenu la confiance de la Knesset, plus d'un mois après les élections. Dans cet intervalle, son prédécesseur Benyamin Netanyahu a pourtant tenté de saboter l'alliance politique avec les partis arabes. Pour cela, le leader du Liko",
+          "date": "Thu, 10 Dec 2026 20:51:42 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Semaine du 10 au 16 décembre 2026",
-          "link": "https://www.courrierinternational.com/horoscope/semaine-du-10-au-16-decembre-2026_291430",
-          "snippet": "Desquelles de tes qualités le monde devrait-il s’inspirer ?",
-          "date": "Wed, 09 Dec 2026 20:00:07 +0100"
+          "title": "Le Canada dévoile sa nouvelle politique étrangère : “l’ère de l’altruisme est terminée”",
+          "link": "https://www.courrierinternational.com/article/diplomatie-le-canada-devoile-sa-nouvelle-politique-etrangere-l-ere-de-l-altruisme-est-terminee_294469",
+          "snippet": "Pour la première fois en vingt ans, le gouvernement canadien a mis à jour sa doctrine de politique étrangère, confirmant autant sa volonté de s’éloigner des États-Unis que d’accorder la priorité à ses intérêts. Un virage qui porte la marque du Premier ministre, Mark Carney, selon la presse.",
+          "date": "Thu, 10 Dec 2026 18:35:18 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+          "date": "Thu, 10 Dec 2026 18:01:01 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+          "date": "Thu, 10 Dec 2026 19:23:11 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Dario Amodei, patron d’Anthropic, désigné personnalité de l’année par le magazine “Time”",
+          "link": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
+          "snippet": "Le directeur d’Anthropic, l’entreprise spécialisée dans l’intelligence artificielle qui a connu un essor fulgurant en 2026, est nommé “personnalité de l’année” par l’hebdomadaire américain. Dans le portrait qu’il lui consacre, le magazine estime que malgré le succès de sa société, Dario Amodei “rest",
+          "date": "Thu, 10 Dec 2026 17:46:24 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "snippet": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+          "date": "Thu, 10 Dec 2026 19:28:58 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "L’Iran en proie à une épidémie grippale sur fond de pénurie de vaccins",
+          "link": "https://www.courrierinternational.com/article/vu-de-teheran-l-iran-en-proie-a-une-epidemie-grippale-sur-fond-de-penurie-de-vaccins_294457",
+          "snippet": "Conséquence directe du blocus maritime et économique américain, la raréfaction des vaccins a entraîné une propagation rapide et alarmante de la grippe saisonnière sur le territoire iranien. Les autorités cherchent désespérément à endiguer le fléau.",
+          "date": "Thu, 10 Dec 2026 17:52:58 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Au Sénégal, deux députés du Pastef ont été exclus de l'Assemblée nationale",
+          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261210-au-s%C3%A9n%C3%A9gal-deux-d%C3%A9put%C3%A9s-du-pastef-ont-%C3%A9t%C3%A9-exclus-de-l-assembl%C3%A9e-nationale",
+          "snippet": "Au Sénégal le Pastef d'Ousmane Sonko a mis ses menaces à exécution. Deux deux députés du parti qui s'étaient rapprochés ouvertement du Président Bassirou Diomaye Faye ont été exclut de l'Assemblée nationale après avoir été éjectés du Pastef. Le parti du président de l'Assemblée nationale invoque le ",
+          "date": "Thu, 10 Dec 2026 21:21:52 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Vingt ans après sa mort, le dictateur Augusto Pinochet divise encore les Chiliens",
+          "link": "https://www.courrierinternational.com/article/memoire-vingt-ans-apres-sa-mort-le-dictateur-augusto-pinochet-divise-encore-les-chiliens_294450",
+          "snippet": "Selon une étude, 72 % des Chiliens âgés de 18 à 34 ans portent un jugement négatif sur la période de la dictature d’Augusto Pinochet. En revanche, chez les plus de 65 ans, cette proportion se réduit à 44 %.",
+          "date": "Thu, 10 Dec 2026 18:04:59 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "J’ai testé un centre d’épanouissement sexuel pour boomers super-riches",
+          "link": "https://www.courrierinternational.com/article/societe-j-ai-teste-un-centre-d-epanouissement-sexuel-pour-boomers-super-riches_224333_2",
+          "snippet": "Les plus aisés sont prêts à dépenser de petites fortunes pour améliorer leurs performances sexuelles à renforts d’injection de testostérone ou de cellules souches. Un marché en plein essor qui n’a pas échappé à certains hôtels. Cette journaliste du “Daily Telegraph” a franchi le seuil de l’un d’eux ",
+          "date": "Thu, 10 Dec 2026 20:25:09 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
+          "snippet": "À l’occasion de la disparition de Ginette Kolinka, rescapée de la Shoah, à l’âge de 101 ans, France 24 rediffuse cette vidéo réalisée en janvier 2025 par nos journalistes Stéphanie Trouillard et Claire Paccalin, qui avaient pu la rencontrer et recueillir son témoignage.",
+          "date": "Thu, 10 Dec 2026 19:47:18 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "date": "Thu, 10 Dec 2026 21:05:53 GMT"
         }
       ]
     }
