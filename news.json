@@ -1,16 +1,9 @@
 {
-  "updated_at": "12/12/2026 à 21:56 UTC",
+  "updated_at": "13/12/2026 à 21:15 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Retour des flux positifs sur les ETF Bitcoin avec 571 millions de dollars d'entrées hebdomadaires.\n- Adoption institutionnelle accrue avec Société Générale-FORGE qui ouvre le trading crypto à ses clients.\n- Appel prioritaire d'un cryptographe pour moderniser la signature de Bitcoin face aux menaces futures.\n- Vague de cybercriminalité persistante marquée par un hack de 5,2 millions sur Solana et des condamnations pour enlèvement.",
+      "summary": "- Menace quantique et sécurité : La transition vers de nouvelles signatures cryptographiques devient une priorité absolue pour le Bitcoin face aux risques futurs.\n- Géopolitique et blanchiment : Une firme russe sanctionnée a contourné les restrictions via un vaste système de swap en Tether (USDT).\n- Flux institutionnels : Les ETF Bitcoin inversent la tendance avec des entrées nettes hebdomadaires notables malgré les récentes baisses du marché.\n- Sécurité des protocoles : Une faille sur Solana a permis à un hacker de dérober plusieurs millions de dollars en quelques secondes.",
       "articles": [
-        {
-          "source": "The Block",
-          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-          "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-          "snippet": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
-          "date": "Sat, 12 Dec 2026 19:01:02 +0000"
-        },
         {
           "source": "The Block",
           "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
@@ -19,32 +12,25 @@
           "date": "Sat, 12 Dec 2026 21:12:07 +0000"
         },
         {
-          "source": "Journal du Coin",
-          "title": "Société Générale-FORGE ouvre l’achat et la vente de bitcoin, d’ether et de solana à ses clients institutionnels",
-          "link": "https://journalducoin.com/actualites/sg-forge-achat-vente-bitcoin-ether-solana-institutionnels/",
-          "snippet": "Société Générale-FORGE passe à l’étape suivante. Depuis jeudi, la filiale crypto de Société Générale permet à ses clients institutionnels, aux intermédiaires financiers et aux family offices d’acheter, de vendre et d’échanger des crypto-actifs directement depuis SG Markets, la plateforme du groupe, ",
-          "date": "Fri, 11 Dec 2026 10:30:00 +0000"
+          "source": "Cryptoast",
+          "title": "Bitcoin : des agents IA évaluent une solution contre la menace quantique",
+          "link": "https://cryptoast.fr/bitcoin-agents-ia-shrincs-menace-quantique/",
+          "snippet": "Plus de 350 contributeurs participent à SHRINCS Review, une initiative qui mobilise des agents IA pour passer au crible un nouveau système de signatures. Celui-ci pourrait permettre à Bitcoin de résister à de futures attaques quantiques. L’article Bitcoin : des agents IA évaluent une solution contre",
+          "date": "Sun, 13 Dec 2026 21:07:34 +0000"
         },
         {
           "source": "The Block",
-          "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-          "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-          "snippet": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
-          "date": "Fri, 11 Dec 2026 20:16:59 +0000"
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+          "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "snippet": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+          "date": "Sun, 13 Dec 2026 17:01:42 +0000"
         },
         {
-          "source": "Cryptoast",
-          "title": "Opinion : La menace de l'IA et du quantique pourrait en réalité renforcer Bitcoin au lieu de l'affaiblir",
-          "link": "https://cryptoast.fr/menace-ia-quantique-pourrait-realite-renforcer-bitcoin-lieu-affaiblir/",
-          "snippet": "L’édito de Marius. Après l’ordinateur quantique, voilà que l’intelligence artificielle aurait, elle aussi, les moyens de tuer Bitcoin. À force de nous demander si le réseau va y survivre, on en oublierait presque de se demander ce qu’il pourrait y gagner. L’article Opinion : La menace de l'IA et du ",
-          "date": "Sat, 12 Dec 2026 08:00:55 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros",
-          "link": "https://cryptoast.fr/bnp-paribas-arnaque-faux-conseiller-crypto-remboursement-49950-euros/",
-          "snippet": "Un faux conseiller bancaire a fait télécharger des applications de cryptomonnaies à un client de BNP Paribas sous prétexte de sécuriser son compte. La cour d’appel de Paris a reconnu que le virement de 49 950 euros était non autorisé, mais a refusé le remboursement en raison d’une négligence grave d",
-          "date": "Sat, 12 Dec 2026 11:16:16 +0000"
+          "source": "The Block",
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "snippet": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+          "date": "Sat, 12 Dec 2026 19:01:02 +0000"
         },
         {
           "source": "The Block",
@@ -55,17 +41,10 @@
         },
         {
           "source": "The Block",
-          "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-          "snippet": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
-          "date": "Sat, 12 Dec 2026 05:40:00 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "« Les cryptos deviendront la monnaie préférée des IA », selon le PDG de Coinbase",
-          "link": "https://cryptoast.fr/brian-armstrong-coinbase-cryptomonnaies-agents-ia/",
-          "snippet": "Quelle monnaie les agents IA utiliseront-ils pour acheter des données ou payer d’autres logiciels ? Pour Brian Armstrong, PDG de Coinbase, les cryptomonnaies ont un avantage : leurs transactions peuvent être vérifiées directement sur la blockchain. Il estime aussi que les blockchains adopteront de n",
-          "date": "Sat, 12 Dec 2026 12:00:35 +0000"
+          "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+          "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+          "snippet": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+          "date": "Sun, 13 Dec 2026 19:49:19 +0000"
         },
         {
           "source": "Cryptoast",
@@ -76,305 +55,319 @@
         },
         {
           "source": "Cryptoast",
-          "title": "Crypto-rapt à Nancy : de 10 à 14 ans de prison pour les trois ravisseurs",
-          "link": "https://cryptoast.fr/crypto-rapt-nancy-belle-mere-influenceur-condamnation/",
-          "snippet": "Trois jeunes hommes ont été condamnés vendredi à Nancy à des peines allant de 10 à 14 ans de prison. Ils avaient enlevé en janvier 2024 la belle-mère d’un influenceur et son enfant pour réclamer une rançon d’un million d’euros en cryptomonnaies. La victime avait réussi à s’échapper après 22 heures d",
-          "date": "Fri, 11 Dec 2026 20:12:40 +0000"
+          "title": "Chute du Bitcoin : peut-on vraiment la comparer à la bulle des tulipes de 1637 ?",
+          "link": "https://cryptoast.fr/chute-bitcoin-bulle-tulipes-1637/",
+          "snippet": "Le Bitcoin a perdu près de 62 % de sa valeur depuis son record d’octobre 2025. Dans une tribune publiée dans Le Monde, l’économiste Nicolas Dufrêne compare sa chute à celle des tulipes aux Pays-Bas en 1637. Que vaut ce parallèle, alors que les historiens ont revu à la baisse l’ampleur de la tulipoma",
+          "date": "Sun, 13 Dec 2026 12:28:17 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "« Si Ethereum s’effondre je perds 90% de ma fortune », déclare Vitalik Buterin",
+          "link": "https://cryptoast.fr/vitalik-buterin-ethereum-90-fortune-cyberattaque-ia/",
+          "snippet": "Vitalik Buterin assure qu’il ne vendra pas ses ethers, alors même qu’il estime pouvoir perdre près de 90 % de sa fortune si une cyberattaque rendue possible par l’IA venait à faire céder Ethereum. Le cofondateur du réseau détient environ 332 millions de dollars en ETH, dont le cours a chuté de moiti",
+          "date": "Sun, 13 Dec 2026 18:11:31 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "« Les cryptos deviendront la monnaie préférée des IA », selon le PDG de Coinbase",
+          "link": "https://cryptoast.fr/brian-armstrong-coinbase-cryptomonnaies-agents-ia/",
+          "snippet": "Quelle monnaie les agents IA utiliseront-ils pour acheter des données ou payer d’autres logiciels ? Pour Brian Armstrong, PDG de Coinbase, les cryptomonnaies ont un avantage : leurs transactions peuvent être vérifiées directement sur la blockchain. Il estime aussi que les blockchains adopteront de n",
+          "date": "Sat, 12 Dec 2026 12:00:35 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Aucun fait marquant direct concernant la technologie MultiversX n'est rapporté dans les flux actuels.\n- L'essentiel des publications se concentre sur des actualités externes liées à des changements de direction dans de grandes entreprises (Workday, Apple, AGCO).\n- Il convient de surveiller les prochains communiqués officiels du protocole pour identifier de potentielles mises à jour ou annonces de gouvernance.",
+      "summary": "- Intégration de Transak pour simplifier l'achat de tokens EGLD par virement bancaire.\n- Arrivée des monnaies stables et partenariats stratégiques pour renforcer l'écosystème.\n- Progrès majeurs sur le réseau avec le succès du jalonnement de la mainnet et le développement de la communauté.",
       "articles": [
         {
-          "source": "X @MultiversX (Index)",
-          "title": "Workday Announces CEO Transition as Co-Founder Aneel Bhusri Returns to ...",
-          "link": "https://newsroom.workday.com/2026-02-09-Workday-Announces-CEO-Transition-as-Co-Founder-Aneel-Bhusri-Returns-to-Lead-the-Companys-Next-Chapter",
-          "snippet": "Carl Eschenbach is stepping down as CEO and as a member of the board after leading Workday through a period defined by global growth, an expanded industry focus, and strengthened operational discipline. He will continue to support Bhusri and the company as strategic advisor to the CEO.",
-          "date": "sam., 12 déc. 2026 11:43:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Workday Announces CEO Transition as Co-Founder Aneel Bhusri Returns to ...",
-          "link": "https://www.prnewswire.com/news-releases/workday-announces-ceo-transition-as-co-founder-aneel-bhusri-returns-to-lead-the-companys-next-chapter-302682261.html",
-          "snippet": "Carl Eschenbach is stepping down as CEO and as a member of the board after leading Workday through a period defined by global growth, an expanded industry focus, and strengthened operational...",
-          "date": "lun., 09 févr. 2026 13:28:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Workday Announces CEO Transition as Co-Founder Aneel Bhusri Returns to ...",
-          "link": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-CEO-Transition-as-Co-Founder-Aneel-Bhusri-Returns-to-Lead-the-Companys-Next-Chapter/default.aspx",
-          "snippet": "Carl Eschenbach is stepping down as CEO and as a member of the board after leading Workday through a period defined by global growth, an expanded industry focus, and strengthened operational discipline. He will continue to support Bhusri and the company as strategic advisor to the CEO.",
-          "date": "sam., 12 déc. 2026 10:03:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Aneel Bhusri - Wikipedia",
-          "link": "https://en.wikipedia.org/wiki/Aneel_Bhusri",
-          "snippet": "Aneel Bhusri (born February 14, 1966) is an American business executive. He is the chairman and chief executive officer of Workday, the company he co-founded in 2005. He is also a partner at Greylock Partners and was a member of Intel 's board of directors between 2014 and 2019.",
-          "date": "sam., 12 déc. 2026 09:05:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Workday CEO Eschenbach departs, with co-founder Aneel ... - TechCrunch",
-          "link": "https://techcrunch.com/2026/02/09/workday-ceo-eschenbach-departs-with-co-founder-aneel-bhusri-returning-as-ceo/",
-          "snippet": "Enterprise resource planning software company Workday announced Monday that chief executive Carl Eschenbach was stepping down and leaving the company’s board, effective immediately. Workday...",
-          "date": "dim., 08 févr. 2026 23:59:00 GMT"
+          "source": "X @beniaminmincu (Index)",
+          "title": "Simplified onboarding: Maiar users to get $EGLD with bank transfers and low fees via @transak_finance 🏛 #hypergrowth100 Day 54. https://t.co/N8TuwZrE7E - X",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GekpkR2lUWGRaSzZFSHRlVmd5V05QUFNadFNqOVB2ekJPMTdmOHh6ZTJRbHFwRmNwZ3VqRms4WGVqSVlGWl9EV3hpaGlobnU4cldMZkh2OUs4QjF0M0xGdmFWbTNiZjhQbjhNQmtCWDVUMU5aUDM3bmxyWk1BRzg?oc=5",
+          "snippet": "Simplified onboarding: Maiar users to get $EGLD with bank transfers and low fees via @transak_finance 🏛 #hypergrowth100 Day 54. https://t.co/N8TuwZrE7E X",
+          "date": "Sat, 27 Feb 2021 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Apple Leadership - Tim Cook - Apple",
-          "link": "https://www.apple.com/leadership/tim-cook/",
-          "snippet": "Tim Cook has been a director since 2011 and serves as the executive chair of the board. He joined Apple in 1998 and served as the company’s CEO from 2011 to 2026. Apple was named the World’s Most Admired Company by Fortune during every year of Tim’s CEO tenure.",
-          "date": "ven., 11 déc. 2026 00:03:00 GMT"
+          "title": "$EGLD is a strong contender for becoming base currency for the internet of money, and stable currencies are a great complementary to this vision. The value-stable currency powered by @TheMahaDAO is coming to Elrond. http...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WU1CaEtyWjNQSkszN1dJMjA3MWlheUQ3V2U3b212V3dOM1FYb0Jubmh4YmZaRjB5TWs0dGdkVDN1eUdxT3ozZXhfU0RFZERjczJCT2Ryc01jRmUwNWV4aHFtdkQ?oc=5",
+          "snippet": "$EGLD is a strong contender for becoming base currency for the internet of money, and stable currencies are a great complementary to this vision. The value-stable currency powered by @TheMahaDAO is coming to Elrond. https://t.co/rH8Hz7ArMN X",
+          "date": "Fri, 11 Dec 2020 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Tim Cook - Wikipedia",
-          "link": "https://en.wikipedia.org/wiki/Tim_Cook",
-          "snippet": "Timothy Donald Cook (born November 1, 1960) is an American business executive who served as the chief executive officer (CEO) of Apple from August 24, 2011, to August 31, 2026, and has been the company's executive chairman since September 1, 2026. [1]",
-          "date": "ven., 11 déc. 2026 00:24:00 GMT"
+          "title": "Genesis delegation slot filled 90% in one hour. More than 6.5 million dollars deposited in $ERD. Elrond mainnet is coming. - X",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsSFhWWkp2YXBxOFNVelZDRmtyLTl1X2hHUU1PUmZPbExDc1dqRHVIb2JTOVBReGRYU3Bfb1l6TVVOTmNCNURaelhMWTRCUTU2bWExWjA0aTVuSFVSWVhlbkhuZ1NwS28wTS1B?oc=5",
+          "snippet": "Genesis delegation slot filled 90% in one hour. More than 6.5 million dollars deposited in $ERD. Elrond mainnet is coming. X",
+          "date": "Sat, 04 Jul 2020 07:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO",
-          "link": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
-          "snippet": "Apple announced Tim Cook will become executive chairman of Apple’s board of directors and John Ternus will become Apple’s next CEO.",
-          "date": "dim., 19 avr. 2026 23:55:00 GMT"
+          "title": "It’s almost time. X Day - the first Elrond annual conference. 🇫🇷 Paris. Palais Brongniart. 3-5 November. It’s time to build. https://t.co/ULVRzqbCYU - X",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnNpT2hseGhJNGlaSlMxRUZEd29mQk1ucmwwWFdNc21xV1Z6VVkxRHZuSmJQc0pZWm51eGlMT2ZLUENjNnh0T3dOazhFWlFfcHJBTzN3UG5TRzk1RDEyeWVLZjNBS0VFclRCY19SVnRiZEx5SG10WnlTcm8zc0dJbnRyQ2QwSHBOY2R4dQ?oc=5",
+          "snippet": "It’s almost time. X Day - the first Elrond annual conference. 🇫🇷 Paris. Palais Brongniart. 3-5 November. It’s time to build. https://t.co/ULVRzqbCYU X",
+          "date": "Tue, 20 Sep 2022 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Search - Bing",
+          "link": "https://www.bing.com/DefaultSearchEngine",
+          "snippet": "Enjoy AI-powered search and earning Microsoft rewards with every search",
+          "date": "sam., 12 déc. 2026 17:19:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Microsoft Edge Add-ons - bing+related+search+version",
+          "link": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
+          "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
+          "date": "mar., 08 déc. 2026 22:46:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Bing",
+          "link": "https://www.bing.com/RelatedSearch",
+          "snippet": "Bing",
+          "date": "sam., 12 déc. 2026 21:51:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Bing Search Testing Related Searches Based On Your Browsing",
+          "link": "https://www.seroundtable.com/bing-related-searches-based-on-your-browsing-42302.html",
+          "snippet": "Bing is testing showing \"Related searches based on your browsing\" similar to how Google is/was showing this a few months ago. In Bing's test, this is below the Microsoft Ads in the search...",
+          "date": "jeu., 15 oct. 2026 07:08:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Microsoft Bing | Get to know Bing",
+          "link": "https://www.microsoft.com/en-us/bing",
+          "snippet": "Faster, smarter browsing, tailored just for you: Discover a new level of browsing with Bing on Edge. Enjoy lightning-fast search results, enhanced privacy features, and personalized content that adapts to your needs.",
+          "date": "mar., 08 déc. 2026 14:04:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Tim Cook is stepping down as CEO of Apple: Here’s a look ... - TechCrunch",
-          "link": "https://techcrunch.com/2026/04/21/apple-tim-cook-ceo-15-year-legacy-takeaways-ios-silicon-china-trillion-ai/",
-          "snippet": "After 15 years at the helm, Tim Cook is stepping down as CEO of Apple and handing over the reins to the company’s senior vice president of hardware engineering, John Ternus.",
-          "date": "mar., 21 avr. 2026 21:22:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Apple's New Leadership Structure: John Ternus Is CEO, Tim Cook Is ...",
-          "link": "https://www.macobserver.com/news/apple-new-ceo-ternus-cook-executive-chairman/",
-          "snippet": "John Ternus became Apple’s chief executive officer on September 1, 2026. Tim Cook, who held the job for more than a decade, moved into a new role as Executive Chairman of Apple’s board.",
-          "date": "dim., 13 sept. 2026 02:31:00 GMT"
+          "title": "Reposts by Beniamin Mincu |🇺🇸/acc (@beniaminmincu) - X",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ib2VmUlBMeVRWeHVQWUswNnk0REZlNEtISGEzY3NJTTM3WEpGUXBDckFRb3RScHVKYl9fOHNlaloyV0xqQWxVbjduQQ?oc=5",
+          "snippet": "Reposts by Beniamin Mincu |🇺🇸/acc (@beniaminmincu) X",
+          "date": "Sat, 12 Dec 2026 21:16:37 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Executive Leadership - AGCO Corporation",
-          "link": "https://www.agcocorp.com/us/en/home/about-us/executive-leadership.html",
-          "snippet": "Meet the senior leadership team who puts the farmer at the center of everything we do at AGCO. They are committed to making our company the partner of choice, employer of choice and investment of choice.",
-          "date": "sam., 12 déc. 2026 06:42:00 GMT"
+          "title": "Search - Microsoft Bing",
+          "link": "https://www.ca.bing.com/",
+          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
+          "date": "ven., 11 déc. 2026 06:36:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "AGCO Senior Leadership Team - Eric Hansotia | AGCO Corporation",
-          "link": "https://www.agcocorp.com/us/en/home/about-us/executive-leadership/leadership-eric-hansotia.html",
-          "snippet": "Eric P. Hansotia is the Chairman, President and Chief Executive Officer (CEO) of AGCO Corporation, a global leader in the design, manufacture and distribution of agricultural machinery and precision ag technology.",
-          "date": "jeu., 10 déc. 2026 09:22:00 GMT"
+          "title": "Guidance for retiring Microsoft Search in Bing for your organization",
+          "link": "https://learn.microsoft.com/en-us/microsoftsearch/retirement-microsoft-search-bing",
+          "snippet": "Even though Microsoft Search in Bing is retired, Microsoft Copilot Search is now available to quickly find relevant results from your organization. Copilot Search is an AI-powered universal search experience optimized for your organization.",
+          "date": "ven., 04 juil. 2025 06:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Chairman, President and CEO @ AGCO Corporation - LinkedIn",
-          "link": "https://www.linkedin.com/in/erichansotia",
-          "snippet": "I proudly lead AGCO, the world’s largest pure-play farm equipment manufacturer. As Chairman, President and CEO, I merge a lifelong love of farming with a passion for innovation and digital...",
-          "date": "ven., 11 déc. 2026 16:09:00 GMT"
+          "title": "Search - Microsoft Bing",
+          "link": "https://www.uk.bing.com/",
+          "snippet": "Search with Microsoft Bing and use AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the curious.",
+          "date": "lun., 07 déc. 2026 18:30:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "AGCO - Wikipedia",
-          "link": "https://en.wikipedia.org/wiki/AGCO",
-          "snippet": "AGCO Corporation is an American agricultural machinery manufacturer headquartered in Duluth, Georgia, United States. It was founded in 1990. AGCO designs, produces and sells tractors, combines, foragers, hay tools, self-propelled sprayers, smart farming technologies, seeding equipment, and tillage e",
-          "date": "ven., 11 déc. 2026 18:39:00 GMT"
+          "title": "Bing Web Search | Microsoft Bing",
+          "link": "https://explore.microsoft.com/en-us/bing/features/web-search",
+          "snippet": "On Bing, you can perform various types of searches, including web searches, image searches, video searches, news searches, and map searches. Bing uses a complex algorithm to rank search results. Factors that influence ranking include relevance to the query, website quality, and user engagement.",
+          "date": "ven., 11 déc. 2026 06:01:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Eric Hansotia Net Worth, Biography, and Insider Trading",
-          "link": "https://www.insidertrades.com/agco-co-stock/eric-p-hansotia/",
-          "snippet": "Eric P. Hansotia is the Chairman, President and Chief Executive Officer (CEO) of AGCO Corporation, a global leader in the design, manufacture and distribution of agricultural machinery and precision ag technology.",
-          "date": "sam., 12 déc. 2026 12:55:00 GMT"
+          "title": "A Smarter Way to Explore Images Has Come to Bing | Bing Search Blog",
+          "link": "https://blogs.bing.com/search/2026/5/A-Smarter-Way-to-Explore-Images-Has-Come-to-Bing/",
+          "snippet": "Today, we’re introducing an evolution of Bing Image Search – a unique AI-guided experience that organizes results to reduce the feeling of being overwhelmed, making it easier to find what you’re looking for.",
+          "date": "ven., 11 déc. 2026 22:50:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Économie : l'État et ses opérateurs porteront plus de la moitié de l'effort budgétaire supplémentaire de 4 milliards d'euros pour 2027.\n- Vie politique : les partis multiplient les stratégies pour séduire les influenceurs en vue des prochaines échéances.\n- Société : disparition de Gérard Filoche, figure historique de l'aile gauche du Parti socialiste, à l'âge de 80 ans.\n- International et faits divers : suivi des crises en Serbie, en Belgique, aux États-Unis et du chantier de la mairie de Limoges.",
+      "summary": "- Recomposition politique en vue de 2027 avec le ralliement des écologistes à LFI et la percée de David Lisnard à droite.\n- Évolution diplomatique majeure au Proche-Orient avec l'arrivée au pouvoir de Gadi Eisenkot et l'implication des émissaires américains.\n- Poursuite des révélations judiciaires dans l'affaire de violences sur mineurs à Riaumont.\n- Actualité internationale et sportive marquée par les tensions en Ukraine, un drame à Crans-Montana et les résultats de l'équipe de France de handball.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-          "snippet": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
-          "date": "Sat, 12 Dec 2026 21:05:45 +0100"
+          "title": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+          "snippet": "Dimanche 13 décembre, les adhérents du parti vert ont approuvé à 67 % l’accord de coalition entre leur parti et LFI. « Ce n’est sûrement pas une décision de retrait. On va faire campagne sur une forme différente », a promis la secrétaire nationale, Marine Tondelier.",
+          "date": "Sun, 13 Dec 2026 19:06:56 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-          "link": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB.",
-          "date": "Sat, 12 Dec 2026 20:49:38 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
-          "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
-          "snippet": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
-          "date": "Sat, 12 Dec 2026 16:43:40 +0100"
+          "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+          "link": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.",
+          "date": "Sun, 13 Dec 2026 18:55:29 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
-          "snippet": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fin de 2017 après la publication d’un tweet aux relents antisémites. Il avait été r",
-          "date": "Sat, 12 Dec 2026 22:04:45 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
-          "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Les images de l’incendie de la mairie de Limoges en marge des manifestations du 17 octobre avaient provoqué un choc. Un incendie criminel avait gravement endommagé l’édifice. Depuis, des travaux d’urgence se sont engagés. Une course contre la montre pour éviter l’effondrement de la façade.",
-          "date": "Sat, 12 Dec 2026 20:37:17 +0100"
+          "title": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+          "snippet": "Le G20 se réunit à partir de lundi à Miami, où Steve Witkoff et Jared Kushner, les émissaires de Donald Trump, mènent la plupart de leurs discussions. Alors que leur bilan est très médiocre, surtout en Ukraine, les deux hommes d’affaires se distinguent par leur proximité avec Moscou.",
+          "date": "Sun, 13 Dec 2026 20:30:08 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
-          "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
-          "snippet": "Réfugiés en France après avoir fui le front ukrainien, quatre soldats russes ont accepté que le photographe russe Sergei Stroitelev, lui-même exilé en Europe, capture la réalité de leur nouvelle vie. Ils se sont confiés à lui sur leurs parcours de désertion et sur l’horreur de cette guerre qui les h",
-          "date": "Sat, 12 Dec 2026 16:00:20 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
-          "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-          "snippet": "Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois jours.",
-          "date": "Sat, 12 Dec 2026 15:33:28 +0100"
+          "title": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+          "snippet": "Dans son premier discours en tant que nouveau ministre des affaires étrangères, Yaïr Lapid s’est clairement démarqué de la politique de son prédécesseur, reconnaissant les souffrances infligées aux habitants de Gaza et la nécessité de mieux dialoguer avec les autres pays.",
+          "date": "Sun, 13 Dec 2026 20:32:00 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-          "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-          "date": "Sat, 12 Dec 2026 20:52:45 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-          "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-          "date": "Sat, 12 Dec 2026 19:54:21 +0100"
+          "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+          "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien.",
+          "date": "Sun, 13 Dec 2026 19:03:23 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
-          "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
-          "snippet": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent sont pointées du doigt alors que leur résistance à la vaccination s’explique moins par des raisons rel",
-          "date": "Sat, 12 Dec 2026 06:00:09 +0100"
+          "title": "Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html",
+          "snippet": "Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnaires mineurs.",
+          "date": "Sun, 13 Dec 2026 20:40:34 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+          "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+          "snippet": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le samedi 12 décembre à l’âge de 87 ans.",
+          "date": "Sun, 13 Dec 2026 15:04:16 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+          "link": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les handballeuses tricolores se sont battues mais ont du finalement s'incliner (23-22) face à des Allemandes très solides, dimanche.",
+          "date": "Sun, 13 Dec 2026 19:37:01 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. Il s'est précipité sur place.",
+          "date": "Sun, 13 Dec 2026 21:33:47 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+          "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, des centaines de personnes patientent dans le froid pour donne",
+          "date": "Sun, 13 Dec 2026 19:27:59 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Crise politique majeure en Belgique après la chute du gouvernement suite à un échec sur le budget.\n- Tragédie en Serbie avec une gigantesque explosion dans une usine d'explosifs faisant de nombreuses victimes.\n- Tensions persistantes au Moyen-Orient entre frappes des Houthis, situation critique au Yémen et drame humanitaire à Gaza.",
+      "summary": "- Tragédie industrielle en Serbie avec une explosion mortelle dans une usine et des milliers de déplacés.\n- Tensions et drames sociaux à l'international, notamment avec des mineurs piégés en Inde et les difficultés des personnes LGBTQ+ au Sénégal.\n- Évolution des relations commerciales et diplomatiques avec l'accord de réduction des tarifs douaniers entre le Canada et l'Inde.\n- Actualité politique marquée par la fin des midterms aux États-Unis et les débuts de campagne en France.",
       "articles": [
         {
-          "source": "Courrier International",
-          "title": "Le gouvernement belge de Bart De Wever tombe, faute d’accord sur le budget",
-          "link": "https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056",
-          "snippet": "Le Premier ministre belge s’est rendu chez le roi ce 12 décembre pour présenter sa démission. Au bout de trois mois de tractations, il conclut à un échec : son gouvernement de coalition n’est pas parvenu à s’accorder sur un budget.",
-          "date": "Sat, 12 Dec 2026 16:02:17 +0100"
+          "source": "BBC News World",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+          "date": "Sun, 13 Dec 2026 20:59:41 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Belgium's prime minister resigns after failed budget negotiations",
-          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-          "date": "Sat, 12 Dec 2026 19:03:04 GMT"
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+          "date": "Sun, 13 Dec 2026 10:38:08 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-          "date": "Sat, 12 Dec 2026 21:08:28 GMT"
+          "title": "What we know about the deadly Serbia factory blast",
+          "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.",
+          "date": "Sun, 13 Dec 2026 20:26:25 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-          "snippet": "A number of people are dead and hundreds injured, local officials say.",
-          "date": "Sat, 12 Dec 2026 11:33:13 GMT"
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+          "date": "Sun, 13 Dec 2026 03:36:30 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "En Inde, une quarantaine de mineurs piégés dans une mine de charbon après une explosion",
+          "link": "https://www.france24.com/fr/asie-pacifique/20261213-en-inde-une-quarantaine-de-mineurs-pi%C3%A9g%C3%A9s-dans-une-mine-de-charbon-apr%C3%A8s-une-explosion",
+          "snippet": "À la suite d'une violente explosion survenue dimanche, une quarantaine de mineurs seraient piégés dans une mine de charbon près de la ville d'Asansol dans le Bengale-Occidental. Le ministre des Travaux publics de l'État, Ajoy Poddar, s'est rendu sur place pour superviser les secours et a déclaré à d",
+          "date": "Sun, 13 Dec 2026 20:54:14 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "“Un mélange des genres” : Donald Trump accueille le G20 sur son golf privé",
+          "link": "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221",
+          "snippet": "À l’occasion du sommet du G20, le président américain s’apprête à accueillir des dirigeants du monde entier sur son golf de Doral ainsi qu’à sa résidence de Mar-a-Lago, en Floride. Certains y voient des conflits d’intérêts. D’autres avant tout la volonté de Donald Trump d’éblouir ses homologues.",
+          "date": "Sun, 13 Dec 2026 16:30:41 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-          "date": "Sat, 12 Dec 2026 19:36:43 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
-          "link": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
-          "snippet": "Les Houthis du Yémen ont annoncé samedi plusieurs frappes en Arabie saoudite. Plus tôt, les autorités yéménites ont fait état de quatre morts dans une attaque des Houthis contre le quartier général des garde-côtes à Aden, dans le sud du pays, menée \"en représailles\" à l'interception d'une cargaison ",
-          "date": "Sat, 12 Dec 2026 21:45:39 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-          "date": "Sat, 12 Dec 2026 12:44:39 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite",
-          "snippet": "Le guide suprême iranien, l'ayatollah Mojtaba Khamenei, qui n'est pas apparu en public depuis son accession au pouvoir et ne s'exprime que via des messages écrits diffusés à la télévision d'État, a déclaré samedi qu'il refusait le titre de \"marja\" qui ferait de lui une référence religieuse du chiism",
-          "date": "Sat, 12 Dec 2026 21:18:00 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle",
-          "snippet": "Se soigner sans s'endetter, sans vendre ses biens et sans renoncer à nourrir sa famille : un droit encore inaccessible à des millions d'Africains. En cette Journée internationale de la couverture sanitaire universelle, nous revenons sur les défis de l'accès aux soins sur le continent. Selon l'OMS, 6",
-          "date": "Sat, 12 Dec 2026 21:08:50 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Au Sénégal, le député du Pastef Cheikh Bara Ndiaye, poursuivi pour diffamation et injures publiques",
-          "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261212-au-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-poursuivi-pour-diffamation-et-injures-publiques",
-          "snippet": "Au Sénégal, le député du Pastef Cheikh Bara Ndiaye a été arrêté ce vendredi. Alors qu'il était en partance pour Lyon, il s'est vu notifié une interdiction de sortie du territoire sénégalais. Il a été par la suite placé en garde à vue et poursuivi pour diffamation et injures publiques. Le Pastef, ses",
-          "date": "Sat, 12 Dec 2026 21:33:13 GMT"
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+          "date": "Sun, 13 Dec 2026 11:33:40 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Au Soudan, des archéologues exhument une église “plus grande que la Maison-Blanche”",
-          "link": "https://www.courrierinternational.com/article/archeologie-au-soudan-des-archeologues-exhument-une-eglise-plus-grande-que-la-maison-blanche_295023",
-          "snippet": "Une équipe d’archéologues soudano-polonaise a mis un jour des pans d’une immense église, cœur de capitale de l’ancien royaume nubien de Makurie. Une découverte qui rappelle la richesse l’héritage chrétien du Soudan, aujourd’hui déchiré par une sanglante guerre civile.",
-          "date": "Sat, 12 Dec 2026 17:31:55 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Aux États-Unis, des écrivains cèdent aux sirènes du mannequinat",
-          "link": "https://www.courrierinternational.com/article/litterature-aux-etats-unis-des-ecrivains-cedent-aux-sirenes-du-mannequinat_288426",
-          "snippet": "Historiquement pas vraiment “fashion”, les auteurs américains (et surtout les autrices) sont de plus en plus dragués par le monde de la mode et de la publicité. Est-ce vraiment gagnant-gagnant ? “The New York Times” a demandé aux concernés.",
-          "date": "Sat, 12 Dec 2026 17:20:09 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Les femmes sont lasses d’être les “psys non rémunérées” de leurs compagnons",
-          "link": "https://www.courrierinternational.com/article/amour-les-femmes-sont-lasses-d-etre-les-psys-non-remunerees-de-leurs-compagnons_293351",
-          "snippet": "De plus en plus de femmes ayant fait l’expérience du couple hétérosexuel se questionnent sur la charge émotionnelle que leur partenaire fait peser sur elles. À savoir, être celle qui maintient la relation en bonne santé et trouve des solutions lors des conflits. Dans la presse étrangère, plusieurs d",
-          "date": "Sat, 12 Dec 2026 16:45:08 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
-          "link": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646",
-          "snippet": "En 2026, 72 % des personnes interrogées par l’Institut Reuters reconnaissaient qu’il leur arrivait d’éviter volontairement de s’informer, au nom de leur santé mentale. Quelles sont les conséquences d’une telle déconnexion ? se demande la journaliste Lilly Schröder, sur le site du titre de gauche all",
-          "date": "Sat, 12 Dec 2026 14:41:02 +0100"
+          "title": "Comment soixante-dix ans de développement improvisé ont transformé Delhi en capitale anarchique",
+          "link": "https://www.courrierinternational.com/long-format/reportage-comment-soixante-dix-ans-de-developpement-improvise-ont-transforme-delhi-en-capitale-anarchique_286219",
+          "snippet": "La municipalité de Delhi a toujours privilégié l’accès à la propriété dans l’agglomération, en dépit de ses coûts exorbitants. Résultat, la pénurie de logements locatifs a entraîné l’apparition d’enclaves au développement totalement improvisé, au mépris des exigences de sécurité et de salubrité, exp",
+          "date": "Sun, 13 Dec 2026 16:12:24 +0100"
         },
         {
           "source": "France 24",
-          "title": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-          "snippet": "Une équipe d'explorateurs parcourt actuellement 3 400 kilomètres sans utiliser de combustibles fossiles pour se déplacer.",
-          "date": "Sat, 12 Dec 2026 17:33:01 GMT"
+          "title": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+          "link": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+          "snippet": "Depuis le durcissement de la loi réprimant l’homosexualité, les arrestations et les poursuites se poursuivent au Sénégal. À Louga, 32 personnes doivent comparaître le 14 décembre devant le tribunal correctionnel pour \"acte contre nature\" et \"association de malfaiteurs\". France 24 a donné la parole à",
+          "date": "Sun, 13 Dec 2026 18:46:56 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Si Andreas Malm n’a plus droit de cité, c’est que quelque chose est en train de très mal tourner",
+          "link": "https://www.courrierinternational.com/article/opinion-si-andreas-malm-n-a-plus-droit-de-cite-c-est-que-quelque-chose-est-en-train-de-tres-mal-tourner_294466",
+          "snippet": "L’expulsion par la France de l’universitaire et militant écologiste suédois est révélatrice de la tendance croissante qu’ont certains États occidentaux à instrumentaliser leur politique de séjour pour exercer une forme de police des idées, déplore ce chroniqueur du “New York Times”. Selon lui, elle ",
+          "date": "Sun, 13 Dec 2026 17:15:16 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+          "snippet": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du militant d'extrême droite radicale Quentin Deranque.",
+          "date": "Sun, 13 Dec 2026 18:27:54 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
+          "snippet": "David Lisnard a vanté dimanche à Lyon, lors de son premier meeting à Lyon, sa candidature comme celle \"du vent de la liberté\" devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle en éliminant Jean-Luc Mélenchon.",
+          "date": "Sun, 13 Dec 2026 17:55:53 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Ils filment leurs proches âgés malades, mais pourquoi ?",
+          "link": "https://www.courrierinternational.com/stories/video-ils-filment-leurs-proches-ages-malades-mais-pourquoi_294919",
+          "snippet": "Sur les réseaux sociaux, il existe une niche où les aidants de personnes malades témoignent de leur quotidien avec un parent souffrant de démence sénile, d’Alzheimer ou perdant la mémoire. Ils font partie d’une large catégorie de personnes qui documentent ce que c’est de s’occuper d’un proche malade",
+          "date": "Sun, 13 Dec 2026 15:37:35 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "David Teboul : \"Ginette Kolinka n'arrivait plus à pleurer\"",
+          "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261213-david-teboul-ginette-kolinka-n-arrivait-plus-%C3%A0-pleurer",
+          "snippet": "Comment transmettre la mémoire de la Shoah lorsque les derniers témoins disparaissent ? Après la mort de Ginette Kolinka, à 101 ans, le réalisateur David Teboul revient sur \"Les Filles de Birkenau\", un documentaire et un livre dans lesquels quatre survivantes de l’enfer nazi racontent l’indicible. À",
+          "date": "Sun, 13 Dec 2026 20:43:18 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "“Apprendre à coiffer ma fille une bière à la main, il ne fallait pas rater ça”",
+          "link": "https://www.courrierinternational.com/article/le-courrier-des-parents-apprendre-a-coiffer-ma-fille-une-biere-a-la-main-il-ne-fallait-pas-rater-ca_246203",
+          "snippet": "En Allemagne, une journaliste de la “Süddeutsche Zeitung” a assisté à un atelier coiffure proposé aux papas, dans un pub munichois. Elle raconte cette expérience insolite en donnant la parole aux participants, très fiers de leurs créations capillaires. Chaque dimanche, “Courrier international” sélec",
+          "date": "Sun, 13 Dec 2026 17:50:34 +0100"
         }
       ]
     }
