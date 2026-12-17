@@ -1,352 +1,338 @@
 {
-  "updated_at": "16/12/2026 à 16:59 UTC",
+  "updated_at": "17/12/2026 à 12:46 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Renforcement de la surveillance des géants de la tech pour sécuriser la finance européenne.\n- Ralentissement du Bitcoin sous les 44 000 $ face aux sorties sur les ETF.\n- Tokenisation d'ETF par Coinbase et BlackRock sur le réseau Base.\n- Fuite de données massive confirmée chez le fabricant de wallets Trezor.",
+      "summary": "- Risque de crise majeure pour les mineurs de Bitcoin si le cours ne triple pas d'ici 2028.\n- Évolution réglementaire favorable de la SEC concernant certains prêts DeFi sous conditions.\n- Poursuites judiciaires engagées par le Nebraska contre Crypto.com et Underdog.\n- Avancées institutionnelles avec la tokenisation d'actions par Kraken et la progression des stablecoins en euros.",
       "articles": [
         {
           "source": "Cryptoast",
-          "title": "19 géants de la tech placés sous haute surveillance pour éviter une panne générale de la finance européenne",
-          "link": "https://cryptoast.fr/dora-ue-19-prestataires-tech-critiques-finance-2027/",
-          "snippet": "L'Union européenne vient de publier sa deuxième liste annuelle de prestataires technologiques jugés critiques pour la stabilité financière. Dix-neuf géants, dont AWS (Amazon Web Services), Microsoft, Google, Orange et Capgemini, sont soumis à la supervision conjointe des autorités européennes, dans ",
-          "date": "Wed, 16 Dec 2026 13:26:44 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-          "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-          "snippet": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-          "date": "Wed, 16 Dec 2026 15:15:50 +0000"
+          "title": "Les mineurs de Bitcoin risquent une crise si le BTC ne triple pas d’ici au halving de 2028",
+          "link": "https://cryptoast.fr/bitcoin-halving-2028-crise-mineurs-cout-minage/",
+          "snippet": "Le prochain halving de Bitcoin, attendu en avril 2028, divisera par deux le nombre de nouveaux BTC versés aux mineurs à chaque bloc. Selon le fondateur de CryptoQuant, le cours devrait presque tripler pour atteindre le coût de production qu’il projette. Pour chaque exploitant, le seuil de rentabilit",
+          "date": "Thu, 17 Dec 2026 10:56:05 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Coinbase et BlackRock tokenisent 11 ETF iShares sur Base, négociables 24h/24 et 7j/7",
-          "link": "https://cryptoast.fr/coinbase-tokenisation-11-etf-ishares-blackrock-base/",
-          "snippet": "Coinbase accélère dans la tokenisation des actifs du monde réel (RWA). Le groupe de la célèbre plateforme d’échange déploie sur sa blockchain Base onze tokens adossés aux ETF iShares de BlackRock, de l’ETF au comptant de Bitcoin (IBIT) à celui du S&P 500, en passant par les semi-conducteurs et l'or.",
-          "date": "Wed, 16 Dec 2026 15:33:53 +0000"
-        },
-        {
-          "source": "Journal du Coin",
-          "title": "Trezor : la fuite chez Skladon touche désormais 114 133 clients, dont 103 964 commandes anciennes jamais anonymisées",
-          "link": "https://journalducoin.com/actualites/trezor-fuite-skladon-114133-clients-commandes-anciennes/",
-          "snippet": "La fuite de données chez Skladon, l’un des partenaires de livraison de Trezor, est bien plus large que prévu. Dans une mise à jour datée du 14 décembre, Trezor indique que 114 133 clients sont touchés, répartis dans deux nouveaux jeux de données confirmés par Skladon les 9 et 13 décembre. Deux fichi",
-          "date": "Tue, 15 Dec 2026 14:30:00 +0000"
+          "title": "La SEC estime que certains prêts DeFi ne sont pas des titres financiers, à une condition",
+          "link": "https://cryptoast.fr/sec-estime-certains-prets-defi-titres-financiers-condition/",
+          "snippet": "Mercredi soir, une division de la SEC a estimé que prêter ses cryptomonnaies sur certains protocoles de finance décentralisée ne revenait pas à acheter un titre financier. Mais cela ne s'applique toute fois ni à Aave ni à Morpho. L’article La SEC estime que certains prêts DeFi ne sont pas des titres",
+          "date": "Thu, 17 Dec 2026 10:15:59 +0000"
         },
         {
           "source": "The Block",
-          "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-          "snippet": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
-          "date": "Wed, 16 Dec 2026 16:07:03 +0000"
+          "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+          "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+          "snippet": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+          "date": "Thu, 17 Dec 2026 05:09:21 +0000"
         },
         {
           "source": "The Block",
-          "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-          "snippet": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
-          "date": "Wed, 16 Dec 2026 13:55:46 +0000"
+          "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+          "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+          "snippet": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+          "date": "Thu, 17 Dec 2026 09:56:37 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Si un ordinateur quantique vole vos Bitcoins, pourrez-vous prouver qu'ils étaient à vous ?",
-          "link": "https://cryptoast.fr/ordinateur-quantique-vole-bitcoins-pourrez-prouver-etaient-vous/",
-          "snippet": "Le cryptographe David Chaum a publié Q-Proof, une application qui date dès aujourd'hui une preuve de contrôle de vos Bitcoins face à la menace quantique. L’article Si un ordinateur quantique vole vos Bitcoins, pourrez-vous prouver qu'ils étaient à vous ? est apparu en premier sur Cryptoast .",
-          "date": "Wed, 16 Dec 2026 15:06:49 +0000"
+          "title": "Enfin un stablecoin euro digne de ce nom ? L’EURCV de Société Générale dépasse celui de Circle",
+          "link": "https://cryptoast.fr/societe-generale-stablecoin-euro-eurcv-depasse-circle-eurc/",
+          "snippet": "Société Générale utilise désormais son stablecoin en euros pour régler des transferts entre les entités du groupe. Au même moment, près de 500 millions d’EURCV supplémentaires sont apparus sur Ethereum, propulsant le token français devant l’EURC de Circle. L’article Enfin un stablecoin euro digne de",
+          "date": "Thu, 17 Dec 2026 12:15:34 +0000"
         },
         {
           "source": "The Block",
-          "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-          "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-          "snippet": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-          "date": "Wed, 16 Dec 2026 14:00:00 +0000"
+          "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+          "snippet": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
+          "date": "Thu, 17 Dec 2026 11:08:57 +0000"
         },
         {
           "source": "The Block",
-          "title": "Stablecoin Supply Lowest Level Since 2025",
-          "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-          "snippet": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the exchange processed 56% less, at $47.7 billion, showing how sensitive trading is on the platform. Much of the volume in th",
-          "date": "Wed, 16 Dec 2026 16:45:04 +0000"
+          "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+          "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+          "snippet": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+          "date": "Thu, 17 Dec 2026 07:16:27 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+          "snippet": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+          "date": "Thu, 17 Dec 2026 04:35:00 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Gagner 1 Bitcoin pour Noël dès 100 € de trading ? OKX met 1 million d'euros en jeu",
-          "link": "https://cryptoast.fr/gagner-1-bitcoin-pour-noel-des-100-e-de-trading-okx-met-1-million-euros-en-jeu/",
-          "snippet": "100 € de trading, un achat récurrent, un bot lancé en quelques clics : c'est tout ce qu'il faut pour tenter de gagner 1 Bitcoin ou 200 000 USDC avec le Winter Fest d'OKX. Jusqu'au 19 janvier, la plateforme met 1 million d'euros de récompenses en jeu, réparties dans plus de 80 000 boîtes mystères. Vo",
-          "date": "Wed, 16 Dec 2026 14:57:46 +0000"
+          "title": "Bitcoin chute plus que les altcoins, une première en 3 ans : est-ce le signal pour diversifier ?",
+          "link": "https://cryptoast.fr/bitcoin-chute-plus-que-les-altcoins-une-premiere-en-3-ans-est-ce-le-signal-pour-diversifier/",
+          "snippet": "Depuis le 2 décembre, le prix du Bitcoin a perdu 26 %, contre 20 % en médiane pour les grands altcoins. C'est inhabituel : lors des 7 fortes baisses précédentes, les altcoins avaient à chaque fois chuté davantage. Est-ce le signal qu'il faut commencer à diversifier son portefeuille crypto ? L’articl",
+          "date": "Thu, 17 Dec 2026 09:33:07 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Votre épargne salariale pourrait être plus facilement déblocable",
-          "link": "https://cryptoast.fr/epargne-salariale-deblocage-7500-euros-bitcoin/",
-          "snippet": "L’Assemblée nationale a adopté une proposition de loi qui permettrait aux salariés de débloquer jusqu’à 7 500 euros d’épargne salariale en une seule fois pour financer leurs dépenses. Le Sénat doit encore se prononcer sur le texte. L’article Votre épargne salariale pourrait être plus facilement débl",
-          "date": "Wed, 16 Dec 2026 15:27:30 +0000"
+          "title": "Attrapez-les tous avec vos stablecoins USDC ! Coinbase se met aux cartes Pokémon",
+          "link": "https://cryptoast.fr/coinbase-collect-cartes-pokemon-usdc/",
+          "snippet": "Coinbase vient de prendre une direction inattendue dans la diversificationde son offre. La plateforme américaine lance Coinbase Collect, un service qui permet d’ouvrir des boosters virtuels de cartes Pokémon, payés en stablecoins USDC, pour recevoir de véritables cartes gradées. Un pari sur l’engoue",
+          "date": "Thu, 17 Dec 2026 11:00:59 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Proposition d'un nouveau modèle de tail inflation combiné à un mécanisme de burn pour sécuriser le réseau et réguler l'offre.\n- Finalisation de la liste des validateurs du genesis pour le Proof-of-Stake avec l'arrivée du 16e partenaire.\n- Intégration des données de gouvernance du protocole sur GovScan pour un suivi en temps réel via Discord, Telegram et Slack.\n- Avancées sur l'alpha de VibeOX, une application construite en public sur une Lightspeed Chain.",
+      "summary": "- Forte demande enregistrée pour le projet Itheum sur le Maiar Launchpad avec l'ouverture de l'achat des tickets.\n- Annonce de la première cotation du jeton MEX sur le Maiar DEX pour stimuler l'adoption.\n- Mise en avant des solutions de paiement et de la valeur ajoutée pour les entreprises via FinanceCompute.\n- Lancement du flux de valeur GetMaiar pour porter la croissance des NFTs.",
       "articles": [
         {
-          "source": "X @MultiversX (Index)",
-          "title": "Tail Inflation and Burn Mechanism: Aligning Security and Growth MultiversX is proposing a tail inflation model with an adaptive burn to fund network security and ecosystem growth predictably—while tightening supply when ...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JSE93MEwzT2YwWUhXNnBmTW1TNXNlU0IzN0FSVlZYOVEzUUJCVWdiVXJ3V2M4N1NsWllZSmJ1emt5aWM3cjM1V210d19oSlJOU3d4VXExMkpNUkhuOVZvYQ?oc=5",
-          "snippet": "Tail Inflation and Burn Mechanism: Aligning Security and Growth MultiversX is proposing a tail inflation model with an adaptive burn to fund network security and ecosystem growth predictably—while tightening supply when activity is low. The Core Idea Start hi X",
-          "date": "Tue, 14 Oct 2025 07:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "We just reached the strongest infrastructure support for a mainnet launch! The 16th official $ERD staking partner Stateless Money completes our genesis line-up of professional operators that will launch the largest PoS n...",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93MXBHTTFEeENoZFk2aHVlcUc2eVRpXzYyLXRETWRUUXozRXpMdWcxczJadUhITVlaZ05aLWxvQTFtVDIycWhjWUZxdUdUVUJYd3FUYVJtelhoSWMtbFA1UjM2SGtjaDhudXpBYXAxSll4WktYbV85WE1lOA?oc=5",
-          "snippet": "We just reached the strongest infrastructure support for a mainnet launch! The 16th official $ERD staking partner Stateless Money completes our genesis line-up of professional operators that will launch the largest PoS network on day 1: 2,169 nodes. https://t.c X",
-          "date": "Mon, 20 Jul 2020 07:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Streamlined governance monitoring with intuitive dashboards and real-time notifications on Discord, Telegram and Slack 📲 The #MultiversX protocol governance data is now integrated on @GovScan_ from @BwareLabs. https://t....",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zdGo1UF85RG5CYnB2Ni0xb1l1TnE0N1J5cXlwdm1vWTdfZFlId010VTZRWjVvbG9rbXV5S05NUjFKUEgwX1Bzd09xbHNpVDF0aDlnWVJOZUVaekR2Q1pMaw?oc=5",
-          "snippet": "Streamlined governance monitoring with intuitive dashboards and real-time notifications on Discord, Telegram and Slack 📲 The #MultiversX protocol governance data is now integrated on @GovScan_ from @BwareLabs. https://t.co/PelRDvje4j X",
-          "date": "Fri, 23 Feb 2024 08:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play ...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OdEJlcmhWMHZqTDUwMHUyc3BJU2hIcTJOWFdTTE1HZTNZVFQ4MGJwQjBNM3NieldDNWpCbnBHNDI5TU1XOGJSeGxuZGFzazZSQUNzSXMxWEhvbWlvWW5vcw?oc=5",
-          "snippet": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play around as a guest. ✅ Live app creation X",
-          "date": "Thu, 05 Jun 2025 07:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Multiversᕽ (@MultiversX)",
-          "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE0zNEd3NXVIaDcyT1NNS3c1QjFQVU1FVXBLbGJ4YklqNXNEVnRwZ1BqX1ZxdkIzMW1EUUY0Tw?oc=5",
-          "snippet": "Multiversᕽ (@MultiversX) on X X",
-          "date": "Tue, 17 Oct 2023 08:44:54 GMT"
+          "source": "X @beniaminmincu (Index)",
+          "title": "Massive demand expressed for @itheum - the next Maiar Launchpad project. Eligible accounts may now proceed to buy their tickets. Momentum building up. - X",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cGtFTHBpN3JVWFJfVF9LQ2xzbGZkOFJkRzhTQ0Z1bDhKdG1oaExfMXZHT0RZd1lxWlZ6eGhwT2FSNzhfYS1aUnktb1Rfc3VIMFJ5bUg1cW51Um5jbDZSeWZLYU5RNHg1Tktr?oc=5",
+          "snippet": "Massive demand expressed for @itheum - the next Maiar Launchpad project. Eligible accounts may now proceed to buy their tickets. Momentum building up. X",
+          "date": "Sat, 26 Mar 2022 07:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Search - Microsoft Bing",
-          "link": "https://in.bing.com/",
-          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
-          "date": "mar., 15 déc. 2026 18:06:00 GMT"
+          "title": "Here we go 🔥 First Maiar DEX $MEX listing coming. More exposure, more adoption. - X",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzBHU2VDSFlDTExxWHNLQnIwMGhBUUFIMXpVcWp0c1RFOGNvcThkMmNjV1pQRDRLQWh4d2t4VFRSYTdoX2pXbTJBcGxCTlh5TzJhQV9CRXNVX0VxbFVqUjVKczdhTEo0enVxMjVKWHhJOEF2YUNzTTR4WnRyWHpaRHN0MS1FUTZHQnA3Uw?oc=5",
+          "snippet": "Here we go 🔥 First Maiar DEX $MEX listing coming. More exposure, more adoption. X",
+          "date": "Sat, 21 May 2022 07:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Microsoft Edge Add-ons - bing+related+search+version",
-          "link": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
-          "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
-          "date": "mar., 15 déc. 2026 02:43:00 GMT"
+          "title": "Better money changes what's possible for every business. More and more businesses are discovering this competitive advantage. Better experiences. More customers. Higher margins. With @FinanceCompute, we've built a catalo...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kaWlWN3huQjN0cWlqNUZfaUhWX016Rzl5bnNrTkFjdFRuS05ia3NNNVFCWlVKLUlsWmEtZFJHd21XSFpUUTFyT0FLUm5IMEdxSzJtMjhnNVBMb2c0SnBQMFQ2UDU?oc=5",
+          "snippet": "Better money changes what's possible for every business. More and more businesses are discovering this competitive advantage. Better experiences. More customers. Higher margins. With @FinanceCompute, we've built a catalogue of solutions to make it ha X",
+          "date": "Wed, 16 Dec 2026 13:45:37 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/RelatedSearch",
-          "snippet": "Bing",
-          "date": "mar., 15 déc. 2026 21:48:00 GMT"
+          "title": "NFTs. Will. Change. Everything. Cultural awakening. Introducing @getMaiar value feed. #hypergrowth100 Day 59. - X",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ2pJNWE0QjBGZVlUbWJMZ2dHNkRXdmt4RG9hQ2RzaE5GT2FzMVMwWjNUWWJFbjhFRlVWWHZXY2ZvTUtIUElSQmJtYl8zZ3RQVDNVZEYxMnFBUjZpbVV6RWpwLThzcHE1dFlXQ1p5ZWV3LWc4T2hyd2xndnpOZUU?oc=5",
+          "snippet": "NFTs. Will. Change. Everything. Cultural awakening. Introducing @getMaiar value feed. #hypergrowth100 Day 59. X",
+          "date": "Thu, 04 Mar 2021 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/version",
-          "snippet": "Bing ... Versions",
-          "date": "mar., 15 déc. 2026 01:31:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Bing Web Search | Microsoft Bing",
-          "link": "https://explore.microsoft.com/en-us/bing/features/web-search",
-          "snippet": "On Bing, you can perform various types of searches, including web searches, image searches, video searches, news searches, and map searches. Bing uses a complex algorithm to rank search results. Factors that influence ranking include relevance to the query, website quality, and user engagement.",
-          "date": "mar., 15 déc. 2026 15:00:00 GMT"
+          "title": "Reposts by Beniamin Mincu |🇺🇸/acc (@beniaminmincu) - X",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ib2VmUlBMeVRWeHVQWUswNnk0REZlNEtISGEzY3NJTTM3WEpGUXBDckFRb3RScHVKYl9fOHNlaloyV0xqQWxVbjduQQ?oc=5",
+          "snippet": "Reposts by Beniamin Mincu |🇺🇸/acc (@beniaminmincu) X",
+          "date": "Sat, 12 Dec 2026 21:16:37 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
-          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
-          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
+          "title": "Tesla tires - A significant concern now. | Tesla Owners Online Forum",
+          "link": "https://www.teslaownersonline.com/threads/tesla-tires-a-significant-concern-now.29834/",
+          "snippet": "The issue of Tesla tires has become a significant concern, with numerous Tesla owners expressing dissatisfaction regarding the lifespan of tires across various Tesla models. Factors such as vehicle weight, tire width, and tread pattern could potentially play a role. It is crucial to address this...",
+          "date": "mer., 16 déc. 2026 19:45:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Tesla Owners Online Forum",
+          "link": "https://www.teslaownersonline.com/forums/",
+          "snippet": "A forum community dedicated to Tesla owners and enthusiasts. Come join the discussion about EV performance, charging, reviews, new models, modifications, classifieds, troubleshooting, maintenance, and more!",
+          "date": "mer., 16 déc. 2026 22:58:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "TSLA Investing Discussions - Tesla Owners Online Forum",
+          "link": "https://www.teslaownersonline.com/forums/tsla-investing-discussions/",
+          "snippet": "Discuss Investing in Tesla",
+          "date": "mer., 16 déc. 2026 23:27:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "TSLA Stock Price Discussion - 2021 Q1 | Tesla Owners Online Forum",
+          "link": "https://www.teslaownersonline.com/threads/tsla-stock-price-discussion-2021-q1.17510/",
+          "snippet": "TSLA Stock Price Discussion - 2021 Q1 Jump to Latest 8.7K views 26 replies 10 participants last post by slacker775 Apr 2, 2021 garsh OP",
+          "date": "mer., 16 déc. 2026 19:09:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Tesla Discussions - Tesla Owners Online Forum",
+          "link": "https://www.teslaownersonline.com/forums/tesla-discussions.32/",
+          "snippet": "Discussions pertaining to Tesla in general including stock and investing",
+          "date": "mer., 09 déc. 2026 23:49:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Tension politique majeure au Sénat où les sénateurs LR quittent la séance de questions au gouvernement.\n- Campagne présidentielle 2027 déjà en mouvement avec les déclarations de Marine Le Pen et les polémiques autour de ses positions.\n- Débat mémoriel et politique tendu concernant la présence du Rassemblement National aux hommages nationaux.\n- Actualité judiciaire et sociétale marquée par la condamnation en appel du meurtrier du chauffeur VTC à Marseille.",
+      "summary": "- Hommage national unanime rendu à Ginette Kolinka, dernière survivante de la Shoah, sous la présidence d'Emmanuel Macron qui appelle à combattre l'antisémitisme.\n- Vote définitif de l'imprescriptibilité des crimes sexuels sur mineurs, constituant une évolution majeure de la justice française.\n- Sanction historique de 1,91 milliard d'euros infligée par la Commission européenne à TikTok pour sa conception addictive.\n- Désintérêt persistant pour l'élection présidentielle exprimé par une partie des électeurs en Martinique face aux difficultés locales.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
-          "link": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
-          "snippet": "S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avions proposé et ce que vous avez acté ».",
-          "date": "Wed, 16 Dec 2026 13:37:00 +0100"
+          "title": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l’antisémitisme",
+          "link": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html",
+          "snippet": "La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille est aux Invalides, un des petits-fils de Ginette Kolinka a annoncé qu’il n’y assistera pas en raison de la présence du RN.",
+          "date": "Thu, 17 Dec 2026 12:05:17 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-          "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Bientôt fixée sur le calendrier de l'examen de son pourvoi en cassation dans l'affaire des assistants des eurodéputés FN, la candidate du Rassemblement national a estimé que les Français seraient \"scandalisés\" en cas d'exécution de sa peine d'un an sous bracelet électronique.",
-          "date": "Wed, 16 Dec 2026 17:17:28 +0100"
+          "title": "Cinq séquences marquantes de la cérémonie d'hommage national à Ginette Kolinka, l'une des dernières survivantes de la Shoah",
+          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/videos-cinq-sequences-marquantes-de-la-ceremonie-d-hommage-national-a-ginette-kolinka-l-une-des-dernieres-survivantes-de-la-shoah_8333208.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le président Emmanuel Macron a honoré, jeudi, une \"voix contre l'oubli\", qui a \"rompu le silence\" sur les camps de la mort nazis.",
+          "date": "Thu, 17 Dec 2026 13:34:36 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain, malgré la présence du RN",
-          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.",
-          "date": "Wed, 16 Dec 2026 16:32:00 +0100"
+          "title": "\"Une voix contre l'oubli et le silence\" : revivez l'hommage national à Ginette Kolinka, présidé par Emmanuel Macron",
+          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La famille de Ginette Kolinka a assisté à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
+          "date": "Thu, 17 Dec 2026 13:35:30 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
-          "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-sur-le-regime-de-vichy-comme-l-en-accuse-le-parti-renaissance_8331594.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Etienne Blanc a été accusé lundi par le parti de Gabriel Attal d'avoir tenu des \"propos révisionnistes\" sur le régime de Vichy dans les colonnes du \"JDD\" en 2021. David Lisnard a réaffirmé mardi son soutien à son porte-parole.",
-          "date": "Wed, 16 Dec 2026 17:51:46 +0100"
+          "title": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
+          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les visites dans les collèges et lycées de la passeuse de mémoire, rescapée d'Auschwitz, ont durablement marqué les esprits. Certains professeurs qui l'ont accueillie évoquent la précision et l'objectivité de ses interventions lorsqu'elle racontait aux élèves l'horreur des camps d'extermination.",
+          "date": "Thu, 17 Dec 2026 10:10:31 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Ce projet avec Steven Spielberg a libéré quelque chose en elle\" : le jour où Ginette Kolinka a témoigné pour la première fois de l'horreur de la Shoah",
+          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ce-projet-avec-steven-spielberg-a-libere-quelque-chose-en-elle-le-jour-ou-ginette-kolinka-a-temoigne-pour-la-premiere-fois-de-l-horreur-de-la-shoah_8328744.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Après un demi-siècle de silence, la survivante du camp d'extermination nazi d'Auschwitz-Birkenau avait fini par accepter de raconter son histoire face à une caméra, dans le cadre d'un projet documentaire de la fondation créée par le cinéaste américain. L'entretien, réalisé en 1997, a duré près de tr",
+          "date": "Thu, 17 Dec 2026 06:06:11 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
+          "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent l'importance de transmettre à leur tour son témoignage.",
+          "date": "Thu, 17 Dec 2026 09:14:31 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
-          "snippet": "Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le gendarme des renseignements a veillé à la conformité des requêtes avec la loi.",
-          "date": "Wed, 16 Dec 2026 17:00:20 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Le meurtrier de Nessim Ramdane, chauffeur VTC tué à Marseille, condamné en appel à 12 ans de prison",
-          "link": "https://www.franceinfo.fr/faits-divers/justice-proces/le-meurtrier-de-nessim-ramdane-chauffeur-vtc-tue-a-marseille-condamne-en-appel-a-12-ans-de-prison_8332194.html#xtor=RSS-3-[lestitres]",
-          "snippet": "La famille de la victime juge la peine \"incompréhensible\" alors que l'adolescent qui a abattu Nessim Ramdane avait été condamné à 17 ans de prison lors d'un jugement en première instance en février.",
-          "date": "Wed, 16 Dec 2026 17:19:08 +0100"
+          "title": "L’imprescriptibilité des crimes sexuels sur mineurs définitivement votée, une évolution majeure de la justice en France",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/17/le-parlement-adopte-definitivement-l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs_6822542_3224.html",
+          "snippet": "Actuellement, une victime de viol subi pendant l’enfance peut porter plainte jusqu’à ses 48 ans, le délai de prescription étant fixé à trente ans à compter de sa majorité.",
+          "date": "Thu, 17 Dec 2026 13:38:53 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
-          "snippet": "Une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage, à Saint-Pierre, perturbant le déplacement de trois jours de la candidate du RN à la présidentelle 2027 sur l’île, verrouillé et à bonne distance de la population.",
-          "date": "Wed, 16 Dec 2026 16:30:04 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "\"S'il y a un pays qui veut la paix, c'est l'Ukraine\", répond Emmanuel Macron à Donald Trump",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-emmanuel-macron-a-donald-trump_8331897.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Mardi soir, le président américain avait estimé que Vladimir Poutine souhaitait \"conclure un accord\", ce qui n'est pas le cas, selon lui, de son homologue ukrainien, Volodymyr Zelensky.",
-          "date": "Wed, 16 Dec 2026 17:22:24 +0100"
+          "title": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+          "link": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+          "snippet": "Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et des adultes vulnérables ».",
+          "date": "Thu, 17 Dec 2026 12:00:03 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-          "link": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
-          "snippet": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
-          "date": "Wed, 16 Dec 2026 16:51:01 +0100"
+          "title": "A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »",
+          "link": "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html",
+          "snippet": "A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention. A quelques mois du scrutin, les habitants ne croient plus aux promesses des candidats.",
+          "date": "Thu, 17 Dec 2026 05:00:20 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
-          "link": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
-          "snippet": "Les recruteurs cherchent désormais des combattants ailleurs qu’au Kenya, au Ghana et en Afrique du Sud, pays dans lesquels les voies de recrutement ont été largement coupées par les autorités. Depuis 2022, 5 500 Africains ont été enrôlés par l’armée russe, attirés par des promesses d’emploi trompeus",
-          "date": "Wed, 16 Dec 2026 15:00:01 +0100"
+          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky salue les avancées sur l’adhésion à l’UE et espère 45 milliards d’euros supplémentaires",
+          "link": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
+          "snippet": "A l’issue de sa rencontre à Bruxelles, jeudi, avec le président du Conseil européen, Antonio Costa, et la présidente de la Commission européenne, Ursula von der Leyen, le président ukrainien s’est félicité de la décision d’ouvrir, d’ici à la fin de l’année, tous les groupes de chapitres de négociati",
+          "date": "Thu, 17 Dec 2026 11:09:57 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques majeures : la guerre en Ukraine et les relations diplomatiques avec la Russie et les États-Unis dominent l'actualité internationale, marquées par des échanges au sommet et un échange de prisonniers.\n- Instabilité régionale au Proche-Orient : le décès de casques bleus de l'ONU en Syrie et la fragilité de l'axe pro-iranien soulignent la persistance des foyers de conflit.\n- Stratégies économiques et géopolitiques : le front commun formé par le Mexique, le Brésil et le Canada face à Donald Trump et le sommet du G20 redessinent les équilibres commerciaux mondiaux.",
+      "summary": "- L'Inde et l'Union européenne signent un accord commercial majeur dans un contexte de recomposition des échanges mondiaux.\n- Donald Trump oppose son veto à un projet de loi sur l'affaire Epstein, provoquant une confrontation imminente avec le Congrès.\n- Le président ukrainien Volodymyr Zelensky rejette les déclarations de Donald Trump affirmant que Kiev ne souhaite pas la paix.\n- La situation humanitaire à Gaza reste critique après de nouvelles intempéries, tandis que la succession d'António Guterres à l'ONU demeure bloquée.",
       "articles": [
         {
-          "source": "France 24",
-          "title": "Guerre en Ukraine : Emmanuel Macron répond à Donald Trump",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-emmanuel-macron-r%C3%A9pond-%C3%A0-donald-trump",
-          "snippet": "Écarté du sommet du G20, le président ukrainien Volodymyr Zelensky est à Paris ce mercredi 16 décembre pour faire le point avec son homologue français Emmanuel Macron sur l’état d’avancement d’un projet ukraino-européen d’intercepteur de missiles balistiques et drones russes. “S’il y a un pays qui v",
-          "date": "Wed, 16 Dec 2026 16:39:40 GMT"
+          "source": "BBC News World",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "snippet": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "date": "Thu, 17 Dec 2026 06:22:05 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "snippet": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "date": "Wed, 16 Dec 2026 10:02:36 GMT"
+          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "date": "Thu, 17 Dec 2026 10:58:14 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "De l’Irak au Liban, l’axe pro-iranien joue sa “survie politique et militaire”",
-          "link": "https://www.courrierinternational.com/article/moyen-orient-de-l-irak-au-liban-l-axe-pro-iranien-joue-sa-survie-politique-et-militaire_295922",
-          "snippet": "À Bagdad comme à Beyrouth, les milices pro-Téhéran sont engagées dans un bras de fer avec les pouvoirs en place et tentent de résister aux injonctions de désarmement. Certains médias estiment que ces postures défensives sont d’ultimes sursauts avant l’effondrement de l’“axe de la résistance”.",
-          "date": "Wed, 16 Dec 2026 17:46:32 +0100"
+          "title": "Affaire Epstein : Trump met son veto à la dernière minute à une nouvelle loi de transparence",
+          "link": "https://www.courrierinternational.com/article/etats-unis-affaire-epstein-trump-met-son-veto-a-la-derniere-minute-a-une-nouvelle-loi-de-transparence_296152",
+          "snippet": "Le locataire de la Maison-Blanche a refusé, mercredi 16 décembre, de promulguer une nouvelle loi votée par le Congrès et destinée à contraindre le ministère de la Justice à divulguer davantage de documents sur l’affaire Epstein. Aux États-Unis, la presse souligne que les élus américains entendent ou",
+          "date": "Thu, 17 Dec 2026 12:29:25 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "snippet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-          "date": "Wed, 16 Dec 2026 16:46:13 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Macron - Zelensky : le soutien militaire au cœur des échanges à Paris",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-macron-zelensky-le-soutien-militaire-au-c%C5%93ur-des-%C3%A9changes-%C3%A0-paris",
-          "snippet": "La situation s'est encore dégradée pour Kiev avec des retards de livraisons par Washington de systèmes d'interception Patriot, dans un contexte de relation détériorée entre Volodymyr Zelensky et Donald Trump. Le premier intercepteur antibalistique ukraino-européen sera testé \"début 2027\", pour une \"",
-          "date": "Wed, 16 Dec 2026 16:44:04 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Le Mexique, le Brésil et le Canada veulent faire front commun face à Trump",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-le-mexique-le-bresil-et-le-canada-veulent-faire-front-commun-face-a-trump_296018",
-          "snippet": "Lors du sommet du G20 qui s’est tenu en Floride ces 14 et 15 décembre, les trois pays, qui connaissent des tensions avec l’administration du président américain Donald Trump, ont annoncé la création d’un groupe de coopération trilatérale portant sur le commerce et la lutte contre le crime organisé.",
-          "date": "Wed, 16 Dec 2026 17:31:06 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Le G20 de Doral a définitivement “normalisé la corruption de Trump”",
-          "link": "https://www.courrierinternational.com/article/etats-unis-le-g20-de-doral-a-definitivement-normalise-la-corruption-de-trump_295925",
-          "snippet": "En organisant le sommet du G20 les 14 et 15 décembre dans son complexe hôtelier et club de golf de Doral, en Floride, le président américain a réalisé l’un de ses rêves, soulignent une partie des médias américains : mettre en scène un grand raout diplomatique international dans l’une de ses propriét",
-          "date": "Wed, 16 Dec 2026 16:25:13 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Ottawa, Miami, Bruxelles : la folle tournée du VRP de luxe Narendra Modi",
-          "link": "https://www.courrierinternational.com/article/vu-d-inde-ottawa-miami-bruxelles-la-folle-tournee-du-vrp-de-luxe-narendra-modi_296013",
-          "snippet": "En cinq jours, le Premier ministre indien a réussi l’exploit de signer trois accords commerciaux intérimaires ou définitifs. Si les négociations de l’Inde avec le Canada, d’une part, et l’Union européenne, de l’autre, sont plutôt équilibrées, le deal passé avec Donald Trump suscite les critiques de ",
-          "date": "Wed, 16 Dec 2026 16:13:13 +0100"
+          "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+          "date": "Thu, 17 Dec 2026 12:13:04 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-          "date": "Wed, 16 Dec 2026 14:22:58 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-          "date": "Wed, 16 Dec 2026 16:54:50 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "\"Les Européens reconnaissent que leur démocratie est menacée\"",
-          "link": "https://www.france24.com/fr/europe/20261216-les-europ%C3%A9ens-reconnaissent-que-leur-d%C3%A9mocratie-est-menac%C3%A9e",
-          "snippet": "",
-          "date": "Wed, 16 Dec 2026 16:57:16 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-          "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-          "date": "Wed, 16 Dec 2026 14:21:56 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
-          "snippet": "Marine Le Pen a assuré mercredi 16 décembre être prête à \"faire campagne un boulet au pied, avec les mains liées dans le dos\" si son pourvoi en cassation devait était rejeté d'ici le premier tour de la présidentielle. La Cour de cassation doit décider si elle renvoie la question prioritaire de const",
-          "date": "Wed, 16 Dec 2026 16:53:02 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-          "snippet": "La candidate du Rassemblement national à la présidentielle, Marine Le Pen, a estimé mercredi 16 décembre sur BFMTV qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\" quand il demande à son parti d'extrême droite d'avoir la \"décence\" de ne pas participer à l'",
-          "date": "Wed, 16 Dec 2026 16:56:47 GMT"
+          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "snippet": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "date": "Thu, 17 Dec 2026 10:59:20 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "“Tellement horribles” : les oiseaux sur les nouveaux billets en euros ne font pas l’unanimité",
-          "link": "https://www.courrierinternational.com/article/monnaie-des-oiseaux-plutot-que-beethoven-les-nouveaux-billets-en-euros-ne-font-pas-l-unanimite_295920",
-          "snippet": "La Banque centrale européenne a dévoilé, le lundi 14 décembre, les dessins sélectionnés pour les futurs billets de banque, qui devraient entrer en circulation en 2030. Mais ses choix sont vivement critiqués dans la presse européenne, qui espérait des illustrations qui incarneraient davantage l’unité",
-          "date": "Wed, 16 Dec 2026 16:48:44 +0100"
+          "title": "À l’ONU, António Guterres n’a toujours pas de successeur, après onze votes",
+          "link": "https://www.courrierinternational.com/article/geopolitique-a-l-onu-antonio-guterres-n-a-toujours-pas-de-successeur-apres-onze-votes_296147",
+          "snippet": "Après onze votes étalés sur plusieurs mois, le Conseil de sécurité des Nations unies reste dans l’impasse et va probablement se retrouver sans secrétaire général au 1er janvier. Le processus de désignation s’enlise en raison de désaccords entre grandes puissances.",
+          "date": "Thu, 17 Dec 2026 11:57:28 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+          "date": "Thu, 17 Dec 2026 11:20:14 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
+          "snippet": "🇸🇳 Au Sénégal, plusieurs centaines de salariés des Jeux olympiques de la jeunesse réclament leurs indemnités impayées. Ils ont lancé une pétition en ligne qui a déjà recueilli plus de 1 600 signatures. Les signataires interpellent le président du comité d’organisation.",
+          "date": "Thu, 17 Dec 2026 11:14:27 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Balayée par de fortes pluies, Gaza a vécu une “nouvelle nuit misérable”",
+          "link": "https://www.courrierinternational.com/video/video-balayee-par-de-fortes-pluies-gaza-a-vecu-une-nouvelle-nuit-miserable_296161",
+          "snippet": "Des précipitations intenses se sont à nouveau abattues sur l’enclave palestinienne dans la nuit du mercredi 16 au jeudi 17 décembre, inondant d’innombrables tentes parmi celles des plus de 1 million de de personnes déplacées par la guerre. Une tragédie qui dure depuis plus d’un mois, alors que l’hiv",
+          "date": "Thu, 17 Dec 2026 12:20:35 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Marine Le Pen est face à un dilemme juridique : “laver son nom ou faciliter son accès à l’Élysée”",
+          "link": "https://www.courrierinternational.com/article/vu-de-l-etranger-marine-le-pen-est-face-a-un-dilemme-juridique-laver-son-nom-ou-faciliter-son-acces-a-l-elysee_296159",
+          "snippet": "Mercredi 16 décembre, la Cour de cassation a décidé de ne pas transmettre les questions prioritaires de constitutionnalité déposées par Marine Le Pen au Conseil constitutionnel. La Cour de cassation devra donc se prononcer sur l’affaire des assistants parlementaires européens du FN en mars, juste av",
+          "date": "Thu, 17 Dec 2026 13:18:24 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
+          "snippet": "Lors de son discours en hommage à Ginette Kolinka, Emmanuel Macron a taclé le fondateur du RN (ex-FN) Jean-Marie Le Pen, quand il avait qualifié les chambres à gaz nazies de \"détail de l’histoire\". La présence de représentants du parti d’extrême droite lors de cet hommage national à l’une des derniè",
+          "date": "Thu, 17 Dec 2026 12:39:22 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Hommage à Ginette Kolinka : \"Nous portons cette dette de vérité\", déclare Emmanuel Macron",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-hommage-%C3%A0-ginette-kolinka-nous-portons-cette-dette-de-v%C3%A9rit%C3%A9-d%C3%A9clare-emmanuel-macron",
+          "snippet": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans. Le président Emmanuel Macron a prononcé un discours en son honneur, dans lequel il a fustigé \"ceux qui ont voulu faire des camps de c",
+          "date": "Thu, 17 Dec 2026 11:55:34 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
+          "snippet": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau décédée à 101 ans. L'un de ses petits-fils a expliqué qu'il ne s'y rendrait pas. \"Je trouve très dur d'aller à ce point contre la mémoire et la volonté de ma gran",
+          "date": "Thu, 17 Dec 2026 10:40:00 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Ginette Kolinka : \"Un autre monde\" de Téléphone pour lui rendre hommage",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-ginette-kolinka-un-autre-monde-de-t%C3%A9l%C3%A9phone-pour-lui-rendre-hommage",
+          "snippet": "Une cérémonie d'hommage national s'est tenue ce jeudi 17 décembre en l'honneur de Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans. Parmi les temps forts de la cérémonie : l'interprétation de la chanson \"Un autre monde\" du groupe Téléphone, dont son fils, Richard Ko",
+          "date": "Thu, 17 Dec 2026 12:34:02 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "La science a vérifié : la gorgée d’alcool accordée aux enfants à Noël n’a rien d’innocent",
+          "link": "https://www.courrierinternational.com/article/fetes-la-science-a-verifie-la-gorgee-d-alcool-accordee-aux-enfants-a-noel-n-a-rien-d-innocent_295917",
+          "snippet": "Une étude a cherché à documenter, sur une période de six ans, les comportements vis-à-vis de l’alcool d’adolescents à qui leurs parents avaient fait goûter une gorgée de vin ou de champagne dans l’enfance, généralement lors des repas de fête. Une pratique “typiquement française” qui n’est pas sans c",
+          "date": "Thu, 17 Dec 2026 11:21:55 +0100"
         }
       ]
     }
