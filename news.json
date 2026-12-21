@@ -1,83 +1,125 @@
 {
-  "updated_at": "20/12/2026 à 11:55 UTC",
+  "updated_at": "21/12/2026 à 14:50 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Des failles de sécurité majeures ont touché les protocoles DeFi Panoptic et EVAA ainsi que Gala Games, entraînant des pertes de plus de 6 millions de dollars au total.\n- La plateforme Hyperliquid a bloqué des portefeuilles liés à KuCoin en raison des nouvelles sanctions de l'Union européenne.\n- L'administration fiscale se montre pragmatique sur l'historique des déclarations de cryptomonnaies.\n- Bittensor et Canton Network renforcent la sécurité de leur écosystème en adoptant des résistances face aux menaces quantiques.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
-          "source": "The Block",
-          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-          "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-          "snippet": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-          "date": "Sat, 19 Dec 2026 21:47:34 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-          "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-          "snippet": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-          "date": "Sat, 19 Dec 2026 18:32:21 +0000"
+          "source": "Cryptoast",
+          "title": "Marchés de prédiction : Kalshi vise la France",
+          "link": "https://cryptoast.fr/kalshi-marches-prediction-france-amf/",
+          "snippet": "Kalshi prépare son expansion en Europe et serait en discussion avec l’Autorité des marchés financiers, selon Les Échos. Le concurrent américain de Polymarket vise la France, où l’Autorité nationale des jeux considère les plateformes de marchés de prédiction comme des sites de jeux d’argent illégaux.",
+          "date": "Mon, 21 Dec 2026 12:44:54 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Hyperliquid bloque les portefeuilles liés à KuCoin après les sanctions de l’UE",
-          "link": "https://cryptoast.fr/hyperliquid-bloque-portefeuilles-kucoin-sanctions-ue/",
-          "snippet": "Hyperliquid bloque l’accès à son site de trading aux portefeuilles ayant envoyé ou reçu des fonds de KuCoin au plus tard le 17 décembre. Cette décision fait suite aux nouvelles sanctions européennes contre la Russie. Cela illustre une nouvelle fois que la décentralisation est parfois relative. L’art",
-          "date": "Sun, 20 Dec 2026 06:31:09 +0000"
+          "title": "Ondo Finance : la justice valide la nomination de la mère du fondateur, le token ONDO chute de 15 %",
+          "link": "https://cryptoast.fr/ondo-finance-kathleen-allman-pdg-chute-token-ondo/",
+          "snippet": "La justice du Delaware a validé la nomination de Kathleen Allman à la tête d’Ondo Finance, sept mois après la mort de son fils Nathan. Ian De Bode reste toutefois aux commandes à titre provisoire, tandis que le token ONDO a chuté d’environ 15 % sur 24 heures. L’article Ondo Finance : la justice vali",
+          "date": "Mon, 21 Dec 2026 10:36:45 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Régularisation fiscale des cryptos : « L’administration ne s’attend pas à des historiques complets à 100 % »",
-          "link": "https://cryptoast.fr/regularisation-fiscale-cryptos-2027/",
-          "snippet": "Du 1er janvier au 31 décembre 2027, Bercy ouvrira un guichet pour régulariser les comptes crypto et les plus-values non déclarés. Interrogé par Cryptoast, l’avocat fiscaliste Alexandre Lourimi explique comment le fisc pourrait traiter les dossiers dont l’historique de transactions est incomplet. L’a",
-          "date": "Sun, 20 Dec 2026 11:09:53 +0000"
+          "title": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen, le préjudice estimé à 220 millions d’euros",
+          "link": "https://cryptoast.fr/piratage-credit-mutuel-arkea-220-millions-neuf-mises-en-examen/",
+          "snippet": "Initialement évalué à une centaine de millions d’euros par le Crédit Mutuel Arkéa, le préjudice de la cyberattaque est désormais estimé à 220 millions d’euros par le parquet de Paris. Cinq des neuf personnes mises en examen ont été placées en détention provisoire. Selon Zero Bullshit, environ la moi",
+          "date": "Mon, 21 Dec 2026 09:39:49 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Bittensor (TAO) est maintenant complètement résistant au quantique",
-          "link": "https://cryptoast.fr/bittensor-tao-resistance-quantique/",
-          "snippet": "Bittensor (TAO) se dit désormais « entièrement résistant » au quantique. Depuis jeudi, ses validateurs utilisent des signatures post-quantiques pour produire et finaliser les blocs. Pour les détenteurs de TAO, la migration des portefeuilles reste facultative. L’article Bittensor (TAO) est maintenant",
-          "date": "Sat, 19 Dec 2026 11:17:04 +0000"
+          "title": "La taxe sur les conversions en stablecoins disparaît du budget 2027",
+          "link": "https://cryptoast.fr/budget-2027-taxe-conversions-stablecoins-ecartee/",
+          "snippet": "Le budget 2027 maintient le sursis d’imposition sur les conversions de cryptomonnaies en stablecoins. La taxation des plus-values lors d’un échange vers des tokens comme l’USDC ou l’EURC pourrait toutefois revenir à l’occasion d’une proposition de loi déposée par le député Nicolas Sansu. L’article L",
+          "date": "Mon, 21 Dec 2026 08:44:14 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Le créateur de Bitcoin toujours vivant ? Adam Back pense que Satoshi va bouger ses bitcoins",
+          "link": "https://cryptoast.fr/le-createur-de-bitcoin-toujours-vivant-adam-back-pense-que-satoshi-va-bouger-ses-bitcoins/",
+          "snippet": "Adam Back, PDG de Blockstream, estime que Satoshi Nakamoto finira par déplacer ses 1,1 million de bitcoins et juge que l'idée de sa mort relève de la « pure spéculation ». Une déclaration qui fait réagir, car Adam Back est lui-même considéré par beaucoup comme le créateur de Bitcoin. L’article Le cr",
+          "date": "Mon, 21 Dec 2026 07:00:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-          "snippet": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-          "date": "Sat, 19 Dec 2026 23:08:53 +0000"
+          "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+          "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+          "snippet": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
+          "date": "Mon, 21 Dec 2026 14:40:32 +0000"
         },
         {
           "source": "The Block",
-          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-          "snippet": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-          "date": "Sat, 19 Dec 2026 05:30:00 +0000"
+          "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+          "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+          "snippet": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+          "date": "Mon, 21 Dec 2026 14:00:00 +0000"
         },
         {
-          "source": "Cryptoast",
-          "title": "L'équivalent d'un Bitcoin ou d'une Tesla à gagner : Bybit EU lance sa compétition de trading de Noël",
-          "link": "https://cryptoast.fr/bitcoin-ou-tesla-a-gagner-bybit-eu-lance-sa-competition-de-trading-de-noel/",
-          "snippet": "L'équivalent en USDC d'un Bitcoin pour le premier, celui d'une Tesla Model 3 pour le deuxième : Bybit EU lance sa compétition de trading de Noël et du Nouvel An. Au total, jusqu'à 147 990 USDC seront distribués, avec 100 places récompensées dès 1 000 € de volume. Voici tout ce qu'il faut savoir. L’a",
-          "date": "Sun, 20 Dec 2026 07:55:59 +0000"
+          "source": "The Block",
+          "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+          "snippet": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+          "date": "Mon, 21 Dec 2026 13:01:10 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+          "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+          "snippet": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+          "date": "Mon, 21 Dec 2026 08:26:17 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+          "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+          "snippet": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
+          "date": "Mon, 21 Dec 2026 06:59:40 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Annonce de la feuille de route stratégique Post-Quantum et AI-Safe pour anticiper les évolutions technologiques majeures.\n- Mise en avant des solutions de paiement et d'optimisation financière pour les entreprises via @FinanceCompute.\n- Retour marquant sur X Day Paris et réflexion approfondie sur l'évolution et l'avenir de l'écosystème MultiversX.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Post Quantum AI Safe agility is being tested as we speak. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mdVB3UU9qQXJIYXFuYkVrM19ETDVoMU9TT3lPMEQ4aS1JeUxnWVVCc2RHUmE0T29ITm1sbkhrZklPYzBDc0ZtelRxWi1ybThiMnhDR25YM011cnNSWTdkYg?oc=5",
+          "snippet": "Post Quantum AI Safe agility is being tested as we speak. X",
+          "date": "Fri, 18 Dec 2026 16:35:16 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Upgrade instructions: - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfWU1qb3dRX2p1SzB6MUN0bWtpZlBLQ3hGbkVCRE9BUm5OVWRtVl9TeWVwN1NpblVIdXVaMkc0akw5c2UyLS1YZ2JFa2JjbEl1Zi1nUC1sWTRBRElsTWpFRQ?oc=5",
+          "snippet": "Upgrade instructions: X",
+          "date": "Wed, 09 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Announcing the $EGLD powered launch pool with VR content platform @Dvision_network - X",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxLTNHSDhCbVpXVXhndGdFRjFSbEpEVGx5SE1uNHJLOFRRMXpCMDNySVpJWGctU3VtSFU1UnlrRDhYRE1HM1NYQm9EcHJTem1tWVUtWnhmTndoUWtBUklTNUE3MzN6MVVxU3RN?oc=5",
+          "snippet": "Announcing the $EGLD powered launch pool with VR content platform @Dvision_network X",
+          "date": "Mon, 02 Nov 2020 08:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "One of the biggest infrastructure providers and blockchain advocates in France. We are happy to announce that @PowerHasheur, CEO of @JustMiningFR, is the latest addition to the X Day speaker lineup. 🎟 https://t.co/4wys0s...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX3ZOZG5sTkszaXl1emljbjh0SWtfQjEyd3dFZWxKVS1LcWdmV0hVaDdCNHJwZWpQcnVkQ1U2QUozSW0tTW9ORlEydWdSNWFzOExTbEFLWXo1U1VjU0t5bw?oc=5",
+          "snippet": "One of the biggest infrastructure providers and blockchain advocates in France. We are happy to announce that @PowerHasheur, CEO of @JustMiningFR, is the latest addition to the X Day speaker lineup. 🎟 https://t.co/4wys0soh8e X",
+          "date": "Fri, 28 Oct 2022 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Through a succession of explosive sprints, the @ElrondNetwork has become a leader in the blockchain space. And we’re just getting started. @beniaminmincu goes live with @gbuhnici to explain what we're sprinting towards n...",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rRGR4UGhFeUR6R0ZQMS1WS3pWN2NzNVRJRlh2N0oxSFB5dktCYmQ4UngzSVg0cDRrY0hLOXZTaXQtMHY4MXJfZ3ppeHlCQ2QteXF0MDBrU1ctVmlrZ2t5dnNvNmRxTlJBdVVv?oc=5",
+          "snippet": "Through a succession of explosive sprints, the @ElrondNetwork has become a leader in the blockchain space. And we’re just getting started. @beniaminmincu goes live with @gbuhnici to explain what we're sprinting towards next 📅 16:00 UTC, in 🇷🇴 Romani X",
+          "date": "Sun, 26 Sep 2021 07:00:00 GMT"
+        },
         {
           "source": "X @beniaminmincu (Index)",
           "title": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these break...",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ON2hSdlJBZjJVRlNpbE1VRW1yQ1NRclB3aTZEZTg0TDZxN1JmM1ZVVjc2NUhGQ3VFeWs3aTNQTjZqNm12cWx4MldrUloyNW5HM0VqSXc2RHZDR21CQTF4Vk9iblY?oc=5",
           "snippet": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these breakthroughs to fortify what we have X",
           "date": "Fri, 18 Dec 2026 14:29:32 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Better money changes what's possible for every business. More and more businesses are discovering this competitive advantage. Better experiences. More customers. Higher margins. With @FinanceCompute, we've built a catalo...",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kaWlWN3huQjN0cWlqNUZfaUhWX016Rzl5bnNrTkFjdFRuS05ia3NNNVFCWlVKLUlsWmEtZFJHd21XSFpUUTFyT0FLUm5IMEdxSzJtMjhnNVBMb2c0SnBQMFQ2UDU?oc=5",
-          "snippet": "Better money changes what's possible for every business. More and more businesses are discovering this competitive advantage. Better experiences. More customers. Higher margins. With @FinanceCompute, we've built a catalogue of solutions to make it ha X",
-          "date": "Wed, 16 Dec 2026 13:45:37 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
@@ -95,237 +137,237 @@
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "NFTs. Will. Change. Everything. Cultural awakening. Introducing @getMaiar value feed. #hypergrowth100 Day 59. - X",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QZ2pJNWE0QjBGZVlUbWJMZ2dHNkRXdmt4RG9hQ2RzaE5GT2FzMVMwWjNUWWJFbjhFRlVWWHZXY2ZvTUtIUElSQmJtYl8zZ3RQVDNVZEYxMnFBUjZpbVV6RWpwLThzcHE1dFlXQ1p5ZWV3LWc4T2hyd2xndnpOZUU?oc=5",
-          "snippet": "NFTs. Will. Change. Everything. Cultural awakening. Introducing @getMaiar value feed. #hypergrowth100 Day 59. X",
-          "date": "Thu, 04 Mar 2021 08:00:00 GMT"
+          "title": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ - X",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByZU8waVVqd2xfTXFaN0xXSkZZd2RVeU1qRm9PUjhOR3NFaHhVdllUS1FDclNRREtGd280V3JYZUxTNjZrOVBXbExDc3lvZno1QXRUekMzNEtRQlAxZTYwUFZwd0M?oc=5",
+          "snippet": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ X",
+          "date": "Thu, 01 Dec 2022 08:00:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacem...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUExfbGVic0VLTnNHa29obnljN2luTl84blNka25DelZNcWRqNVRjRjYwT1FMWXdHenI0TGt4dEJNc1FVd2VlejYxMjkydVNjNzdWdTFZcUVILW5GblVWa1dXSm8?oc=5",
+          "snippet": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacements, but as a harmonious, ex X",
+          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
-          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
-          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
+          "title": "Microsoft Edge Add-ons - bing+related+search+version",
+          "link": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
+          "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
+          "date": "ven., 18 déc. 2026 01:35:00 GMT"
         },
         {
-          "source": "X @MultiversX (Index)",
-          "title": "Meta Platforms, Inc. (META) Stock Price, News, Quote & History - Yahoo ...",
-          "link": "https://ca.finance.yahoo.com/quote/META/",
-          "snippet": "Find the latest Meta Platforms, Inc. (META) stock quote, history, news and other vital information to help you with your stock trading and investing.",
-          "date": "ven., 21 oct. 2022 15:15:00 GMT"
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Bing",
+          "link": "https://www.bing.com/RelatedSearch",
+          "snippet": "Bing",
+          "date": "ven., 18 déc. 2026 21:51:00 GMT"
         },
         {
-          "source": "X @MultiversX (Index)",
-          "title": "Meta Platforms, Inc. (META) Interactive Stock Chart - Yahoo Finance",
-          "link": "https://finance.yahoo.com/quote/META/chart/",
-          "snippet": "Interactive Chart for Meta Platforms, Inc. (META), analyze all the data with a huge range of indicators.",
-          "date": "ven., 18 déc. 2026 20:54:00 GMT"
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Past Versions of How Bing Delivers Search Results",
+          "link": "https://support.microsoft.com/en-us/bing/past-versions-how-bing-delivers-search-results",
+          "snippet": "This page lists the archived versions of How Bing Delivers Search Results, newest first. Select a version to view its content as it was published on that date. For the current version, see How Bing delivers search results. Was this information helpful?",
+          "date": "sam., 19 déc. 2026 15:31:00 GMT"
         },
         {
-          "source": "X @MultiversX (Index)",
-          "title": "META Stock Price | Meta Platforms Inc. Stock Quote (U.S.: Nasdaq ...",
-          "link": "https://www.marketwatch.com/investing/stock/meta",
-          "snippet": "View real-time stock prices and stock quotes for a full financial overview.",
-          "date": "dim., 12 oct. 2025 03:47:00 GMT"
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Bing",
+          "link": "https://www.bing.com/version",
+          "snippet": "Bing ... Versions",
+          "date": "sam., 19 déc. 2026 01:26:00 GMT"
         },
         {
-          "source": "X @MultiversX (Index)",
-          "title": "META Stock Price — Meta Platforms Chart — TradingView",
-          "link": "https://www.tradingview.com/symbols/NASDAQ-META/",
-          "snippet": "Track Meta Platforms, Inc. live stock chart to see its price today. Find META news, trading ideas, forecasts, financials, and more.",
-          "date": "mer., 16 mai 2012 23:59:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Meta Platforms (META) Stock Price, Chart & News",
-          "link": "https://stockanalysis.com/stocks/meta/",
-          "snippet": "A detailed overview of Meta Platforms, Inc. (META) stock, including real-time price, chart, key statistics, news, and more.",
-          "date": "sam., 19 déc. 2026 17:54:00 GMT"
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Guidance for retiring Microsoft Search in Bing for your organization",
+          "link": "https://learn.microsoft.com/en-us/microsoftsearch/retirement-microsoft-search-bing",
+          "snippet": "Even though Microsoft Search in Bing is retired, Microsoft Copilot Search is now available to quickly find relevant results from your organization. Copilot Search is an AI-powered universal search experience optimized for your organization.",
+          "date": "lun., 25 oct. 2021 18:27:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Mobilisations et manifestations tendues du 19 décembre en France, entraînant des perturbations dans les centres-villes et l'inquiétude des commerçants.\n- Immersion politique et stratégique à l'Elysée et au-delà avec les manœuvres en vue de l'élection présidentielle de 2027.\n- Enjeux de souveraineté industrielle et sanitaire, notamment concernant les retards dans la production nationale de médicaments.\n- Arrestation de deux adolescents préparant un projet d'attaque terroriste visant le siège d'un parti politique.",
+      "summary": "- Tension institutionnelle et concentration du pouvoir autour d'Emmanuel Macron.\n- Avenir menacé pour l'industrie du raffinage de pétrole en France.\n- Enjeux géopolitiques internationaux avec l'analyse de la guerre moderne et la situation au Proche-Orient.\n- Gestion des crises de société, de la sécurité intérieure et des drames sanitaires.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Mobilisations du 19 décembre : en France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
-          "snippet": "Les autorités avaient alerté sur le risque d’un nouveau 17 octobre et déployé un dispositif de sécurité très important. La journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, la manifestation statique cour de Vincennes a découragé une pa",
-          "date": "Sun, 20 Dec 2026 00:25:51 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
-          "link": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le président de la Confédération demande une nouvelle fois au gouvernement de reculer les soldes de trois semaines.",
-          "date": "Sun, 20 Dec 2026 08:35:23 +0100"
+          "title": "Emmanuel Macron à l’Elysée, une concentration du pouvoir et des institutions malmenées",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
+          "snippet": "Alors que, pendant sa campagne en 2017, le chef de l’Etat avait promis un renouveau démocratique, il n’a cessé, depuis son accession à l’Elysée, de contourner le Parlement et d’utiliser tous les outils constitutionnels pour concentrer le pouvoir au sommet de l’Etat, dans une verticalité assumée.",
+          "date": "Mon, 21 Dec 2026 05:30:00 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
-          "link": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
-          "snippet": "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays. Dans ce documentaire inédit, nos journalistes racontent les coulisses de dix ans de macronism",
-          "date": "Sun, 20 Dec 2026 06:00:21 +0100"
+          "title": "Le raffinage de pétrole, une industrie en sursis en France",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
+          "snippet": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
+          "date": "Mon, 21 Dec 2026 06:00:14 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-          "snippet": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard.",
-          "date": "Sun, 20 Dec 2026 06:00:21 +0100"
+          "title": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+          "link": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+          "snippet": "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de concert, au cœur du Vieux Continent, le conflit le plus technologique de l’histoire de l’humanité et la rév",
+          "date": "Mon, 21 Dec 2026 06:00:14 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
-          "snippet": "« La France sous dépendances » (4/8). Malgré quelques avancées, le bilan des plans d’action lancés après la crise liée au Covid-19, qui avait mis en lumière la perte de contrôle des approvisionnements en médicaments et produits critiques du pays, est contrasté.",
-          "date": "Sun, 20 Dec 2026 06:00:14 +0100"
+          "title": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
+          "link": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
+          "snippet": "Après un pic historique à 29 % lors d’élections régionales aux printemps 2025 et 2026, Reform UK se situe autour de 21 % des intentions de vote. Ce score le place en deuxième ou troisième force du pays. Plus radical, le parti Restore Britain, créé en février, est pour sa part crédité d’environ 4 %.",
+          "date": "Mon, 21 Dec 2026 12:30:03 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+          "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extrémiste qui recrute des jeunes en ligne et prône l'ultraviole",
+          "date": "Mon, 21 Dec 2026 10:49:48 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"C'est insuffisant\", alerte Médecins du monde malgré l'arrivée de sept camions d'aide humanitaire à Gaza",
+          "link": "https://www.franceinfo.fr/monde/palestine/gaza/c-est-insuffisant-alerte-medecins-du-monde-malgre-l-arrivee-de-sept-camions-d-aide-humanitaire-a-gaza_8338670.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Bloquée par Israël, l’aide humanitaire entre au compte-goutte depuis trois ans dans l’enclave palestinienne, tandis que les Gazaouis sont en détresse et que la majorité des hôpitaux sont détruits.",
+          "date": "Mon, 21 Dec 2026 15:30:13 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
-          "snippet": "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ». Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre ma",
-          "date": "Sun, 20 Dec 2026 12:27:20 +0100"
+          "title": "Faire face à la solitude du deuil périnatal : « Il faut qu’on parle davantage de ces décès. Cela permettrait de légitimer la souffrance ressentie »",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/21/faire-face-a-la-solitude-du-deuil-perinatal-il-faut-qu-on-parle-davantage-de-ces-deces-cela-permettrait-de-legitimer-la-souffrance-ressentie_6823910_3224.html",
+          "snippet": "En Seine-Saint-Denis, Empathie 93, structure unique en son genre, propose un accompagnement médico-psychologique aux familles touchées par la mort d’un enfant juste avant ou juste après la naissance. Une manière de les aider à briser le silence qui, souvent, accompagne ces décès.",
+          "date": "Mon, 21 Dec 2026 05:00:07 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
-          "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Par crainte de mettre en lumière des fractures familiales, Simon, Marie-Dominique ou Pascal comptent boycotter les sujets politiques lors des fêtes de fin d'année. Un choix qui offre des moments apaisés, mais empêche aussi de se relâcher entièrement, témoignent-ils.",
-          "date": "Sun, 20 Dec 2026 11:29:20 +0100"
+          "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+          "link": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.",
+          "date": "Mon, 21 Dec 2026 15:16:18 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"Tout appareil connecté à internet peut servir de porte d'entrée à une attaque\", alerte l'Agence européenne de cybersécurité avant Noël",
-          "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/interview-tout-appareil-connecte-a-internet-peut-servir-de-porte-d-entree-a-une-attaque-alerte-l-agence-europeenne-de-cybersecurite-avant-noel_8333991.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Quelques semaines après la cyberattaque qui a frappé les réfrigérateurs de supermarchés dans plusieurs pays européens, Dimitra Liveri, cheffe du département \"Résilience des systèmes critiques\" à l'Agence européenne de cybersécurité (Enisa), détaille à franceinfo les cibles les plus exposées et les g",
-          "date": "Sun, 20 Dec 2026 10:56:00 +0100"
+          "title": "Ce que l'on sait des violences dans le Morbihan après le placement par la justice d'un enfant de la communauté des gens du voyage",
+          "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-des-violences-dans-le-morbihan-apres-le-placement-par-la-justice-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338380.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Agé de 9 ans, Denzel a dénoncé des violences intrafamiliales que contestent ses proches et le collectif des voyageurs du département.",
+          "date": "Mon, 21 Dec 2026 14:32:58 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Kiev et Moscou procèdent à d'importants échanges de prisonniers, à l'approche des trêves prévues pendant les fêtes. La plupart de ces soldats souffrent de lourds traumatismes et leurs cas nécessitent un accompagnement dans la durée.",
-          "date": "Sun, 20 Dec 2026 07:01:47 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
-          "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le phénomène climatique a des conséquences gravissimes dans ce pays d'Amérique du Sud alors que le pire reste à venir, notamment sur la côte du nord de l'Equateur.",
-          "date": "Sun, 20 Dec 2026 11:20:01 +0100"
+          "title": "Un réseau de stupéfiants fournissant les stations de ski en Savoie a été démantelé par la gendarmerie",
+          "link": "https://www.franceinfo.fr/societe/drogue/un-reseau-de-stupefiants-fournissant-les-stations-de-ski-en-savoie-a-ete-demantele-par-la-gendarmerie_8338736.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le réseau, dirigé par des ressortissants albanais installés à Lyon, acheminait les substances illicites vers la vallée de Tarentaise.",
+          "date": "Mon, 21 Dec 2026 15:35:45 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques et manifestations violentes en Israël et au Bangladesh.\n- Cybersécurité et enquêtes internationales en Serbie et en Australie.\n- Actualité politique et sociale marquée par des troubles en Jordanie et aux États-Unis.\n- Événements culturels, sociétaux et regards croisés de la presse internationale.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
-          "source": "France 24",
-          "title": "Au Bangladesh, huit morts dans des affrontements autour du retour de Sheikh Hasina",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
-          "snippet": "Au Bangladesh, les tensions ont dégénéré en affrontements meurtriers entre les forces de sécurité et des partisans de l’ancienne Première ministre Sheikh Hasina. Au moins huit personnes ont été tuées et plus d’une cinquantaine blessées, tandis que des manifestants ont bloqué plusieurs axes pour sout",
-          "date": "Sun, 20 Dec 2026 10:53:24 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
-          "snippet": "La tension est montée samedi soir à Tel-Aviv en marge d’une manifestation de soutien à Benjamin Netanyahu. Des affrontements ont opposé les forces de l’ordre à plusieurs centaines d’émeutiers, faisant 29 policiers blessés et conduisant à plus de 20 interpellations. Benjamin Netanyahu a promis de \"se",
-          "date": "Sun, 20 Dec 2026 10:50:34 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "date": "Sun, 20 Dec 2026 11:14:22 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-          "date": "Sun, 20 Dec 2026 02:00:53 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Jordan executes three men over deadly church shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "snippet": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "date": "Sun, 20 Dec 2026 11:32:25 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "snippet": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-          "date": "Sun, 20 Dec 2026 05:26:43 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
-          "snippet": "Plus de 120 migrants originaires du Bangladesh et de Birmanie, dont des membres de la minorité rohingya, ont été découverts ce week-end sur une île au large de Krabi, dans le sud de la Thaïlande. La police a annoncé, dimanche, l'ouverture d'une enquête pour traite d'êtres humains.",
-          "date": "Sun, 20 Dec 2026 10:46:48 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-          "date": "Sun, 20 Dec 2026 04:15:07 GMT"
+          "source": "Courrier International",
+          "title": "Aux États-Unis, les extrémistes antisémites à l’assaut de la droite Maga",
+          "link": "https://www.courrierinternational.com/article/politique-aux-etats-unis-les-extremistes-antisemites-a-l-assaut-de-la-droite-maga_296907",
+          "snippet": "La grande conférence conservatrice de Turning Point USA a mis en évidence l’influence chez les républicains d’agitateurs antisémites masculinistes, comme le podcasteur Myron Gaines. Rejetant la “cancel culture”, la droite se déchire face à ses extrémistes, observe “The Washington Post”.",
+          "date": "Mon, 21 Dec 2026 15:03:59 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "“Les tensions entre politiques et médias existent en Suède, mais le ton est bien plus agressif en France”",
-          "link": "https://www.courrierinternational.com/article/ici-et-ailleurs-les-tensions-entre-politiques-et-medias-existent-en-suede-mais-le-ton-est-bien-plus-agressif-en-france_296181",
-          "snippet": "En France, “il semble être devenu normal cette année de culpabiliser les médias pour le simple fait de publier une information”, estime Erik de la Reguera, journaliste, auteur et correspondant à Paris du quotidien suédois “Dagens Nyheter”. Un comportement quasi impossible en Suède, où la presse est ",
-          "date": "Sun, 20 Dec 2026 09:25:06 +0100"
+          "title": "Au Liban, le Hezbollah fait monter les enchères",
+          "link": "https://www.courrierinternational.com/une/une-du-jour-au-liban-le-hezbollah-fait-monter-les-encheres_296915",
+          "snippet": "Près de 200 000 partisans du “parti de Dieu” se sont rassemblés, dimanche 20 décembre, au cœur de la capitale libanaise pour dénoncer la politique du gouvernement en matière de désarmement de la milice. Dans un discours offensif, son secrétaire général, Naïm Qassem, a menacé de poursuivre la mobilis",
+          "date": "Mon, 21 Dec 2026 14:18:51 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Le fameux “modèle danois” est-il transposable en France ? “On ne peut pas copier-coller”",
+          "link": "https://www.courrierinternational.com/article/entretien-le-fameux-modele-danois-est-il-transposable-en-france-on-ne-peut-pas-copier-coller_295429",
+          "snippet": "Dans le débat public français, les pays scandinaves sont souvent cités en exemple sur une multitude de sujets. Cela est particulièrement vrai pour le Danemark, confirme Tore Keller, correspondant à Paris du quotidien de Copenhague “Information”, qui s’efforce de démêler le vrai du faux du présumé “m",
+          "date": "Mon, 21 Dec 2026 12:54:42 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Et le mot de l’année pour “The Economist” est…",
+          "link": "https://www.courrierinternational.com/article/tendance-et-le-mot-de-l-annee-pour-the-economist-est_296838",
+          "snippet": "Depuis 2021, le magazine britannique dévoile, chaque année, son “mot de l’année”. En 2021, épidémie de Covid oblige, “vaccin” avait été à l’honneur ; en 2023, c’était “chatGPT” et “slop” l’an dernier. Sur quel mot ou expression son choix s’est-il porté en 2026 ?",
+          "date": "Mon, 21 Dec 2026 12:13:01 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "La Nueve, ces Espagnols qui ont libéré Paris",
+          "link": "https://www.courrierinternational.com/article/histoire-la-nueve-ces-espagnols-qui-ont-libere-paris_251440_1",
+          "snippet": "France – Seconde Guerre mondiale. Premiers soldats alliés à franchir les portes de Paris le 24 août 1944, les républicains espagnols de la 9ᵉ compagnie, rattachés à la 2ᵉ DB du général Leclerc, poursuivaient un combat pour la liberté, commencé huit ans plus tôt de l’autre côté des Pyrénées. Un récit",
+          "date": "Mon, 21 Dec 2026 11:58:23 +0100"
         },
         {
           "source": "France 24",
-          "title": "Colère sociale en France : une mobilisation moins forte qu’attendu",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
-          "snippet": "La mobilisation contre la vie chère a rassemblé 73 000 personnes samedi en France selon le ministère de l’Intérieur, contre 100 000 d’après les organisateurs. Une participation inférieure aux attentes, alors qu’un important dispositif policier avait été déployé dans plusieurs villes. Reportage Franc",
-          "date": "Sun, 20 Dec 2026 11:41:30 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Noël promet d’être animé : une semaine de campagne vue de l’étranger",
-          "link": "https://www.courrierinternational.com/article/sacres-francais-noel-promet-d-etre-anime-une-semaine-de-campagne-vue-de-l-etranger_296453",
-          "snippet": "Cette semaine, dans notre newsletter consacrée à ce que la presse étrangère écrit de meilleur et de pire sur l’Hexagone : Lisnardmania et Canon français.",
-          "date": "Sun, 20 Dec 2026 08:00:08 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "L’année en cartoons : le regard des dessinateurs du monde entier sur 2026",
-          "link": "https://www.courrierinternational.com/long-format/retrospective-l-annee-en-cartoons-le-regard-des-dessinateurs-du-monde-entier-sur-2026_286180",
-          "snippet": "2026 avait commencé par le coup de force des États-Unis au Venezuela, elle s’achève avec la chute de Benyamin Nétanyahou. Entre-temps, l’année aura été marqué par les guerres en Iran, en Ukraine, la crise humanitaire à Gaza toujours, la canicule, les élections au Brésil, en Serbie, en Espagne, la dé",
-          "date": "Sun, 20 Dec 2026 08:58:13 +0100"
+          "title": "\"Dune\" vs \"Avengers\" : la sortie simultanée des deux films captive les fans",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-dune-vs-avengers-la-sortie-simultan%C3%A9e-des-deux-films-captive-les-fans",
+          "snippet": "Joyeux \"Dunesday\" ! Aux États-Unis, la sortie simultanée du troisième volet de \"Dune\" et d'\"Avengers : Doomsday\" captive les fans.",
+          "date": "Mon, 21 Dec 2026 14:15:17 GMT"
         },
         {
           "source": "France 24",
-          "title": "À Jakarta, Noël s’affiche comme un symbole de tolérance religieuse",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-jakarta-no%C3%ABl-s-affiche-comme-un-symbole-de-tol%C3%A9rance-religieuse",
-          "snippet": "Marché de Noël, chants et décorations ont investi les rues de Jakarta, dans un pays où près de 90 % de la population est musulmane. Cette célébration met en lumière la diversité religieuse de l’Indonésie, mais aussi les limites persistantes de la liberté de conscience dans l’archipel. Entre coexiste",
-          "date": "Sun, 20 Dec 2026 10:54:42 GMT"
+          "title": "France : Marine Le Pen pourra-t-elle se présenter à la présidentielle ?",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-marine-le-pen-pourra-t-elle-se-pr%C3%A9senter-%C3%A0-la-pr%C3%A9sidentielle",
+          "snippet": "Marine Le Pen a dit ne voir \"aucune raison pour l'instant d'envisager de retirer\" son pourvoi en cassation contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du RN, pourvoi qui doit être examiné le 4 mars, à quelques semaines du scrutin. Cette situation soumet la candidate à",
+          "date": "Mon, 21 Dec 2026 14:08:54 GMT"
         },
         {
-          "source": "Courrier International",
-          "title": "De Sydney à Dubaï, à quoi ressemblent les fêtes quand la famille est éparpillée ?",
-          "link": "https://www.courrierinternational.com/article/temoignages-de-sydney-a-dubai-a-quoi-ressemblent-les-fetes-quand-la-famille-est-eparpillee_295914",
-          "snippet": "Des Irlandais s’envolent pour l’Australie ou Dubaï, une Mexicaine attend sa famille aux Émirats, une Philippine verra ses parents sur Zoom. “The Irish Times” et “Gulf News” racontent comment des expats et leurs familles s’organisent pour les fêtes.",
-          "date": "Sun, 20 Dec 2026 10:05:11 +0100"
+          "source": "France 24",
+          "title": "France : Deux adolescents écroués pour un projet \"terroriste\" visant notamment le siège de LFI",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+          "snippet": "Ils sont soupçonnés d'avoir visé le siège parisien de La France insoumise, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. L'enquête prélimina",
+          "date": "Mon, 21 Dec 2026 14:02:45 GMT"
         },
         {
-          "source": "Courrier International",
-          "title": "Le “tech neck” ou quand nos smartphones nous font mal",
-          "link": "https://www.courrierinternational.com/stories/video-le-tech-neck-ou-quand-nos-smartphones-nous-font-mal_242931_1",
-          "snippet": "Certains utilisateurs des réseaux sociaux s’inquiètent de voir des rides apparaître dans leur cou. Selon “The Washington Post”, “ces sillons horizontaux sont d’autant plus visibles lorsqu’on utilise excessivement son smartphone”. Parce que lorsqu’on regarde son téléphone, on a tendance à baisser la ",
-          "date": "Sun, 20 Dec 2026 12:01:09 +0100"
+          "source": "France 24",
+          "title": "Macron arrivé dans un Liban sous tension pour fêter Noël avec les soldats français de la FINUL",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul",
+          "snippet": "Emmanuel Macron est arrivé lundi 21 décembre au Liban pour célébrer Noël avec des Casques bleus français dont le mandat arrive à expiration, dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer.",
+          "date": "Mon, 21 Dec 2026 13:58:58 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Nigéria : deux femmes candidates à la présidentielle de janvier 2027",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-nig%C3%A9ria-deux-femmes-candidates-%C3%A0-la-pr%C3%A9sidentielle-de-janvier-2027",
+          "snippet": "🇳🇬 Au Nigeria, deux femmes figurent parmi les 18 prétendants à la présidentielle de 2027. Depuis l’indépendance du pays, aucune femme n’a jamais été élue présidente ou gouverneure.",
+          "date": "Mon, 21 Dec 2026 13:21:41 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "China threatens measures against US laws to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "date": "Mon, 21 Dec 2026 14:30:59 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "date": "Mon, 21 Dec 2026 13:26:08 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "snippet": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "date": "Mon, 21 Dec 2026 13:08:30 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "date": "Mon, 21 Dec 2026 09:41:29 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "snippet": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "date": "Mon, 21 Dec 2026 00:12:22 GMT"
         }
       ]
     }
