@@ -1,373 +1,352 @@
 {
-  "updated_at": "22/12/2026 à 13:48 UTC",
+  "updated_at": "23/12/2026 à 13:30 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- L'actualité sécuritaire et macroéconomique domine avec les recommandations de la BCE face aux cyberattaques et le démantèlement par le DOJ d'un vaste réseau de Ponzi.\n- Sur le plan réglementaire, la France ambitionne de lider la tokenisation en Europe malgré les critiques de la Fédération bancaire française contre l'euro numérique, tandis que le Congrès américain légifère sur les marchés de prédiction.\n- Les mouvements institutionnels et M&A marquent le secteur, illustrés par le litige entre BitGo et Galaxy Digital, le rachat de Velox par Arch Network et les avertissements de Michael Saylor sur Bitcoin.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
           "source": "Cryptoast",
-          "title": "Gardez du cash chez vous : face aux cyberattaques, la BCE n'a pas mieux à proposer",
-          "link": "https://cryptoast.fr/gardez-du-cash-chez-vous-face-aux-cyberattaques-la-bce-na-pas-mieux-a-proposer/",
-          "snippet": "Les cyberincidents déclarés à la BCE par les banques ont doublé en 2026, de 45 à 90. La solution proposée aux Européens par Anneli Tuominen, l'une des responsables de la supervision bancaire ? Garder quelques billets chez soi. Un conseil de bon sens, mais plutôt cocasse de la part d'une institution ",
-          "date": "Tue, 22 Dec 2026 07:19:46 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-          "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-          "snippet": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
-          "date": "Mon, 21 Dec 2026 21:46:39 +0000"
+          "title": "Strategy en faillite ? « Il est probable que les créanciers demandent le remboursement en cash »",
+          "link": "https://cryptoast.fr/bitcoin-strategy-peut-faire-faillite/",
+          "snippet": "Dès septembre 2027, les créanciers de Strategy pourront réclamer le remboursement en cash de leurs obligations convertibles. Pascal Quiry, professeur de finance à HEC, juge ce choix probable au vu du cours de l’action. Avec près de 5 milliards de dollars susceptibles d’être réclamés en 2028, la soci",
+          "date": "Wed, 23 Dec 2026 12:31:01 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Euro numérique : « Ce serait comme de choisir le Minitel aujourd’hui », estime la Fédération bancaire française",
-          "link": "https://cryptoast.fr/euro-numerique-federation-bancaire-francaise-opposition/",
-          "snippet": "La Fédération bancaire française conteste l’utilité de l’euro numérique de détail. Sa directrice générale, Maya Atig, estime que les paiements s’appuieront de plus en plus sur la blockchain. Après l’accord politique du 10 décembre, la Banque centrale européenne prépare une expérimentation pour le se",
-          "date": "Tue, 22 Dec 2026 10:52:01 +0000"
+          "title": "Tom Lee : un beau chèque malgré 11 milliards de dollars de pertes latentes pour BitMine",
+          "link": "https://cryptoast.fr/tom-lee-remuneration-bitmine-pertes-latentes-ethereum/",
+          "snippet": "BitMine déclare 188 millions de dollars de rémunération pour son président exécutif Tom Lee, dont 155 millions en droits à des actions. Pourtant, au 20 décembre, la réserve d’Ether de la société affichait une moins-value latente de plus de 11 milliards de dollars. L’article Tom Lee : un beau chèque ",
+          "date": "Wed, 23 Dec 2026 08:35:09 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Tokenisation des marchés financiers : la France veut prendre la tête en Europe",
-          "link": "https://cryptoast.fr/france-tokenisation-marches-financiers-2027/",
-          "snippet": "Après les premières émissions de dette à court terme sur blockchain, la place de Paris veut accélérer. Selon Les Échos, les acteurs de la finance française ont remis 17 recommandations pour déployer la tokenisation des marchés financiers à plus grande échelle dès 2027 et peser sur les futures règles",
-          "date": "Tue, 22 Dec 2026 09:22:14 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
-          "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-          "snippet": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
-          "date": "Mon, 21 Dec 2026 20:33:31 +0000"
+          "title": "Anthropic se penche sur la protection de Bitcoin face au quantique, le BTC bondit de plus de 8 %",
+          "link": "https://cryptoast.fr/anthropic-protection-bitcoin-quantique-btc-bondit/",
+          "snippet": "Le cours du Bitcoin (BTC) est passé d'environ 45 300 à plus de 49 000 dollars mardi soir après la publication d'une note de recherche d'Anthropic, l'entreprise derrière l'IA Claude, avant de revenir vers 47 000 dollars. Cette note étudie un projet de mise à jour censé protéger Bitcoin des ordinateur",
+          "date": "Wed, 23 Dec 2026 08:28:47 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Marchés de prédiction : Kalshi vise la France",
-          "link": "https://cryptoast.fr/kalshi-marches-prediction-france-amf/",
-          "snippet": "Kalshi prépare son expansion en Europe et serait en discussion avec l’Autorité des marchés financiers, selon Les Échos. Le concurrent américain de Polymarket vise la France, où l’Autorité nationale des jeux considère les plateformes de marchés de prédiction comme des sites de jeux d’argent illégaux.",
-          "date": "Mon, 21 Dec 2026 12:44:54 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-          "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-          "snippet": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-          "date": "Tue, 22 Dec 2026 07:43:19 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-          "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-          "snippet": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
-          "date": "Mon, 21 Dec 2026 17:05:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-          "snippet": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
-          "date": "Tue, 22 Dec 2026 04:45:00 +0000"
+          "title": "« Peut-être la cryptographie la plus sophistiquée jamais déployée » : Anthropic salue Zcash, le ZEC bondit de 40 %",
+          "link": "https://cryptoast.fr/peut-etre-la-cryptographie-la-plus-sophistiquee-jamais-deployee-anthropic-salue-zcash-le-zec-bondit-de-40/",
+          "snippet": "Le cours du Zcash (ZEC) est passé de 600 à plus de 830 dollars après la publication d'une note de recherche d'Anthropic, l'entreprise derrière l'IA Claude, avant de retomber autour de 700 dollars. Selon cette note, Zcash utilise « peut-être la cryptographie la plus sophistiquée jamais déployée ». L’",
+          "date": "Wed, 23 Dec 2026 07:06:12 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Impôts crypto : pourquoi vendre à perte en décembre peut vous faire économiser en 2027",
-          "link": "https://cryptoast.fr/impots-crypto-pourquoi-vendre-a-perte-en-decembre-peut-vous-faire-economiser-en-2027/",
-          "snippet": "Après la chute du marché crypto en 2026, de nombreux investisseurs ont encaissé des plus-values en début d'année et détiennent aujourd'hui un portefeuille dans le rouge. Le fisc permet, sous conditions, de compenser les deux, à condition d'agir avant le 31 décembre. Comment en profiter, et quels piè",
-          "date": "Mon, 21 Dec 2026 18:38:40 +0000"
+          "title": "BoursoBank et Fortuneo obtiennent le feu vert pour entrer sur le marché crypto",
+          "link": "https://cryptoast.fr/boursobank-et-fortuneo-obtiennent-le-feu-vert-pour-entrer-sur-le-marche-crypto/",
+          "snippet": "BoursoBank et Fortuneo, via Arkéa Direct Bank, viennent d'obtenir l'agrément MiCA pour proposer un service sur les cryptomonnaies. Leurs clients pourraient donc bientôt acheter du Bitcoin directement depuis leur application bancaire. Chez BoursoBank, le lancement pourrait avoir lieu dès début 2027 a",
+          "date": "Tue, 22 Dec 2026 19:25:40 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+          "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+          "snippet": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+          "date": "Wed, 23 Dec 2026 07:31:47 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+          "snippet": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+          "date": "Wed, 23 Dec 2026 06:00:00 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "snippet": "Zcash rallied",
+          "date": "Tue, 22 Dec 2026 21:25:07 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+          "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+          "snippet": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
+          "date": "Tue, 22 Dec 2026 16:23:32 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+          "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+          "snippet": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+          "date": "Tue, 22 Dec 2026 15:07:29 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Absence d'annonces techniques majeures ou de mises à jour de protocole pour MultiversX dans les flux récents.\n- Forte présence de discussions et de contenus sans rapport direct avec la blockchain, orientés vers des sujets externes (Tesla, Microsoft Bing, jeux de devinettes).\n- Veille à maintenir sur les canaux officiels pour capter les futurs partenariats et évolutions de gouvernance.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
           "source": "X @MultiversX (Index)",
-          "title": "Tesla tires - A significant concern now. | Tesla Owners Online Forum",
-          "link": "https://www.teslaownersonline.com/threads/tesla-tires-a-significant-concern-now.29834/",
-          "snippet": "The issue of Tesla tires has become a significant concern, with numerous Tesla owners expressing dissatisfaction regarding the lifespan of tires across various Tesla models. Factors such as vehicle weight, tire width, and tread pattern could potentially play a role. It is crucial to address this...",
-          "date": "mer., 16 déc. 2026 19:45:00 GMT"
+          "title": "Douleur – Vidéos Porno | Pornhub.com",
+          "link": "https://fr.pornhub.com/video/search?search=douleur",
+          "snippet": "Regarde les vidéos porno de Douleur gratuitement, ici sur Pornhub.com. Découvre la collection plus importante de films et de clips XXX les Pertinence de haute qualité.",
+          "date": "mar., 22 déc. 2026 22:15:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Tesla Owners Online Forum",
-          "link": "https://www.teslaownersonline.com/forums/",
-          "snippet": "A forum community dedicated to Tesla owners and enthusiasts. Come join the discussion about EV performance, charging, reviews, new models, modifications, classifieds, troubleshooting, maintenance, and more!",
-          "date": "mar., 22 déc. 2026 00:11:00 GMT"
+          "title": "BDSM douleur extréme Vidéos Porno | xHamster",
+          "link": "https://fra.xhamster.com/search/bdsm+douleur+extr%C3%A9me",
+          "snippet": "Regardez des vidéos pornos BDSM douleur extréme. Découvrez des tonnes de films XXX de avec des scènes de sexe en 2026 sur xHamster !",
+          "date": "dim., 20 déc. 2026 09:10:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "TSLA Investing Discussions - Tesla Owners Online Forum",
-          "link": "https://www.teslaownersonline.com/forums/tsla-investing-discussions/",
-          "snippet": "Discuss Investing in Tesla",
-          "date": "mar., 22 déc. 2026 00:18:00 GMT"
+          "title": "Douleur Vidéos Porno | xHamster",
+          "link": "https://fra.xhamster.com/search/douleur",
+          "snippet": "Regardez des vidéos pornos douleur. Découvrez des tonnes de films XXX de avec des scènes de sexe en 2026 sur xHamster !",
+          "date": "mer., 23 déc. 2026 01:00:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "TSLA Stock Price Discussion - 2021 Q1 | Tesla Owners Online Forum",
-          "link": "https://www.teslaownersonline.com/threads/tsla-stock-price-discussion-2021-q1.17510/",
-          "snippet": "TSLA Stock Price Discussion - 2021 Q1 Jump to Latest 8.7K views 26 replies 10 participants last post by slacker775 Apr 2, 2021 garsh OP",
-          "date": "lun., 21 déc. 2026 22:59:00 GMT"
+          "title": "Douloureux – Vidéos Porno | Pornhub.com",
+          "link": "https://fr.pornhub.com/video/search?search=douloureux",
+          "snippet": "Regarde les vidéos porno de Douloureux gratuitement, ici sur Pornhub.com. Découvre la collection plus importante de films et de clips XXX les Pertinence de haute qualité.",
+          "date": "lun., 21 déc. 2026 02:00:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Tesla Discussions - Tesla Owners Online Forum",
-          "link": "https://www.teslaownersonline.com/forums/tesla-discussions.32/",
-          "snippet": "Discussions pertaining to Tesla in general including stock and investing",
-          "date": "lun., 21 déc. 2026 17:16:00 GMT"
+          "title": "Douleur Porn Videos | Free ️ Vids @ Tiava",
+          "link": "https://www.tiava.com/fr/search/a/douleur",
+          "snippet": "La plus grande collection de vidéos douleur sans liens trompeurs. Tiava est la source nº1 du porno de grande qualité. 💦",
+          "date": "lun., 21 déc. 2026 22:52:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Microsoft Edge Add-ons - bing+related+search+version",
-          "link": "https://microsoftedge.microsoft.com/addons/search/bing+related+search+version",
-          "snippet": "This Extension can provide a more convenient and efficient bing search experience.",
-          "date": "ven., 18 déc. 2026 01:35:00 GMT"
+          "title": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these break...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ON2hSdlJBZjJVRlNpbE1VRW1yQ1NRclB3aTZEZTg0TDZxN1JmM1ZVVjc2NUhGQ3VFeWs3aTNQTjZqNm12cWx4MldrUloyNW5HM0VqSXc2RHZDR21CQTF4Vk9iblY?oc=5",
+          "snippet": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these breakthroughs to fortify what we have X",
+          "date": "Fri, 18 Dec 2026 14:29:32 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/RelatedSearch",
-          "snippet": "Bing",
-          "date": "dim., 20 déc. 2026 05:36:00 GMT"
+          "title": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. ...",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eHlXX1FlTk1KRDBBOVBIOFVOcDFzNTdWWDhPS2VQZlZ1ejl0UWh4STkwYTZEdkExZXotMUZPSDBhZHRMNmJ1U1BTX3dRLV9reEVjclVQbW5qNnl0ZzFkeVBSOXc2QU9vMVdqWHhzOA?oc=5",
+          "snippet": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. On blockchain, Web3, the Metaverse 🧵 X",
+          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Past Versions of How Bing Delivers Search Results",
-          "link": "https://support.microsoft.com/en-us/bing/past-versions-how-bing-delivers-search-results",
-          "snippet": "This page lists the archived versions of How Bing Delivers Search Results, newest first. Select a version to view its content as it was published on that date. For the current version, see How Bing delivers search results. Was this information helpful?",
-          "date": "sam., 19 déc. 2026 15:31:00 GMT"
+          "title": "3/ Second. A refounding moment. An inception, resting on a new insight. One revealing new truths about people, about technology, about the world. Putting Elrond, MultiversX, $EGLD, at the epicenter of it all. Showing the...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45OXpoNDBQcmJBRWpURVJYUFZLQ3JkamRCQXJHLUFZb0tLbW9jdmlvQTRod2wwTWlQUUc1QmpvVVVXR1h4SlVmWFo4TlV0azRRb095UDlHdGRxRjQzUUMyYy1qeVU?oc=5",
+          "snippet": "3/ Second. A refounding moment. An inception, resting on a new insight. One revealing new truths about people, about technology, about the world. Putting Elrond, MultiversX, $EGLD, at the epicenter of it all. Showing the future can be great. And what's neede X",
+          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing Search Testing Related Searches Based On Your Browsing",
-          "link": "https://www.seroundtable.com/bing-related-searches-based-on-your-browsing-42302.html",
-          "snippet": "Bing is testing showing \"Related searches based on your browsing\" similar to how Google is/was showing this a few months ago. In Bing's test, this is below the Microsoft Ads in the search...",
-          "date": "jeu., 15 oct. 2026 07:08:00 GMT"
+          "title": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ - X",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByZU8waVVqd2xfTXFaN0xXSkZZd2RVeU1qRm9PUjhOR3NFaHhVdllUS1FDclNRREtGd280V3JYZUxTNjZrOVBXbExDc3lvZno1QXRUekMzNEtRQlAxZTYwUFZwd0M?oc=5",
+          "snippet": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ X",
+          "date": "Thu, 01 Dec 2022 08:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/version",
-          "snippet": "Bing ... Versions",
-          "date": "dim., 20 déc. 2026 12:31:00 GMT"
+          "title": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacem...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUExfbGVic0VLTnNHa29obnljN2luTl84blNka25DelZNcWRqNVRjRjYwT1FMWXdHenI0TGt4dEJNc1FVd2VlejYxMjkydVNjNzdWdTFZcUVILW5GblVWa1dXSm8?oc=5",
+          "snippet": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacements, but as a harmonious, ex X",
+          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Devine l’action : quel geste suis-je en train de faire ? | TikTok",
-          "link": "https://www.tiktok.com/@emnamcl/video/7691083657536113952",
-          "snippet": "Devine l’action : quel geste suis-je en train de faire ? Devine l’action est un jeu de devinettes où l’on cherche à reconnaître un geste ou une activité. Dans cet échange amusant, une personne évoque le fait de faire la vaisselle, tandis que les autres essaient de trouver l’action.",
-          "date": "ven., 04 déc. 2026 01:30:00 GMT"
+          "title": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE - X",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZnFfczB0N3c0S3czV0dDa1JGMXRLdTdxZkE1c2NhQWlqSG1pd2xsejNTbFRobWNQY182N0JqYzN1Y0x2T2FYSTdCbnJPQ3hqNEZpWmoxd2pSLWxIczlfX0piaHlDQQ?oc=5",
+          "snippet": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE X",
+          "date": "Sat, 07 Mar 2026 08:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Devine ce que je suis en train de faire? La réponse pourrait te ...",
-          "link": "https://www.youtube.com/watch?v=eKyOfZNULzU",
-          "snippet": "Devine ce que je suis en train de faire? La réponse pourrait te surprendre #bienetre #bienêtre",
-          "date": "ven., 02 oct. 2026 10:08:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Akinator, le génie qui devine à qui tu penses",
-          "link": "https://fr.akinator.com/",
-          "snippet": "Pense à un personnage réel ou fictif, réponds aux questions et Akinator tentera de le deviner. Oseras-tu défier la magie du Génie ?",
-          "date": "mar., 22 déc. 2026 06:23:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "What am I doing 2. Devine l’action ! Que suis-je en train de faire ...",
-          "link": "https://www.youtube.com/watch?v=mXYrnl-dJ9E",
-          "snippet": "🔍 What am I doing? Devine l’action en français !Une manière fun et rapide d’apprendre le vocabulaire du quotidien 🇫🇷🎯 Niveau : débutant (A1–A2)🎥 Nouvell...",
-          "date": "lun., 21 avr. 2025 15:13:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "20 devinettes et charades avec réponses pour adultes",
-          "link": "https://www.maresidenceretraite.ca/blogue/devinettes-et-charades-pour-egayer-vos-journees/",
-          "snippet": "Vous organisez une activité en groupe? Retrouvez notre sélection de charades et devinettes à imprimer pour distribuer les questions aux participants, ou découvrez d’autres énigmes et blagues avec leurs réponses.",
-          "date": "lun., 21 déc. 2026 09:09:00 GMT"
+          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
+          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
+          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- L'Europe s'insurge contre les restrictions américaines sur les exportations de puces informatiques, jugées contraires à sa souveraineté.\n- Le bilan de la politique économique d'Emmanuel Macron est questionné, entre ambitions de transformation et sentiment de gâchis, tandis que le groupe Bolloré essuie un échec industriel historique dans les bus électriques.\n- Les autorités soulignent un niveau de saisies de cocaïne toujours inédit, alors que la lutte contre le narcotrafic s'invite déjà dans le débat politique en vue de 2027.\n- Sur la scène internationale, Emmanuel Nation rend hommage aux soldats français au Liban, et le Conseil de sécurité de l'ONU nomme Catherine Pollard comme secrétaire générale par intérim.",
+      "summary": "- Tension politique et sociale autour d'Emmanuel Macron et de la gestion d'Edouard Philippe au Havre.\n- Impact des mouvements lycéens poussant certaines familles vers l'enseignement privé.\n- Crise agricole et environnementale liée à la prolifération des sangliers.\n- Hommages unanimes de la classe politique et culturelle française à la légende du cinéma Clint Eastwood.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
-          "snippet": "Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des Etats-Unis des restrictions similaires.",
-          "date": "Tue, 22 Dec 2026 12:38:30 +0100"
+          "title": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
+          "snippet": "« Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupitérien » lui a valu la détestation des Français.",
+          "date": "Wed, 23 Dec 2026 12:45:02 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
-          "snippet": "Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés.",
-          "date": "Tue, 22 Dec 2026 06:00:15 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
-          "link": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.",
-          "date": "Tue, 22 Dec 2026 11:03:02 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun",
-          "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
-          "date": "Tue, 22 Dec 2026 10:37:47 +0100"
+          "title": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+          "snippet": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré les syndicats vendre",
+          "date": "Wed, 23 Dec 2026 09:25:15 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
-          "snippet": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent sur leur avenir.",
-          "date": "Tue, 22 Dec 2026 08:00:02 +0100"
+          "title": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+          "snippet": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédérations de chasse dépassées qui peinent à lutter contre ce p",
+          "date": "Wed, 23 Dec 2026 06:00:00 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-          "snippet": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite veulent mettre en avant des symboles religieux au nom de la tradition de Noë",
-          "date": "Tue, 22 Dec 2026 05:45:08 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci accueille Raphaël Glucksmann à Marseille",
-          "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Lundi, l'élu marseillais a quitté le parti des Ecologistes, contestant le soutien à la candidature de Jean-Luc Mélenchon. \"Jamais je ne pourrai militer pour La France insoumise\", a-t-il martelé.",
-          "date": "Tue, 22 Dec 2026 14:24:16 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
-          "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-rappelle-les-bonnes-pratiques-a-adopter-en-cas-de-fuite-de-donnees-personnelles_8340017.html#xtor=RSS-3-[lestitres]",
-          "snippet": "La Cnil (Commission nationale de l'informatique et des libertés) a signalé lundi une intensification des violations de données personnelles. L'occasion aussi de redonner les bons conseils pour protéger ses données.",
-          "date": "Tue, 22 Dec 2026 13:32:36 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?",
-          "link": "https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Cette haute responsable, entrée à l'ONU en 1989, ne doit rester en poste que durant deux mois, en attendant que les Etats s'entendent sur le nom du successeur d'Antonio Guterres.",
-          "date": "Tue, 22 Dec 2026 13:13:01 +0100"
+          "title": "« On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html",
+          "snippet": "Des parents d’élèves de lycées bloqués ont pris la décision de tenter d’inscrire leur enfant dans un établissement privé pour préserver sa scolarité. Souvent d’accord avec les revendications des élèves, ils disent agir à rebours de leurs idéaux, avec leur « casquette de parents » plus que de « citoy",
+          "date": "Wed, 23 Dec 2026 05:45:03 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Vladimir Poutine, un dialogue tout en faux-semblants avec les Russes et ses homologues du G20",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/22/vladimir-poutine-un-dialogue-tout-en-faux-semblants-avec-les-russes-et-ses-homologues-du-g20_6824491_3232.html",
-          "snippet": "Lors de sa « ligne directe » télévisée avec les Russes, comme pendant son intervention en mondovision mi-décembre, le chef du Kremlin a pu dérouler ses vérités sans contradiction. Ces mises en scène s’adressent aux citoyens, mais aussi aux électeurs européens, confrontés à la guerre en Ukraine.",
-          "date": "Tue, 22 Dec 2026 11:30:04 +0100"
+          "title": "EN DIRECT, mort de Clint Eastwood : Barbra Streisand salue « une authenticité reconnaissable entre toutes »",
+          "link": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-barbra-streisand-salue-une-authenticite-reconnaissable-entre-toutes_6824844_3246.html",
+          "snippet": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. Il comptait plus d’une centaine de films à son actif, dont certains ont remporté les plus grands prix (Oscar du meilleur réalisateur e",
+          "date": "Wed, 23 Dec 2026 14:03:09 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Clint Eastwood, légende du cinéma américain, est mort à l'âge de 96 ans",
+          "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Chasseur de primes au regard azur chez Sergio Leone, incarnation de l'inspecteur le plus trouble du cinéma chez Don Siegel ou réalisateur de films très personnels, Clint Eastwood est pour toujours inscrit au Panthéon du cinéma.",
+          "date": "Wed, 23 Dec 2026 10:24:56 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "On vous raconte 96 anecdotes que vous ignorez sans doute sur Clint Eastwood, géant du cinéma mort à 96 ans",
+          "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/on-vous-revele-96-anecdotes-que-vous-ignorez-sans-doute-sur-clint-eastwood-geant-d-hollywood-mort-a-96-ans_8341205.html#xtor=RSS-3-[lestitres]",
+          "snippet": "L'acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi, a annoncé une agente de la famille.",
+          "date": "Wed, 23 Dec 2026 11:09:55 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
+          "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le géant du cinéma américain, mort mardi à l'âge de 96 ans, a également marqué les esprits en raison de ses prises de position politiques.",
+          "date": "Wed, 23 Dec 2026 12:32:00 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
+          "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Thierry Frémaux a salué la mémoire d'une \"des plus grandes légendes de Hollywood\".",
+          "date": "Wed, 23 Dec 2026 13:30:18 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Mort de Clint Eastwood : treize films culte de la carrière de l'acteur et du réalisateur",
+          "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-onze-films-culte-de-la-carriere-de-l-acteur-et-du-realisateur_8341196.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Connu pour tenir ses délais et ses budgets, capable de travailler avec la même rigueur sur un thriller d’action ou un scénario beaucoup plus intimiste, Clint Eastwood était peut-être le dernier représentant d’un certain classicisme hollywoodien.",
+          "date": "Wed, 23 Dec 2026 13:45:16 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques accrues autour de la Serbie après des explosions et des rivalités entre Moscou et les Occidentaux.\n- Tournant diplomatique majeur au Proche-Orient avec la rencontre entre le nouveau Premier ministre israélien Eisenkot et Donald Trump, sur fond de crise iranienne.\n- Washington durcit le ton et adopte de nouvelles restrictions sur l'exportation de puces électroniques face à la Chine et au scandale Nvidia.\n- En Libye, Saddam Haftar prend la tête de l'armée, succédant à son père.",
+      "summary": "- Escalade militaire : Kiev a été frappée massivement par la Russie juste avant la trêve de Noël, faisant de nombreuses victimes.\n- Tensions géopolitiques et diplomatiques : Donald Trump fait le point sur la situation en Iran et sécurise un accord immobilier, tandis que la Russie envisage de restreindre l'accès à l'Internet étranger.\n- Actualité institutionnelle et économique : Au Sénégal, l'accord avec le FMI divise l'exécutif et l'Assemblée, et en Serbie, le mouvement étudiant désigne Dejan Soskic comme nouveau Premier ministre.\n- Faits divers et société : La RDC fait face à un scandale de radioactivité près de ses mines de cobalt et le Pérou subit une nouvelle coulée de boue meurtrière.",
       "articles": [
         {
           "source": "France 24",
-          "title": "Serbie : après les explosions, Moscou et les Occidentaux en rivalité",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-serbie-apr%C3%A8s-les-explosions-moscou-et-les-occidentaux-en-rivalit%C3%A9",
-          "snippet": "Après les explosions meurtrières dans une usine d'armement en Serbie, des soupçons visant les services secrets russes placent Belgrade au coeur de rivalités entre Moscou et les Occidentaux. La Russie a dit espérer recevoir une invitation si des représentants de pays tiers sont amenés à enquêter sur ",
-          "date": "Tue, 22 Dec 2026 12:18:46 GMT"
+          "title": "Kiev frappée par la Russie juste avant la trêve de Noël",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-frapp%C3%A9e-par-la-russie-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+          "snippet": "Au cours de la nuit de mardi à mercredi, la Russie a tiré plusieurs vagues de missiles sur l'Ukraine, faisant au moins deux morts à Kiev et provoquant d'importantes coupures de courant. Cette attaque s'est produite à quelques heures de l'entrée en vigueur d'un cessez-le-feu à l'occasion de Noël.",
+          "date": "Wed, 23 Dec 2026 12:31:10 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-          "date": "Tue, 22 Dec 2026 12:57:35 GMT"
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "date": "Wed, 23 Dec 2026 13:01:38 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-          "date": "Tue, 22 Dec 2026 12:11:00 GMT"
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "date": "Wed, 23 Dec 2026 10:59:03 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-          "date": "Tue, 22 Dec 2026 12:47:13 GMT"
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+          "date": "Wed, 23 Dec 2026 10:54:54 GMT"
         },
         {
-          "source": "BBC News World",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "snippet": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-          "date": "Tue, 22 Dec 2026 12:47:12 GMT"
+          "source": "Courrier International",
+          "title": "La Russie envisage d’élever le tarif d’accès à l’Internet étranger",
+          "link": "https://www.courrierinternational.com/article/societe-la-russie-envisage-d-elever-le-tarif-d-acces-a-l-internet-etranger_297284",
+          "snippet": "Les autorités russes prévoient d’établir des restrictions à l’accès aux ressources en ligne internationales, une démarche justifiée par une augmentation globale du trafic. La presse russe s’interroge sur les modalités d’application d’une telle mesure, qui s’inscrit dans la continuité des lois adopté",
+          "date": "Wed, 23 Dec 2026 12:51:18 +0100"
         },
         {
           "source": "France 24",
-          "title": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine",
-          "snippet": "Dans le sillage du scandale Nvidia, le Congrès américain a adopté un projet de loi pour durcir les contrôles sur les exportations de puces cruciales pour l'IA, au risque de provoquer des représailles de Pékin.",
-          "date": "Tue, 22 Dec 2026 12:37:11 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Les généraux de Poutine lui rapportent une “réalité totalement parallèle” de la guerre en Ukraine",
-          "link": "https://www.courrierinternational.com/article/russie-les-generaux-de-poutine-lui-rapportent-une-realite-totalement-parallele-de-la-guerre-en-ukraine_297102",
-          "snippet": "Les avancées militaires revendiquées par l’état-major russe sont largement exagérées, révèle la presse internationale. Cette vision déformée du champ de bataille suscite l’incrédulité jusque dans les rangs des blogueurs militaires russes, mais pourrait conforter Vladimir Poutine dans sa conviction q",
-          "date": "Tue, 22 Dec 2026 12:34:36 +0100"
+          "title": "Sénégal : l'accord du FMI salué par le Président et critiqué par l'Assemblée nationale",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-du-fmi-salu%C3%A9-par-le-pr%C3%A9sident-et-critiqu%C3%A9-par-l-assembl%C3%A9e-nationale",
+          "snippet": "🇸🇳 Le FMI valide un prêt de 2,2 milliards de dollars pour le Sénégal. L’accord vise à aider le pays à sortir d’une crise économique qui dure depuis deux ans. Un accord contesté par Ousmane Sonko qui dénonce la mise à l'écart de l’Assemblée nationale des discussions.",
+          "date": "Wed, 23 Dec 2026 12:57:57 GMT"
         },
         {
           "source": "France 24",
-          "title": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
-          "snippet": "🇱🇾 Saddam Haftar succède à son père à la tête de l’Armée nationale libyenne. À environ 35 ans, il devient un acteur clé de l’avenir politique de la Libye, divisée en deux depuis la crise qui a suivi la chute de Mouammar Kadhafi.",
-          "date": "Tue, 22 Dec 2026 12:51:11 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Génération sans tabac au Royaume-Uni : vers un tournant en Europe ?",
-          "link": "https://www.france24.com/fr/europe/20261222-g%C3%A9n%C3%A9ration-sans-tabac-royaume-uni-vers-tournant-europe",
-          "snippet": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. L'objectif est le bannissement complet du tabac en empêchant l'entrée dans le tabagisme, en restreignant également l'accès aux produits à base de nicotine. Suivant l'exemple du Royaume-Uni, deuxième pays au m",
-          "date": "Tue, 22 Dec 2026 13:39:18 GMT"
+          "title": "Enquête de RFI : de la radioactivité près de mines de cobalt en RDC",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-enqu%C3%AAte-de-rfi-de-la-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc",
+          "snippet": "C’est un métal que nous utilisons dans les batteries de nos smartphones : le cobalt. La République Démocratique du Congo en est le premier producteur mondial. Mais dans le sous-sol du pays, il côtoie parfois un autre métal, qui lui est radioactif : l'uranium. Une enquête internationale menée par RFI",
+          "date": "Wed, 23 Dec 2026 12:35:22 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-          "date": "Tue, 22 Dec 2026 06:00:17 GMT"
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "snippet": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+          "date": "Wed, 23 Dec 2026 08:03:46 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "En Thaïlande, découverte d’un réseau transnational de trafic d’êtres humains",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-en-thailande-decouverte-d-un-reseau-transnational-de-trafic-d-etres-humains_297267",
-          "snippet": "Inquiet de la réputation de la Thaïlande comme plaque tournante du trafic d’êtres humains, le gouvernement se veut rassurant après la découverte d’un réseau de camps clandestins et estime que cet événement signale les efforts des autorités pour lutter contre la traite.",
-          "date": "Tue, 22 Dec 2026 12:55:09 +0100"
+          "title": "En Serbie, les étudiants désignent Dejan Soskic comme nouveau Premier ministre",
+          "link": "https://www.courrierinternational.com/article/politique-en-serbie-les-etudiants-designent-dejan-soskic-comme-nouveau-premier-ministre_297663",
+          "snippet": "Après un long processus riche en rebondissements, la Liste étudiante a désigné, dans la nuit du mercredi 23 décembre, Dejan Soskic comme candidat au poste de Premier ministre. Après consultation avec le président et sauf retournement de situation majeur, l’ancien gouverneur de la Banque ​centrale de",
+          "date": "Wed, 23 Dec 2026 11:59:03 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "Joanne Young, droguée et violée par son mari, saluée comme une héroïne",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-joanne-young-droguee-et-violee-par-son-mari-saluee-comme-une-heroine_297271",
-          "snippet": "À l’issue d’un procès très médiatisé au Royaume-Uni, Philip Young a été condamné lundi 21 décembre à la prison à perpétuité. Pendant treize ans, cet ex-élu local conservateur a drogué et violé son épouse, et invité des inconnus à abuser d’elle alors qu’elle était inconsciente. Outre-Manche, Joanne Y",
-          "date": "Tue, 22 Dec 2026 12:01:16 +0100"
+          "title": "Sheikh Hasina, menacée de pendaison au Bangladesh, va-t-elle vraiment oser rentrer ?",
+          "link": "https://www.courrierinternational.com/article/politique-sheikh-hasina-menacee-de-pendaison-au-bangladesh-va-t-elle-vraiment-oser-rentrer_297597",
+          "snippet": "En 2024, un soulèvement étudiant avait chassé du pouvoir l’ancienne Première ministre, qui s’était exilée en Inde. Condamnée à mort par la suite, elle fait miroiter depuis plusieurs semaines son possible retour au Bangladesh. Des annonces qui ont déclenché des violences dans le pays et aggravent les",
+          "date": "Wed, 23 Dec 2026 12:45:06 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "En Chine, un livre de Marx retrouvé dans les ruines du séisme du Gansu suscite la polémique",
+          "link": "https://www.courrierinternational.com/article/societe-en-chine-un-livre-de-marx-retrouve-dans-les-ruines-du-seisme-du-gansu-suscite-la-polemique_297697",
+          "snippet": "Après un tremblement de terre survenu dans la province du Gansu, un média officiel chinois a diffusé une vidéo montrant des secouristes découvrant un ouvrage de Marx et Engels dans les ruines. Une séquence vivement critiquée par les internautes chinois, alors que les victimes du séisme se retrouvent",
+          "date": "Wed, 23 Dec 2026 12:37:43 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+          "date": "Wed, 23 Dec 2026 10:18:51 GMT"
         },
         {
           "source": "France 24",
-          "title": "Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
-          "link": "https://www.france24.com/fr/france/20261222-gouvernement-vichy-gauche-inversion-r%C3%A9el-selon-historiens",
-          "snippet": "Mi-décembre, un député du Rassemblement national a relayé sur Facebook un tableau censé recenser 15 membres du régime de Vichy issus des rangs de la gauche française. Mais un seul d'entre eux était encore à gauche en 1940 : les autres étaient passés à droite, n'avaient jamais été étiquetés à gauche ",
-          "date": "Tue, 22 Dec 2026 12:45:23 GMT"
+          "title": "Sénégal : la saga oubliée de Battling Siki, le premier Africain sacré champion du monde de boxe",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-la-saga-oubli%C3%A9e-de-battling-siki-le-premier-africain-sacr%C3%A9-champion-du-monde-de-boxe",
+          "snippet": "Son nom ne vous dit peut-être rien et pourtant, il a été le premier Africain à décrocher le titre de champion du monde de boxe. Le Sénégalais Battling Siki, de son vrai nom Amadou Mbarrick Fale. Il a connu la gloire sur les rings avant d'être assassiné à New York à seulement 28 ans. Un siècle plus t",
+          "date": "Wed, 23 Dec 2026 12:21:00 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Une ourse polaire et son petit abattus après avoir dérivé jusqu’en Islande",
-          "link": "https://www.courrierinternational.com/article/biodiversite-une-ourse-polaire-et-son-petit-abattus-apres-avoir-derive-jusqu-en-islande_297269",
-          "snippet": "Aucun ours polaire ne vit en Islande. Mais certains, originaires du Groenland, y débarquent de temps en temps, à l’instar d’une mère et de son petit dimanche. La politique en vigueur est de les éliminer systématiquement.",
-          "date": "Tue, 22 Dec 2026 11:43:27 +0100"
+          "title": "J’ai rencontré Clint Eastwood, il avait la sagesse d’une vie bien remplie",
+          "link": "https://www.courrierinternational.com/article/hommage-j-ai-rencontre-clint-eastwood-il-avait-la-sagesse-d-une-vie-bien-remplie_297598",
+          "snippet": "L’acteur et réalisateur américain Clint Eastwood est mort le 22 décembre 2026 à l’âge de 96 ans. Ce journaliste du “Los Angeles Times”, qui l’a plusieurs fois interrogé, raconte les méthodes, le caractère, et quelques anecdotes qui ont construit cette légende du cinéma.",
+          "date": "Wed, 23 Dec 2026 13:05:13 +0100"
         },
         {
-          "source": "Courrier International",
-          "title": "Certaines techniques de respiration induisent des effets semblables à ceux des psychotropes",
-          "link": "https://www.courrierinternational.com/article/sante-certaines-techniques-de-respiration-induisent-des-effets-semblables-a-ceux-des-psychotropes_297270",
-          "snippet": "De nouveaux travaux comparant les effets induits par des substances psychoactives à ceux provoqués par des techniques de respiration démontrent qu’il existe “une signature neuronale commune”, assure un chercheur.",
-          "date": "Tue, 22 Dec 2026 14:34:22 +0100"
+          "source": "France 24",
+          "title": "En images : du cow-boy solitaire à l'antihéros légendaire, Clint Eastwood en huit rôles clés",
+          "link": "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
+          "snippet": "Clint Eastwood est mort, mardi, à l'âge de 96 ans. Il reste l'une des figures les plus marquantes du cinéma américain. Acteur puis réalisateur, il a façonné des rôles d'antihéros qui ont transcendé les genres, du western aux drames contemporains. Ses personnages, souvent silencieux mais charismatiqu",
+          "date": "Wed, 23 Dec 2026 13:17:24 GMT"
         }
       ]
     }
