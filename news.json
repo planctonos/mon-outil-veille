@@ -1,29 +1,29 @@
 {
-  "updated_at": "24/12/2026 à 13:38 UTC",
+  "updated_at": "25/12/2026 à 13:28 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Renforcement réglementaire et pressions politiques accrues sur la SEC et la CFTC.\n- Avancées technologiques majeures face à la menace quantique pour Bitcoin et le XRP Ledger.\n- Baisse des flux crypto vers les entités sanctionnées et nouvelles initiatives d'institutionnels sur la tokenisation.\n- Difficultés financières et cessation d'activités pour certains acteurs du secteur.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
-          "source": "The Block",
-          "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-          "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-          "snippet": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
-          "date": "Wed, 23 Dec 2026 19:31:02 +0000"
+          "source": "Cryptoast",
+          "title": "Arnaque crypto : la Banque Populaire condamnée à verser 8 400 euros à une retraitée",
+          "link": "https://cryptoast.fr/arnaque-crypto-banque-populaire-condamnee/",
+          "snippet": "En cinq jours, une retraitée victime d’une arnaque aux cryptomonnaies a ordonné cinq virements pour un total de 21 500 euros. La cour d’appel de Versailles estime que la Banque Populaire Val de France aurait dû repérer ces opérations inhabituelles et la condamne à lui verser 8 400 euros. L’article A",
+          "date": "Fri, 25 Dec 2026 11:27:40 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Anthropic se penche sur la protection de Bitcoin face au quantique, le BTC bondit de plus de 8 %",
-          "link": "https://cryptoast.fr/anthropic-protection-bitcoin-quantique-btc-bondit/",
-          "snippet": "Le cours du Bitcoin (BTC) est passé d'environ 45 300 à plus de 49 000 dollars mardi soir après la publication d'une note de recherche d'Anthropic, l'entreprise derrière l'IA Claude, avant de revenir vers 47 000 dollars. Cette note étudie un projet de mise à jour censé protéger Bitcoin des ordinateur",
-          "date": "Wed, 23 Dec 2026 08:28:47 +0000"
+          "title": "Interdiction du minage de Bitcoin en Chine : vers une pénurie mondiale de machines ?",
+          "link": "https://cryptoast.fr/chine-minage-bitcoin-risque-penurie-mondiale-machines/",
+          "snippet": "Cinq ans après avoir interdit le minage de Bitcoin, la Chine envisage d’étendre la mesure à la fabrication, au stockage et à la réparation des machines. Le projet pourrait perturber l’approvisionnement des mineurs dans le monde entier. L’article Interdiction du minage de Bitcoin en Chine : vers une ",
+          "date": "Fri, 25 Dec 2026 10:04:56 +0000"
         },
         {
-          "source": "The Block",
-          "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-          "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-          "snippet": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
-          "date": "Wed, 23 Dec 2026 21:12:47 +0000"
+          "source": "Cryptoast",
+          "title": "Tradez 17 300 € de crypto sans frais avec Finst et recevez 20 € en BTC pour Noël",
+          "link": "https://cryptoast.fr/tradez-17-300-e-de-crypto-sans-frais-avec-finst-et-recevez-20-e-en-btc-pour-noel/",
+          "snippet": "Finst offre 26 € de frais de trading à tous ses clients pour Noël, de quoi acheter ou échanger environ 17 300 € de cryptos sans frais. Les nouveaux inscrits peuvent y ajouter 20 € en Bitcoin avec le code CRYPTOAST. Les deux offres se terminent fin décembre, au moment où Binance ferme ses comptes fra",
+          "date": "Thu, 24 Dec 2026 16:00:16 +0000"
         },
         {
           "source": "Cryptoast",
@@ -33,87 +33,45 @@
           "date": "Thu, 24 Dec 2026 11:48:02 +0000"
         },
         {
-          "source": "Cryptoast",
-          "title": "Strategy en faillite ? « Il est probable que les créanciers demandent le remboursement en cash »",
-          "link": "https://cryptoast.fr/bitcoin-strategy-peut-faire-faillite/",
-          "snippet": "Dès septembre 2027, les créanciers de Strategy pourront réclamer le remboursement en cash de leurs obligations convertibles. Pascal Quiry, professeur de finance à HEC, juge ce choix probable au vu du cours de l’action. Avec près de 5 milliards de dollars susceptibles d’être réclamés en 2028, la soci",
-          "date": "Wed, 23 Dec 2026 12:31:01 +0000"
+          "source": "The Block",
+          "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+          "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+          "snippet": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+          "date": "Fri, 25 Dec 2026 02:01:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-          "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-          "snippet": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-          "date": "Thu, 24 Dec 2026 08:25:11 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Ripple avance son calendrier post-quantique : le XRP Ledger sera prêt dès 2027",
-          "link": "https://cryptoast.fr/ripple-xrp-ledger-calendrier-post-quantique-2027/",
-          "snippet": "Ripple et la Fondation du XRP Ledger accélèrent leurs travaux sur la cryptographie post-quantique. Les signatures résistantes au quantique devraient être soumises au vote des validateurs d'ici fin mars 2027, pour une transition complète courant 2027, un an plus tôt que prévu. Les détenteurs de XRP n",
-          "date": "Wed, 23 Dec 2026 20:51:50 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Tom Lee : un beau chèque malgré 11 milliards de dollars de pertes latentes pour BitMine",
-          "link": "https://cryptoast.fr/tom-lee-remuneration-bitmine-pertes-latentes-ethereum/",
-          "snippet": "BitMine déclare 188 millions de dollars de rémunération pour son président exécutif Tom Lee, dont 155 millions en droits à des actions. Pourtant, au 20 décembre, la réserve d’Ether de la société affichait une moins-value latente de plus de 11 milliards de dollars. L’article Tom Lee : un beau chèque ",
-          "date": "Wed, 23 Dec 2026 08:35:09 +0000"
+          "title": "The year in data: 5 charts that show how crypto changed in 2026",
+          "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+          "snippet": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+          "date": "Thu, 24 Dec 2026 20:01:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-          "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-          "snippet": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
-          "date": "Wed, 23 Dec 2026 23:31:02 +0000"
+          "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+          "snippet": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+          "date": "Thu, 24 Dec 2026 17:01:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "Bitcoin’s Attention Vacuum",
-          "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-          "snippet": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused ",
-          "date": "Wed, 23 Dec 2026 17:27:00 +0000"
+          "title": "One Token Is a Third of Tokenized Commodities",
+          "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+          "snippet": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
+          "date": "Thu, 24 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+          "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+          "snippet": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+          "date": "Thu, 24 Dec 2026 14:01:02 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "summary": "- Avancée majeure sur la feuille de route cryptographique post-quantique et sécurisée par l'IA menée par MultiversX.\n- Annonces partenariales et technologiques notables, incluant le lancement d'un pool sur $EGLD avec Dvision Network et l'alpha de VibeOX.\n- Dynamique événementielle forte suite au X Day Paris et vision stratégique partagée par l'écosystème sur son évolution future.",
       "articles": [
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo Finance",
-          "link": "https://finance.yahoo.com/quote/AAPL/",
-          "snippet": "Find the latest Apple Inc. (AAPL) stock quote, history, news and other vital information to help you with your stock trading and investing.",
-          "date": "lun., 31 oct. 2022 22:42:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "AAPL Stock Price | Apple Inc. Stock Quote (U.S.: Nasdaq) | MarketWatch",
-          "link": "https://www.marketwatch.com/investing/stock/aapl",
-          "snippet": "AAPL | Complete Apple Inc. stock news by MarketWatch. View real-time stock prices and stock quotes for a full financial overview.",
-          "date": "jeu., 29 janv. 2026 16:47:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Apple (AAPL) Stock Price, Chart & News",
-          "link": "https://stockanalysis.com/stocks/aapl/",
-          "snippet": "A detailed overview of Apple Inc. (AAPL) stock, including real-time price, chart, key statistics, news, and more.",
-          "date": "lun., 21 déc. 2026 15:07:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Apple Inc (AAPL: NASDAQ) Stock Price & News - Google Finance",
-          "link": "https://www.google.com/finance/quote/AAPL:NASDAQ",
-          "snippet": "Get real-time stock quotes, news, financial details, and analytics for Apple Inc (AAPL: NASDAQ) from Google Finance.",
-          "date": "lun., 21 déc. 2026 14:17:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Apple Stock Chart — NASDAQ:AAPL Stock Price — TradingView",
-          "link": "https://www.tradingview.com/symbols/NASDAQ-AAPL/",
-          "snippet": "Track Apple Inc live stock chart to see its price today. Find AAPL news, trading ideas, forecasts, financials, and more.",
-          "date": "mar., 22 déc. 2026 02:06:00 GMT"
-        },
         {
           "source": "X @beniaminmincu (Index)",
           "title": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these break...",
@@ -122,10 +80,45 @@
           "date": "Fri, 18 Dec 2026 14:29:32 GMT"
         },
         {
+          "source": "X @MultiversX (Index)",
+          "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
+          "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
+          "date": "Fri, 04 Dec 2026 17:55:50 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play ...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OdEJlcmhWMHZqTDUwMHUyc3BJU2hIcTJOWFdTTE1HZTNZVFQ4MGJwQjBNM3NieldDNWpCbnBHNDI5TU1XOGJSeGxuZGFzazZSQUNzSXMxWEhvbWlvWW5vcw?oc=5",
+          "snippet": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play around as a guest. ✅ Live app creation X",
+          "date": "Thu, 05 Jun 2025 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Announcing the $EGLD powered launch pool with VR content platform @Dvision_network - X",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxLTNHSDhCbVpXVXhndGdFRjFSbEpEVGx5SE1uNHJLOFRRMXpCMDNySVpJWGctU3VtSFU1UnlrRDhYRE1HM1NYQm9EcHJTem1tWVUtWnhmTndoUWtBUklTNUE3MzN6MVVxU3RN?oc=5",
+          "snippet": "Announcing the $EGLD powered launch pool with VR content platform @Dvision_network X",
+          "date": "Mon, 02 Nov 2020 08:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "One of the biggest infrastructure providers and blockchain advocates in France. We are happy to announce that @PowerHasheur, CEO of @JustMiningFR, is the latest addition to the X Day speaker lineup. 🎟 https://t.co/4wys0s...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX3ZOZG5sTkszaXl1emljbjh0SWtfQjEyd3dFZWxKVS1LcWdmV0hVaDdCNHJwZWpQcnVkQ1U2QUozSW0tTW9ORlEydWdSNWFzOExTbEFLWXo1U1VjU0t5bw?oc=5",
+          "snippet": "One of the biggest infrastructure providers and blockchain advocates in France. We are happy to announce that @PowerHasheur, CEO of @JustMiningFR, is the latest addition to the X Day speaker lineup. 🎟 https://t.co/4wys0soh8e X",
+          "date": "Fri, 28 Oct 2022 07:00:00 GMT"
+        },
+        {
           "source": "X @beniaminmincu (Index)",
           "title": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. ...",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eHlXX1FlTk1KRDBBOVBIOFVOcDFzNTdWWDhPS2VQZlZ1ejl0UWh4STkwYTZEdkExZXotMUZPSDBhZHRMNmJ1U1BTX3dRLV9reEVjclVQbW5qNnl0ZzFkeVBSOXc2QU9vMVdqWHhzOA?oc=5",
           "snippet": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. On blockchain, Web3, the Metaverse 🧵 X",
+          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "2/ First, MultiversX is a new beginning. A transformation and expansion. A new light. Shedding a vivid new perspective on everything we've built. A glimpse into the future. Pointing at what could be. What's missing. And ...",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pa080WWs2d3J0d2hSUVhadmQxN3owOVpBd0pXWWl4ejUtY2pEcXhqOUYwN2tqd1BPbGZUdlcwUGY4MTJnX3JnQXRHVjBRc3lzRUxSc2ZCVmREeUQ2ZHR3d2Z3ajFXNXhmOVRILWgtcw?oc=5",
+          "snippet": "2/ First, MultiversX is a new beginning. A transformation and expansion. A new light. Shedding a vivid new perspective on everything we've built. A glimpse into the future. Pointing at what could be. What's missing. And what's coming. X",
           "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
@@ -137,237 +130,216 @@
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ - X",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByZU8waVVqd2xfTXFaN0xXSkZZd2RVeU1qRm9PUjhOR3NFaHhVdllUS1FDclNRREtGd280V3JYZUxTNjZrOVBXbExDc3lvZno1QXRUekMzNEtRQlAxZTYwUFZwd0M?oc=5",
-          "snippet": "Happy National Day, Romania! 🇷🇴 Arthur says hi. ❤️ X",
-          "date": "Thu, 01 Dec 2022 08:00:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
           "title": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacem...",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pUExfbGVic0VLTnNHa29obnljN2luTl84blNka25DelZNcWRqNVRjRjYwT1FMWXdHenI0TGt4dEJNc1FVd2VlejYxMjkydVNjNzdWdTFZcUVILW5GblVWa1dXSm8?oc=5",
           "snippet": "35/ Could we at once, capture the essence of a Universe encompassing the entire observable cosmos – but also the Metaverse encompassing myriad digital realms – rearranging them with one word, not as opposites or replacements, but as a harmonious, ex X",
           "date": "Thu, 10 Nov 2022 08:00:00 GMT"
         },
         {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo Finance",
-          "link": "https://finance.yahoo.com/quote/AMZN/",
-          "snippet": "Find the latest Amazon.com, Inc. (AMZN) stock quote, history, news and other vital information to help you with your stock trading and investing.",
-          "date": "mer., 22 févr. 2023 00:45:00 GMT"
+          "source": "X @MultiversX (Index)",
+          "title": "There is always light, if only we're brave enough to see it. Play, experiment, fail, and try again - 100 times if needed. The chance of making an impact is too big to let it fade away. Voice of the most relentless builde...",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Wll3QW9kNVZOaUNFTm1JTmIyVkYtREZWZjk1OFFCTmNrUWpGWWxXSDU5WXM0Y09qQjgyUU5DRG9hSVBuTGFmeTR5OWhRZGxOa1hQZWJhWE8xeFF5M2Z2X0psOXpSMDk4Qndn?oc=5",
+          "snippet": "There is always light, if only we're brave enough to see it. Play, experiment, fail, and try again - 100 times if needed. The chance of making an impact is too big to let it fade away. Voice of the most relentless builders on #MultiversX: @tianu at @xDay2023. X",
+          "date": "Fri, 20 Oct 2023 07:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "AMZN Stock Price | Amazon.com Inc. Stock Quote (U.S.: Nasdaq ...",
-          "link": "https://www.marketwatch.com/investing/stock/amzn",
-          "snippet": "View real-time stock prices and stock quotes for a full financial overview.",
-          "date": "ven., 19 déc. 2025 18:12:00 GMT"
+          "title": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE - X",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZnFfczB0N3c0S3czV0dDa1JGMXRLdTdxZkE1c2NhQWlqSG1pd2xsejNTbFRobWNQY182N0JqYzN1Y0x2T2FYSTdCbnJPQ3hqNEZpWmoxd2pSLWxIczlfX0piaHlDQQ?oc=5",
+          "snippet": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE X",
+          "date": "Sat, 07 Mar 2026 08:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Amazon.com (AMZN) Stock Price, Chart & News",
-          "link": "https://stockanalysis.com/stocks/amzn/",
-          "snippet": "A detailed overview of Amazon.com, Inc. (AMZN) stock, including real-time price, chart, key statistics, news, and more.",
-          "date": "mer., 23 déc. 2026 14:57:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Amazon.com Inc - AMZN - Stock Price & Analysis | Finbox",
-          "link": "https://finbox.com/NASDAQGS:AMZN/",
-          "snippet": "Get real-time Amazon.com (AMZN) stock price quotes, analyst insights, forecasts, news, and information you need to help your stock trading and investing.",
-          "date": "mer., 23 déc. 2026 14:50:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Amazon.com Inc (AMZN: NASDAQ) Stock Price & News - Google",
-          "link": "https://www.google.com/finance/quote/AMZN:NASDAQ",
-          "snippet": "Get real-time stock quotes, news, financial details, and analytics for Amazon.com Inc (AMZN: NASDAQ) from Google Finance.",
-          "date": "mer., 23 déc. 2026 14:07:00 GMT"
+          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
+          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
+          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Débats institutionnels et politiques intenses autour de la présidentielle de 2027 et du passage à la VIᵉ République.\n- Tragédie à Pantin avec la défenestration de jumelles de trois mois, suscitant une vive émotion.\n- Poursuite des accusations mutuelles entre Kiev et Moscou concernant la violation de la trêve de Noël en Ukraine.\n- Annonce de l'interdiction progressive des avions les plus bruyants à l'aéroport Roissy-Charles-de-Gaulle d'ici 2033.",
+      "summary": "- La Fédération française des producteurs de lait accuse les États-Unis de menacer la gastronomie française.\n- La Finlande réagit fermement après la violation de son espace aérien par un probable missile russe.\n- Des avancées thérapeutiques majeures permettent un meilleur accès aux traitements contre le cancer du pancréas.\n- Sur le plan international, le pape lance un appel pressant pour la paix en Ukraine, à Gaza et au Soudan.",
       "articles": [
         {
-          "source": "Le Monde",
-          "title": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
-          "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-          "snippet": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil constitutionnel lui-même.",
-          "date": "Thu, 24 Dec 2026 06:30:08 +0100"
+          "source": "Franceinfo",
+          "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+          "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
+          "date": "Fri, 25 Dec 2026 12:57:53 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"Ce n'est pas optimal pour la démocratie\", les militants sont divisés face à l'avancée de l'élection présidentielle",
-          "link": "https://www.franceinfo.fr/elections/ce-n-est-pas-optimal-pour-la-democratie-les-militants-sont-divises-face-a-l-avancee-de-l-election-presidentielle_8342651.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Si les électeurs du Rassemblement national se disent soulagés de ne pas aller voter après la Fête du travail, les militants insoumis dénoncent une décision contre la gauche.",
-          "date": "Thu, 24 Dec 2026 11:48:07 +0100"
+          "title": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+          "link": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le chef de l'Otan a dénoncé de son côté un \"nouvel incident dangereux\", tandis que la cheffe de la diplomatie européenne a fustigé une \"nouvelle provocation irresponsable\" de Moscou.",
+          "date": "Fri, 25 Dec 2026 14:02:47 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-          "snippet": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui divisent les familles.",
-          "date": "Thu, 24 Dec 2026 11:24:59 +0100"
+          "title": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+          "snippet": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.",
+          "date": "Fri, 25 Dec 2026 13:04:39 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033",
-          "link": "https://www.franceinfo.fr/economie/transports/les-avions-les-plus-bruyants-seront-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033_8342837.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Des dérogations demeurent possibles, notamment pour les vols sanitaires ou humanitaires, les situations d'urgence et les impératifs de sécurité aérienne.",
-          "date": "Thu, 24 Dec 2026 12:50:24 +0100"
+          "title": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
+          "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
+          "date": "Fri, 25 Dec 2026 08:08:50 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Bébés défenestrés à Pantin : l’une des jumelles est morte, un homme a été placé en garde à vue",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
-          "snippet": "L’autre jumelle est toujours en soins intensifs, et l’homme soupçonné, passé à tabac après les faits, sera entendu par les enquêteurs dans la matinée.",
-          "date": "Thu, 24 Dec 2026 10:38:28 +0100"
+          "title": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "snippet": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
+          "date": "Fri, 25 Dec 2026 12:20:55 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
-          "link": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Un homme s'en est pris aux deux bébés de son ancienne compagne après de longs mois d’absence, selon une source proche de l'enquête à franceinfo. Il a été interpellé sur place après avoir été roué de coups.",
-          "date": "Thu, 24 Dec 2026 11:19:13 +0100"
+          "title": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
+          "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Sur la place Saint-Pierre au Vatican, le pape a adressé un message de paix et eu une pensée pour les victimes de plusieurs conflits dans le monde.",
+          "date": "Fri, 25 Dec 2026 13:14:03 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "EN DIRECT, guerre en Ukraine : Kiev et Moscou s’accusent mutuellement de violer la trêve de Noël, entrée en vigueur mercredi soir",
-          "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
-          "snippet": "Le président ukrainien Volodymyr Zelensky a fait état jeudi d’une situation « calme » dans l’ensemble en Ukraine à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Le ministère de la défense russe a également fait état de violations de la tr",
-          "date": "Thu, 24 Dec 2026 09:24:37 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "La Russie et l'Ukraine s'accusent mutuellement de \"violations\" de la trêve de Noël",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Volodymyr Zelensky a fait état d'une situation \"calme\" dans l'ensemble en Ukraine, tout en évoquant des \"violations\" de la part de la Russie.",
-          "date": "Thu, 24 Dec 2026 13:42:53 +0100"
+          "title": "L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
+          "snippet": "« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf.",
+          "date": "Fri, 25 Dec 2026 13:58:13 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
-          "snippet": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance, rendue publique lundi 21 décembre. Le premier est soupçonné d’être le pirate. Selon les informations du « Monde », un second individu a utilisé le compte ayant diffusé les données volées sur un forum fréqu",
-          "date": "Thu, 24 Dec 2026 12:23:45 +0100"
+          "title": "OTAN : à la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur la péninsule russe de Kola et le Groenland",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
+          "snippet": "Sur la plus grande base aéronavale du monde, l’OTAN a récréé, en 2025, un état-major qui monte en puissance. L’objectif est de mieux surveiller la puissance militaire russe dans une zone immense qui va de la Finlande jusqu’à l’Atlantique Nord et l’Arctique.",
+          "date": "Fri, 25 Dec 2026 14:00:08 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-          "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Pour éviter les \"embrouilles\" ou parce qu'ils habitent loin de leur famille, six Français racontent à quoi va ressembler leurs 24 et 25 décembre entre amis. \"Une tradition\" pour une partie d'entre eux, \"une première\" pour d'autres.",
-          "date": "Thu, 24 Dec 2026 11:35:46 +0100"
+          "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+          "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+          "date": "Fri, 25 Dec 2026 12:51:38 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
+          "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html",
+          "snippet": "Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’une actualité sous haute tension. Il témoigne de son travail, alors qu’Israël tourn",
+          "date": "Fri, 25 Dec 2026 06:00:08 +0100"
         }
       ]
     },
     "International": {
-      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "summary": "- Trêve de Noël fragile entre la Russie et l'Ukraine malgré des résistances sur son extension.\n- Attentat-suicide meurtrier lors d'un enterrement au Pakistan et cyber-attaque perturbant les services au Canada.\n- Enquête ouverte au Sénégal suite aux révélations politiques et tempêtes hivernales majeures aux États-Unis.\n- Initiatives solidaires et culturelles à travers le monde, de Goma aux traditions de Noël aux Philippines.",
       "articles": [
         {
-          "source": "Courrier International",
-          "title": "Marie et Joseph réussiraient-ils à atteindre Bethléem aujourd’hui ?",
-          "link": "https://www.courrierinternational.com/article/cisjordanie-marie-et-joseph-reussiraient-ils-a-atteindre-bethleem-aujourd-hui_297772",
-          "snippet": "Le média panarabe “Al-Jazeera”, favorable à la cause palestinienne, a publié jeudi 24 décembre une carte montrant les obstacles à la circulation auxquels seraient confrontés Marie et Joseph s’ils empruntaient aujourd’hui le chemin de Bethléem depuis Nazareth, majoritairement à travers la Cisjordanie",
-          "date": "Thu, 24 Dec 2026 14:14:19 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Le sort des chiens errants, rare cause d’unité nationale en Géorgie",
-          "link": "https://www.courrierinternational.com/article/animaux-le-sort-des-chiens-errants-rare-cause-d-unite-nationale-en-georgie_297765",
-          "snippet": "Une réforme facilitant l’euthanasie des animaux errants suscite une vague d’indignation en Géorgie. Dans ce pays secoué depuis deux ans par des manifestations antigouvernementales, la cause animale rassemble cette fois opposants et partisans du pouvoir.",
-          "date": "Thu, 24 Dec 2026 12:45:12 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Liban : après avoir paralysé Beyrouth, le Hezbollah annonce une trêve de Noël",
-          "link": "https://www.courrierinternational.com/article/politique-liban-apres-avoir-paralyse-beyrouth-le-hezbollah-annonce-une-treve-de-noel_297771",
-          "snippet": "Depuis le début du mois, la milice chiite pro-iranienne mobilise ses partisans afin de dénoncer le programme de désarmement qui la vise. Après avoir paralysé la capitale mercredi 23 décembre, en bloquant notamment les axes menant à l’aéroport, elle a annoncé une trêve de deux jours.",
-          "date": "Thu, 24 Dec 2026 12:01:09 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "SpaceX reconnaît avoir ralenti les terminaux Starlink de l’armée ukrainienne",
-          "link": "https://www.courrierinternational.com/article/guerre-spacex-reconnait-avoir-ralenti-les-terminaux-starlink-de-l-armee-ukrainienne_297763",
-          "snippet": "Pour la première fois, SpaceX a reconnu être à l’origine du ralentissement de certains des terminaux que possède l’armée ukrainienne. L’entreprise d’Elon Musk estime que le service Starshield qu’elle fournit à Kiev ne s’applique pas à l’utilisation militaire de drones.",
-          "date": "Thu, 24 Dec 2026 12:00:06 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "La cyberattaque contre la CCIJP expose certains journalistes à un grave danger",
-          "link": "https://www.courrierinternational.com/article/vu-de-l-etranger-la-cyberattaque-contre-la-ccijp-expose-certains-journalistes-a-un-grave-danger_297764",
-          "snippet": "Les données personnelles de dizaines de milliers d’actuels et anciens professionnels de l’information ont été volées et diffusées, à la suite d’une cyberattaque visant la Commission de la carte d’identité des journalistes professionnels (CCIJP). Un jeune homme de 19 ans a été arrêté dans cette affai",
-          "date": "Thu, 24 Dec 2026 11:48:01 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Des jouets dopés à l'IA, quels sont les dangers pour nos enfants ?",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-jouets-dop%C3%A9s-%C3%A0-l-ia-quel-est-le-danger-pour-nos-enfants",
-          "snippet": "Bernard Benhamou, secrétaire général de l'Institut de la Souveraineté Numérique, est notre invité.",
-          "date": "Thu, 24 Dec 2026 13:07:54 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Fêtes de Noël : découvrez les célébrations à travers le monde !",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-f%C3%AAtes-de-no%C3%ABl-d%C3%A9couvrez-les-c%C3%A9l%C3%A9brations-%C3%A0-travers-le-monde",
-          "snippet": "De Madrid à Beyrouth, en passant par Kiev, nos correspondants nous racontent les traditions de Noël à travers le monde !",
-          "date": "Thu, 24 Dec 2026 13:04:25 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Le père Noël part pour sa tournée mondiale de distribution de cadeaux !",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-p%C3%A8re-no%C3%ABl-part-pour-sa-tourn%C3%A9e-mondiale-de-distribution-de-cadeaux",
-          "snippet": "Toute l'équipe de France 24 vous souhaite d'excellentes fêtes de fin d'année !",
-          "date": "Thu, 24 Dec 2026 12:58:03 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
-          "snippet": "🇧🇫 Au 3e sommet de l’Alliance des États du Sahel à Ouagadougou, les tentatives de rapprochement de pays européens ont été critiquées. La défense et l’intégration au sein de l’alliance étaient aussi au cœur des échanges.",
-          "date": "Thu, 24 Dec 2026 12:10:34 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
-          "snippet": "Un attentat-suicide jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.",
-          "date": "Thu, 24 Dec 2026 11:37:53 GMT"
+          "source": "BBC News World",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+          "date": "Fri, 25 Dec 2026 13:03:48 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "snippet": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "date": "Thu, 24 Dec 2026 13:27:00 GMT"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "snippet": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "date": "Thu, 24 Dec 2026 20:56:02 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-          "date": "Thu, 24 Dec 2026 04:50:47 GMT"
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "date": "Thu, 24 Dec 2026 15:31:12 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Sénégal : l'OFNAC ouvre une enquête suite aux révélations d'Ousmane Sonko",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-suite-aux-r%C3%A9v%C3%A9lations-d-ousmane-sonko",
+          "snippet": "🇸🇳 Au Sénégal, l'OFNAC ouvre une enquête suite aux révélations du président de l'Assemblée nationale sur une présumée tentative de corruption lorsqu’il était Premier ministre. Ousmane Sonko de son côté annonce avoir saisi l’OFNAC en retour en lui donnant les informations sur l'identité de son présum",
+          "date": "Fri, 25 Dec 2026 13:18:05 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "snippet": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-          "date": "Thu, 24 Dec 2026 12:52:12 GMT"
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+          "date": "Thu, 24 Dec 2026 19:16:27 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "date": "Thu, 24 Dec 2026 12:32:00 GMT"
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "date": "Fri, 25 Dec 2026 01:21:15 GMT"
         },
         {
-          "source": "BBC News World",
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-          "date": "Thu, 24 Dec 2026 11:15:33 GMT"
+          "source": "Courrier International",
+          "title": "Un projet de data center proche des jardins de Monet “inquiète la France rurale”",
+          "link": "https://www.courrierinternational.com/article/tech-un-projet-de-data-center-proche-des-jardins-de-monet-inquiete-la-france-rurale_297927",
+          "snippet": "Un centre de données pourrait voir le jour au bord de la rivière Epte, à quelques kilomètres du dernier lieu de résidence du célèbre impressionniste, rapporte la presse anglophone. Mais l’impact environnemental et la pollution sonore générés par le projet sont dénoncés par certains riverains. Ils co",
+          "date": "Fri, 25 Dec 2026 11:08:19 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
+          "link": "https://www.courrierinternational.com/article/medecine-cancer-du-pancreas-comment-le-daraxonrasib-a-fait-disparaitre-des-tumeurs_288896_1",
+          "snippet": "De nouveaux essais sur le daraxonrasib confirment que ce médicament a permis de doubler la durée de survie de patients atteints d’un cancer du pancréas, une maladie particulièrement meurtrière. Mieux, chez un petit nombre d’entre eux, les tumeurs n’étaient même plus visibles au scanner. De quoi susc",
+          "date": "Fri, 25 Dec 2026 10:14:51 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "La solution à l’invasion de “poisson-lion” au Panama : le manger !",
+          "link": "https://www.courrierinternational.com/article/environnement-la-solution-a-l-invasion-de-poisson-lion-au-panama-le-manger_290928",
+          "snippet": "La rascasse volante, dont la piqûre est venimeuse, a envahi les côtes du Panama et rendu la vie impossible aux pêcheurs locaux, raconte le quotidien “La Prensa”. Jusqu’à ce qu’ils essaient de la cuisiner…",
+          "date": "Fri, 25 Dec 2026 14:00:13 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+          "snippet": "Malgré la guerre, les habitants de Goma célèbrent Noël. Dans cette ville à l’Est de la RD Congo, contrôlée par les rebelles du M23 depuis janvier 2025, le Père Noël a pu redonner le sourire aux enfants. Récit de Carolyn Lamboley.",
+          "date": "Fri, 25 Dec 2026 11:23:54 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "À l’ombre du British Museum, l’étrange affaire de la vitrine brisée du magasin de cachemire",
+          "link": "https://www.courrierinternational.com/article/enquete-a-l-ombre-du-british-museum-l-etrange-affaire-de-la-vitrine-brisee-du-magasin-de-cachemire_288266",
+          "snippet": "Au cœur de Londres, une boutique écossaise de vêtements chics a subi, à partir de la fin de juillet, une série de bris de vitrines, commis sans intention manifeste de dérober la marchandise. Le site local “The Londoner” s’est rendu sur place pour tenter de lever le voile sur ce mystère.",
+          "date": "Fri, 25 Dec 2026 11:05:07 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
+          "snippet": "Un Noël spectaculaire est en train de se dérouler aux Philippines : le plus long du monde ! Il a commencé il y a quatre mois avec des guirlandes lumineuses et des chants de Noël… et il commence maintenant à s’intensifier juste avant le 25 décembre, où des dizaines de millions de fidèles assistent à ",
+          "date": "Fri, 25 Dec 2026 11:26:33 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Sophie Adenot, Deb Haaland, Demi Vollering... Les dix femmes qui ont marqué l'année 2026",
+          "link": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
+          "snippet": "L'année 2026 a été riche en événements de toutes sortes au cours desquels de nombreuses femmes ont brillé. France 24 a choisi de vous présenter celles qui se sont démarquées dans les domaines du sport, de la culture, de la science ou encore de la politique.",
+          "date": "Fri, 25 Dec 2026 12:49:10 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "\"Harry Potter\", ou comment traduire des mots imaginaires",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
+          "snippet": "\"Hogwarts\", \"Muggle\" ou encore \"Severus Snape\" : comment traduire ces noms essentiels de \"Harry Potter\" ? À l’occasion de la nouvelle série sur le monde des sorciers, testons vos connaissances sur les mots de la version anglaise et leur traduction en France ! Avec les explications de Thierry Laroche",
+          "date": "Fri, 25 Dec 2026 11:42:31 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Série, musique, jeu vidéo : la sélection de “Courrier ados”",
+          "link": "https://www.courrierinternational.com/stories/culture-serie-musique-jeu-video-la-selection-de-courrier-ados_297137",
+          "snippet": "Parce qu’on est parfois en panne d’inspiration pour occuper ses journées de vacances et qu’il fait bon rester au chaud, voici quelques recommandations issues du cahier “Courrier ados”, proposé avec le numéro 1885-86-87 de “Courrier international”.",
+          "date": "Fri, 25 Dec 2026 10:00:10 +0100"
         }
       ]
     }
