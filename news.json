@@ -1,15 +1,15 @@
 {
-  "updated_at": "26/12/2026 à 12:47 UTC",
+  "updated_at": "27/12/2026 à 12:58 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Bilan de l'année 2026 marqué par d'importants hackings (comme celui de Binance à 6,3 milliards) et des mutations sectorielles.\n- Important vol de plus de 80 millions de dollars chez Coinbase suite à un bug, bien que la trésorerie et les fonds clients soient partiellement dissociés.\n- Enquête révélant des gains massifs en cryptomonnaies pour Donald Trump, soulignant les liens entre politique et actifs numériques.\n- Dynamique de la tokenisation en Asie menée par Singapour et Hong Kong, face aux contraintes réglementaires et de minage persistantes.",
+      "summary": "- Coinbase a subi un piratage majeur le jour de Noël, entraînant une perte estimée à plus de 80-86 millions de dollars de sa trésorerie, bien que les fonds des clients soient épargnés.\n- Des pirates nord-coréens ont compromis les ordinateurs de cadres de Binance avant un vol massif de 6,3 milliards de dollars, soulignant les risques persistants de cybersécurité.\n- Dans l'écosystème politique et financier, le cheikh espion des EAU se retire de World Liberty Financial, le projet crypto soutenu par Donald Trump dont la fortune en cryptomonnaies fait l'objet d'une enquête.\n- Face à l'explosion des cyberincidents bancaires et aux failles répétées, la question de l'utilisation de Bitcoin comme alternative et plan B revient au premier plan.",
       "articles": [
         {
           "source": "The Block",
-          "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-          "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-          "snippet": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
-          "date": "Fri, 25 Dec 2026 19:01:02 +0000"
+          "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+          "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "snippet": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+          "date": "Sat, 26 Dec 2026 18:12:39 +0000"
         },
         {
           "source": "Cryptoast",
@@ -26,6 +26,20 @@
           "date": "Sat, 26 Dec 2026 08:57:31 +0000"
         },
         {
+          "source": "The Block",
+          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+          "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "snippet": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+          "date": "Sat, 26 Dec 2026 19:09:56 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+          "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+          "snippet": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+          "date": "Sat, 26 Dec 2026 21:23:08 +0000"
+        },
+        {
           "source": "Cryptoast",
           "title": "Donald Trump aurait touché plus de 256 millions de $ en cryptos : une enquête remonte la piste",
           "link": "https://cryptoast.fr/wlfi-366-millions-dollars-portefeuilles-relies-trump-propublica/",
@@ -34,37 +48,30 @@
         },
         {
           "source": "Cryptoast",
-          "title": "Interdiction du minage de Bitcoin en Chine : vers une pénurie mondiale de machines ?",
-          "link": "https://cryptoast.fr/chine-minage-bitcoin-risque-penurie-mondiale-machines/",
-          "snippet": "Cinq ans après avoir interdit le minage de Bitcoin, la Chine envisage d’étendre la mesure à la fabrication, au stockage et à la réparation des machines. Le projet pourrait perturber l’approvisionnement des mineurs dans le monde entier. L’article Interdiction du minage de Bitcoin en Chine : vers une ",
-          "date": "Fri, 25 Dec 2026 10:04:56 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-          "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-          "snippet": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
-          "date": "Fri, 25 Dec 2026 02:01:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
-          "snippet": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
-          "date": "Fri, 25 Dec 2026 15:01:03 +0000"
+          "title": "Le nombre de cyberincidents bancaires explose : Bitcoin peut-il servir de plan B ?",
+          "link": "https://cryptoast.fr/90-cyberincidents-bancaires-2026-bitcoin-renforce/",
+          "snippet": "Les banques ont signalé 90 cyberincidents à la Banque centrale européenne en 2026, soit deux fois plus qu’en 2025. Et les attaques contre les banques se multiplient aussi à l'international. Alors que l’intelligence artificielle accélère la découverte de failles, Bitcoin peut-il servir de plan B quan",
+          "date": "Sun, 27 Dec 2026 11:10:30 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Arnaque crypto : la Banque Populaire condamnée à verser 8 400 euros à une retraitée",
-          "link": "https://cryptoast.fr/arnaque-crypto-banque-populaire-condamnee/",
-          "snippet": "En cinq jours, une retraitée victime d’une arnaque aux cryptomonnaies a ordonné cinq virements pour un total de 21 500 euros. La cour d’appel de Versailles estime que la Banque Populaire Val de France aurait dû repérer ces opérations inhabituelles et la condamne à lui verser 8 400 euros. L’article A",
-          "date": "Fri, 25 Dec 2026 11:27:40 +0000"
+          "title": "Satoshi Nakamoto : ce que révèlent les premiers PDF du livre blanc de Bitcoin",
+          "link": "https://cryptoast.fr/satoshi-nakamoto-pdf-livre-blanc-bitcoin/",
+          "snippet": "Les premiers PDF du livre blanc de Bitcoin pouvaient-ils trahir l’identité de Satoshi Nakamoto ? En examinant trois versions du document, Conor Grogan, enquêteur chez Coinbase, a retrouvé le même dossier temporaire, qui livre certains indices. L’article Satoshi Nakamoto : ce que révèlent les premier",
+          "date": "Sun, 27 Dec 2026 10:18:06 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Annonce de la feuille de route Post-Quantum et IA-Safe pour MultiversX par Beniamin Mincu.\n- Utilisation de l'architecture Elrond/MultiversX par la Roumanie pour créer le premier marché institutionnel de NFT de l'UE.\n- Retour marquant sur X Day Paris et l'évolution stratégique de l'écosystème.",
+      "summary": "- Déploiement imminent de la mise à jour Supernova, avec une activation des validateurs prévue le 10 septembre.\n- Annonces stratégiques axées sur la sécurité post-quantique, l'IA et l'adoption institutionnelle, notamment avec un marché NFT pour la recherche roumaine.\n- Émergence de nouveaux projets innovants comme VibeOX en phase alpha et le développement de l'écosystème gaming avec The Clan.",
       "articles": [
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "The Supernova release is out. Validators, please prepare your machines. Activation on September 10. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN0F5S1ZZT29KSUFmTEtIMlVIY05zU1lXSkdaMVN6S0FuZnl0aHB3dVdLcDRVU3hWOWZKVFdEQWEwU2xHbl95aXN1aDlDWXZsaFJQSm90UFpBb3hrSTZfeg?oc=5",
+          "snippet": "The Supernova release is out. Validators, please prepare your machines. Activation on September 10. X",
+          "date": "Fri, 04 Sep 2026 07:00:00 GMT"
+        },
         {
           "source": "X @beniaminmincu (Index)",
           "title": "MultiversX Post-Quantum AI-Safe Roadmap. Frontier AI is compressing decades of discovery into increasingly shorter time horizons, opening an era of cascading mathematical breakthroughs. Our goal is to harness these break...",
@@ -80,280 +87,252 @@
           "date": "Tue, 14 Jun 2022 07:00:00 GMT"
         },
         {
+          "source": "X @MultiversX (Index)",
+          "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
+          "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
+          "date": "Fri, 04 Dec 2026 17:55:50 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play ...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OdEJlcmhWMHZqTDUwMHUyc3BJU2hIcTJOWFdTTE1HZTNZVFQ4MGJwQjBNM3NieldDNWpCbnBHNDI5TU1XOGJSeGxuZGFzazZSQUNzSXMxWEhvbWlvWW5vcw?oc=5",
+          "snippet": "VibeOX is currently in its alpha stage, running on a Lightspeed Chain - and will be built in public alongside the community. Key features: ✅ One prompt: Create an app from a single prompt. ✅ Instant onboarding: Can play around as a guest. ✅ Live app creation X",
+          "date": "Thu, 05 Jun 2025 07:00:00 GMT"
+        },
+        {
           "source": "X @beniaminmincu (Index)",
-          "title": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. ...",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eHlXX1FlTk1KRDBBOVBIOFVOcDFzNTdWWDhPS2VQZlZ1ejl0UWh4STkwYTZEdkExZXotMUZPSDBhZHRMNmJ1U1BTX3dRLV9reEVjclVQbW5qNnl0ZzFkeVBSOXc2QU9vMVdqWHhzOA?oc=5",
-          "snippet": "1/ X Day Paris was electrifying. It was fresh, and memorable. The emotion, the people, the progress. So, now -- what is #MultiversX ? And why is it -- perhaps -- remarkable, as an evolution to @ElrondNetwork ? A thread. On blockchain, Web3, the Metaverse 🧵 X",
-          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
+          "title": "here we go. @TheClan_GG - built on #MultiversX great initiative @Web3_Arena 👊 - X",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XT1h6N1RyNHN4YW84WXdiWVBaZjhaM3FjYy1KSGVuaTFFR2tOeWd6dHMxcmtzLU9rRkt5czkxS1gtYWt2LUNPOUdZcE5oZk1mYi1YWkp0YlZpVEN5WVNtSkZac1o?oc=5",
+          "snippet": "here we go. @TheClan_GG - built on #MultiversX great initiative @Web3_Arena 👊 X",
+          "date": "Thu, 14 Sep 2023 07:00:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "31/ A seemingly harmless yet increasingly pressing set of questions arise: which world should we choose to explore and expand in? Which should overrule? Which should eclipse the other? Which should carry our hopes and dr...",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRMDNwcDNjYy1qdVVUS1k4Nk54cnEtdmlOMk5iRWs1UzJlLXhaV2pPT1pjSlgxWjFIdnN2RW9JVkQ3Uy1fZ1ItZ24xUFR3ams5b01uT2lZTFNXNlplaXptZUFIWUI?oc=5",
-          "snippet": "31/ A seemingly harmless yet increasingly pressing set of questions arise: which world should we choose to explore and expand in? Which should overrule? Which should eclipse the other? Which should carry our hopes and dreams, defining the coming eons X",
-          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
+          "title": "education, opens the mind. Daniel gets the most crucial point: every blockchain without sharding, is doomed to break down and fail. read that again, slowly, ten times. and think about it. there is no way around the scali...",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jQmJLTHh1N3dCOUp3M180eHRXWE5Pc05kUzdwb3BfbDFpS0k1YXpTTFgtMXU4Zk55NE9Mc0QyZWF3aUNuMlhHR3ZBZ2d1b3MtTDk1R1g0V2Q3Y01MMnR0U1FwRHc?oc=5",
+          "snippet": "education, opens the mind. Daniel gets the most crucial point: every blockchain without sharding, is doomed to break down and fail. read that again, slowly, ten times. and think about it. there is no way around the scaling law. wake up, build, #EGLDSqueeze. X",
+          "date": "Fri, 26 Jul 2024 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "There is always light, if only we're brave enough to see it. Play, experiment, fail, and try again - 100 times if needed. The chance of making an impact is too big to let it fade away. Voice of the most relentless builde...",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Wll3QW9kNVZOaUNFTm1JTmIyVkYtREZWZjk1OFFCTmNrUWpGWWxXSDU5WXM0Y09qQjgyUU5DRG9hSVBuTGFmeTR5OWhRZGxOa1hQZWJhWE8xeFF5M2Z2X0psOXpSMDk4Qndn?oc=5",
+          "snippet": "There is always light, if only we're brave enough to see it. Play, experiment, fail, and try again - 100 times if needed. The chance of making an impact is too big to let it fade away. Voice of the most relentless builders on #MultiversX: @tianu at @xDay2023. X",
+          "date": "Fri, 20 Oct 2023 07:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Multiversᕽ (@MultiversX)",
+          "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE0zNEd3NXVIaDcyT1NNS3c1QjFQVU1FVXBLbGJ4YklqNXNEVnRwZ1BqX1ZxdkIzMW1EUUY0Tw?oc=5",
+          "snippet": "Multiversᕽ (@MultiversX) on X X",
+          "date": "Tue, 17 Oct 2023 08:44:54 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "45/ At last, you'll feel at home, and once more, part of this new, extraordinary journey. It’s still day 1. So many things to do, so many challenges to tackle. Storms may come and go. Now is the time to build. The time t...",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjc3Mxd2staWRJV3hqWllGSWJweFU3VjgyWWt3WVdrbkRVYWVhSEFFLVFQRnhFUGROMFVTenNEQTNZNEVGdFdudWZ3NEo3eGk2a1h5Y1JtVzhveFlFSUVpM1BRRWU?oc=5",
-          "snippet": "45/ At last, you'll feel at home, and once more, part of this new, extraordinary journey. It’s still day 1. So many things to do, so many challenges to tackle. Storms may come and go. Now is the time to build. The time to put in the effort, and make this world a better X",
-          "date": "Thu, 10 Nov 2022 08:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/RelatedSearch",
-          "snippet": "Bing",
-          "date": "jeu., 24 déc. 2026 21:51:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Search - Microsoft Bing",
-          "link": "https://www.ca.bing.com/",
-          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
-          "date": "ven., 25 déc. 2026 06:48:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Search - Microsoft Bing",
-          "link": "https://www.ph.bing.com/",
-          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
-          "date": "jeu., 24 déc. 2026 21:51:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Past Versions of How Bing Delivers Search Results",
-          "link": "https://support.microsoft.com/en-us/bing/past-versions-how-bing-delivers-search-results",
-          "snippet": "This page lists the archived versions of How Bing Delivers Search Results, newest first. Select a version to view its content as it was published on that date. For the current version, see How Bing delivers search results. Was this information helpful?",
-          "date": "jeu., 24 déc. 2026 15:11:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Versions antérieures de la façon dont Bing fournit les résultats de ...",
-          "link": "https://support.microsoft.com/fr-fr/bing/past-versions-how-bing-delivers-search-results",
-          "snippet": "Cette page répertorie les versions archivées de Comment Bing fournit les résultats de recherche, les plus récentes en premier. Sélectionnez une version pour afficher son contenu tel qu’il a été publié à cette date.",
-          "date": "mer., 16 déc. 2026 10:19:00 GMT"
+          "title": "Beniamin Mincu |🇺🇸/acc (@beniaminmincu) - X",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oRmU0WVp1YmN4VGlhMTFwSjVaTGhOc0QxVFZDM1NrZktEd3dGU21haG1yMmd5cUNNd29Rc09lZy0?oc=5",
+          "snippet": "Beniamin Mincu |🇺🇸/acc (@beniaminmincu) X",
+          "date": "Sun, 02 Jun 2024 19:40:43 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "NCA tracks coffee consumption by generation | 2013-09-26 | Beverage ...",
-          "link": "https://www.bevindustry.com/articles/86796-nca-tracks-coffee-consumption-by-generation",
-          "snippet": "The National Coffee Association (NCA), New York, published “Coffee Across Generations,” a new report in the NCA's “National Coffee Drinking Trends” market research series analyzing the differences in coffee consumption behaviors and attitudes among different generations.",
-          "date": "mer., 25 sept. 2013 23:57:00 GMT"
+          "title": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE - X",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZnFfczB0N3c0S3czV0dDa1JGMXRLdTdxZkE1c2NhQWlqSG1pd2xsejNTbFRobWNQY182N0JqYzN1Y0x2T2FYSTdCbnJPQ3hqNEZpWmoxd2pSLWxIczlfX0piaHlDQQ?oc=5",
+          "snippet": "@cb_doge Many similarities, aren't there? https://t.co/NbuqJoSmDE X",
+          "date": "Sat, 07 Mar 2026 08:00:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Starbucks introduces single-origin coffee from Ethiopia",
-          "link": "https://www.bevindustry.com/articles/86791-starbucks-introduces-single-origin-coffee-from-ethiopia",
-          "snippet": "Seattle-based Starbucks Coffee Co. launched its latest single-origin coffee: Ethiopia. Starbucks Ethiopia marks the first whole-bean packaged coffee available globally since the introduction of its Blonde Roast two years ago, the company says.",
-          "date": "lun., 23 sept. 2013 23:59:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Keurig Green Mountain, W.B. Mason to release Shazam Coffee K-Cups",
-          "link": "https://www.bevindustry.com/articles/87910-keurig-green-mountain-wb-mason-to-release-shazam-coffee-k-cups",
-          "snippet": "The companies plan to launch the new Shazam Coffee K-Cup packs in Light, Medium and Dark Roast Blends exclusively to W.B. Mason customers later in October. All Shazam Coffee K-Cup packs will be marked with the Keurig Brewed seal indicating that the product has passed rigorous testing, assuring the q",
-          "date": "lun., 06 oct. 2014 23:55:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Starbucks to provide 100 million coffee trees by 2025",
-          "link": "https://www.bevindustry.com/articles/90164-starbucks-to-provide-100-million-coffee-trees-by-2025",
-          "snippet": "Starbucks Coffee Co., Seattle, announced that it will ensure that 100 million healthy coffee trees get into the hands of coffee farmers that need them by 2025.",
-          "date": "lun., 17 avr. 2017 23:54:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "2020 State of the Beverage Industry: Ready to drink coffee sees most ...",
-          "link": "https://www.bevindustry.com/articles/93229-state-of-the-beverage-industry-ready-to-drink-coffee-sees-most-growth",
-          "snippet": "The coffee category continues to boom, with growth in all segments. The ready-to-drink category saw the highest percentage of growth compared to the prior year, but single-cup coffee pods are one of the categories experiencing the highest sales.",
-          "date": "mar., 23 juin 2020 23:57:00 GMT"
+          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
+          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
+          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Actualité politique marquée par les réflexions autour de la stratégie du Rassemblement national en vue de 2027.\n- Décisions judiciaires et mobilisations citoyennes fortes contre le racisme et les discriminations.\n- Préoccupations sociales et sociétales persistantes, notamment autour du logement et des faits divers nationaux.\n- Poursuite de la guerre en Ukraine et actualité internationale marquée par des intempéries en Amérique latine.",
+      "summary": "- Économie et patrimoine : La fermeture prochaine du BHV à Paris après 170 ans d'histoire et la persistance des tensions tendues dans les hôpitaux français.\n- Géopolitique et sécurité : Des failles de sécurité russes révélées via des applications sportives, tandis que l'Europe renforce ses frontières à l'Est.\n- International : Intensification des frappes au Liban et incidents de drones en Moldavie.\n- Faits divers et société : L'inquiétude grandit autour de la disparition inexpliquée d'une adolescente en Meurthe-et-Moselle.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
-          "snippet": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
-          "date": "Sat, 26 Dec 2026 06:00:08 +0100"
+          "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+          "snippet": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
+          "date": "Sun, 27 Dec 2026 10:56:13 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
-          "link": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
-          "snippet": "La justice considère notamment que ce site utilise des indicateurs subjectifs, et présente les étrangers résidant en France \"d'une manière extrêmement négative\". L'administrateur dénonce un jugement de censure.",
-          "date": "Sat, 26 Dec 2026 12:51:55 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "\"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin",
-          "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Partie il y a plus d'un mois de Marseille, la \"marche pour le vivre ensemble\" lancée après l'attentat raciste dans les Yvelines, se termine dimanche à Trappes.",
-          "date": "Sat, 26 Dec 2026 11:03:31 +0100"
+          "title": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement",
+          "link": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patients.",
+          "date": "Sun, 27 Dec 2026 11:03:43 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Quand des locataires quittent leur logement de peur d’une expulsion et se retrouvent sans solution durable",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/26/quand-des-locataires-quittent-leur-logement-de-peur-d-une-expulsion-et-se-retrouvent-sans-solution-durable_6825492_3224.html",
-          "snippet": "Sous la menace de propriétaires agissant hors de toute procédure judiciaire, des ménages partent volontairement et se replient sur des hébergements provisoires qui peuvent durer, sans que les associations parviennent toujours à les suivre.",
-          "date": "Sat, 26 Dec 2026 12:00:10 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-          "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
-          "snippet": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte.",
-          "date": "Sat, 26 Dec 2026 13:13:07 +0100"
+          "title": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
+          "link": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+          "snippet": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les déplacements et les lieux de villégiature du chef",
+          "date": "Sun, 27 Dec 2026 12:00:13 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-          "snippet": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
-          "date": "Sat, 26 Dec 2026 10:00:10 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
-          "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
-          "snippet": "La Russie a frappé Kiev avec des missiles, une heure après la fin de la trêve de Noël, selon le maire de la capitale, Vitali Klitschko, qui affirme que ces bombardements ont coupé l’approvisionnement en eau dans une grande partie de la ville.",
-          "date": "Sat, 26 Dec 2026 12:49:57 +0100"
+          "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
+          "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
+          "snippet": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
+          "date": "Sun, 27 Dec 2026 05:30:10 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-          "snippet": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
-          "date": "Sat, 26 Dec 2026 12:10:01 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-          "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-          "snippet": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres.",
-          "date": "Sat, 26 Dec 2026 06:00:39 +0100"
+          "title": "Liban : Beyrouth fait état d'une \"série de frappes\" hors du périmètre défini par l'avertissement israélien",
+          "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
+          "snippet": "L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone.",
+          "date": "Sun, 27 Dec 2026 13:32:02 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
-          "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain.",
-          "date": "Sat, 26 Dec 2026 12:52:13 +0100"
+          "title": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.",
+          "date": "Sun, 27 Dec 2026 12:36:14 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
+          "snippet": "Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.",
+          "date": "Sun, 27 Dec 2026 12:00:20 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
+          "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]",
+          "snippet": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale à Bauzemont jeudi à 2h50.",
+          "date": "Sun, 27 Dec 2026 12:31:17 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
+          "link": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le portier italien des Skyblues, auteur d'une nouvelle bévue, samedi, contre Newcastle, traverse une passe compliquée.",
+          "date": "Sun, 27 Dec 2026 12:07:07 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "La langue française, hôte de mots venus de l’Antiquité sans qu’on le sache",
+          "link": "https://www.lemonde.fr/la-matinale/article/2026/12/27/la-langue-francaise-hote-de-mots-venus-de-l-antiquite-sans-qu-on-le-sache_6825559_4866763.html",
+          "snippet": "Le dernier dimanche de chaque mois, le service Correction du « Monde » propose sa sélection de curiosités, de trésors et de perles du français. Place, cette fois, à des mots dont l’origine antique passe totalement inaperçue.",
+          "date": "Sun, 27 Dec 2026 05:00:12 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Reprise des frappes russes en Ukraine suite à la fin du cessez-le-feu.\n- Une attaque de Boko Haram au Tchad cause la mort de 56 militaires.\n- Violences politiques persistantes au Bangladesh et crise climatique majeure au Pérou.\n- Perturbations météorologiques majeures aux États-Unis et en Europe pour les fêtes de fin d'année.",
+      "summary": "- Escalade militaire au Moyen-Orient marquée par des funérailles suite à une frappe israélienne contre un chef du Hezbollah et de violents heurts à Tel-Aviv.\n- Tensions géopolitiques accrues entre les États-Unis et Cuba sur fond d'observation navale et de déclarations diplomatiques.\n- Incidents de sécurité majeurs impliquant des frappes de missiles houthis en Arabie saoudite et une violation d'espace aérien en Finlande.\n- Annonces économiques et sociales notables concernant l'ouverture des États-Unis aux travailleurs étrangers et des réformes au Malawi.",
       "articles": [
         {
-          "source": "BBC News World",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "snippet": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-          "date": "Sat, 26 Dec 2026 09:35:19 GMT"
-        },
-        {
           "source": "Courrier International",
-          "title": "Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée",
-          "link": "https://www.courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059",
-          "snippet": "L’armée tchadienne a communiqué un très lourd bilan après un assaut mené par le groupe djihadiste dans la province du Lac, jeudi 24 décembre. Boko Haram a multiplié ses offensives dans cette zone frontalière du Niger, du Nigeria et du Cameroun ces derniers mois.",
-          "date": "Sat, 26 Dec 2026 11:02:19 +0100"
+          "title": "Mort du chef militaire du Hezbollah : “Six mois qu’Israël n’avait pas frappé la région”",
+          "link": "https://www.courrierinternational.com/article/liban-mort-du-chef-militaire-du-hezbollah-six-mois-qu-israel-n-avait-pas-frappe-la-region_298191",
+          "snippet": "Le mouvement chiite libanais a confirmé dimanche 27 décembre la mort de Bilal Abou Issa, après une frappe israélienne survenue la veille dans la banlieue sud de Beyrouth. De nombreux commentateurs estiment que l’événement pourrait rompre la relative accalmie à l’œuvre depuis la signature en juin d’u",
+          "date": "Sun, 27 Dec 2026 11:48:22 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "date": "Sat, 26 Dec 2026 08:34:20 GMT"
+          "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "date": "Sun, 27 Dec 2026 12:53:59 GMT"
         },
         {
           "source": "France 24",
-          "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-          "snippet": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
-          "date": "Sat, 26 Dec 2026 10:53:35 GMT"
+          "title": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+          "snippet": "Les précisions de notre correspondant Stéphane Amar.",
+          "date": "Sun, 27 Dec 2026 11:02:11 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "date": "Sun, 27 Dec 2026 09:13:58 GMT"
         },
         {
           "source": "France 24",
-          "title": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
-          "snippet": "Le bilan de la coulée de boue au Pérou, liée au phénomène climatique El Niño, est monté à 73 morts contre 61 auparavant, a indiqué vendredi une autorité municipale.",
-          "date": "Sat, 26 Dec 2026 10:14:37 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
-          "link": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+          "title": "Cuba : un navire de guerre américain repéré au large de l'île",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
           "snippet": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se multiplient dans la zone, laissant planer la menace d'une inter",
-          "date": "Sat, 26 Dec 2026 11:07:21 GMT"
+          "date": "Sun, 27 Dec 2026 10:53:44 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Japan's defence minister admits failures over soldier's death",
-          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-          "date": "Sat, 26 Dec 2026 05:10:00 GMT"
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "snippet": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "date": "Sun, 27 Dec 2026 08:33:11 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+          "date": "Sun, 27 Dec 2026 12:01:12 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "date": "Sat, 26 Dec 2026 16:48:08 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "En 2027, les États-Unis vont ouvrir davantage leurs portes aux travailleurs étrangers temporaires",
+          "link": "https://www.courrierinternational.com/article/visas-en-2027-les-etats-unis-vont-ouvrir-davantage-leurs-portes-aux-travailleurs-etrangers-temporaires_296020",
+          "snippet": "Bonne nouvelle pour les travailleurs étrangers temporaires : l’administration Trump va presque doubler, l’an prochain, le nombre de visas temporaires H-2B. Cela pourrait permettre aux employeurs américains d’embaucher plus d’étrangers.",
+          "date": "Sun, 27 Dec 2026 12:14:09 +0100"
         },
         {
           "source": "France 24",
-          "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
-          "snippet": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le Midwest, entraînant des milliers d'annulations et retards de vols depuis plusieurs jours.",
-          "date": "Sat, 26 Dec 2026 10:17:12 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "snippet": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-          "date": "Fri, 25 Dec 2026 21:15:05 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Bruce Willis' wife calls for US dementia registry",
-          "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-          "date": "Fri, 25 Dec 2026 21:01:04 GMT"
+          "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+          "snippet": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
+          "date": "Sun, 27 Dec 2026 11:32:26 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Avez-vous bien suivi l’actualité sur “Courrier international” en 2026 ?",
-          "link": "https://www.courrierinternational.com/article/carto-quiz-avez-vous-bien-suivi-l-actualite-sur-courrier-international-en-2026_296170",
-          "snippet": "Dans quel pays les riches entrepreneurs de la tech iront-ils se réfugier en prévision de l’apocalypse ? Où les immigrés cubains s’installent-ils de plus en plus ? Où a eu lieu la plus haute biennale d’art contemporain du monde ? Répondez à ces 16 questions pour tester vos connaissances sur les grand",
-          "date": "Sat, 26 Dec 2026 11:37:52 +0100"
+          "title": "Pour que les adolescentes du Malawi aient “le droit de rêver”",
+          "link": "https://www.courrierinternational.com/diaporama/portfolio-pour-que-les-adolescentes-du-malawi-aient-le-droit-de-rever_292452",
+          "snippet": "Avec cette série intitulée “The Right to Dream”, la photographe sud-africaine Lee-Ann Olwage poursuit au Malawi un projet sur la scolarisation des filles. Pour exposer les obstacles auxquels elles sont confrontées, elle a choisi de mettre l’accent sur la créativité et d’impliquer les adolescentes qu",
+          "date": "Sun, 27 Dec 2026 13:09:02 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "Ma quête du graal en Islande : à la recherche du “seul et unique skyr”",
-          "link": "https://www.courrierinternational.com/article/alimentation-ma-quete-du-graal-en-islande-a-la-recherche-du-seul-et-unique-skyr_295421",
-          "snippet": "Associé à l’Islande, dont il est originaire, le skyr de nos supermarchés n’a pas grand-chose à voir avec la préparation élaborée traditionnellement sur l’île nordique depuis des siècles, raconte “Slate”. Le produit est certes plus savoureux et facile à déguster, souligne le magazine américain, mais ",
-          "date": "Sat, 26 Dec 2026 12:41:46 +0100"
+          "title": "Ce sont les plantes qui pèsent le plus lourd",
+          "link": "https://www.courrierinternational.com/grand-format/infographie-ce-sont-les-plantes-qui-pesent-le-plus-lourd_293572",
+          "snippet": "Sur la Terre, les mammifères sauvages ne représentent qu’une infime partie de la biomasse de l’ensemble du vivant.",
+          "date": "Sun, 27 Dec 2026 11:28:27 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "S’expatrier : partir préparé ou revenir déçu",
-          "link": "https://www.courrierinternational.com/article/temoignages-s-expatrier-partir-prepare-ou-revenir-decu_288395",
-          "snippet": "L’une a quitté l’Allemagne pour le Canada, l’autre l’Utah pour la Thaïlande. Dans l’hebdomadaire allemand “Stern” et sur le site américain “Business Insider”, deux expatriés racontent leur départ. La première s’y est préparée pendant des années, le second a improvisé.",
-          "date": "Sat, 26 Dec 2026 10:07:23 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "La ponctualité est l’un de mes pires défauts",
-          "link": "https://www.courrierinternational.com/article/la-pilule-philosophique-la-ponctualite-est-l-un-de-mes-pires-defauts_269646_1",
-          "snippet": "Coincé dans la salle d’attente du dentiste, l’auteur Juan Tallón décrypte, pour “El Periódico de Catalunya”, la colère noire que lui inspirent les retardataires. Chaque semaine, “Courrier international” vous propose un billet qui soulève des interrogations sur notre condition moderne en s’appuyant s",
-          "date": "Sat, 26 Dec 2026 08:41:07 +0100"
+          "title": "Les 10 articles les plus lus de l’année",
+          "link": "https://www.courrierinternational.com/article/top-2026-les-10-articles-les-plus-lus-de-l-annee_295881",
+          "snippet": "Nous avons publié plus de 10 500 articles en 2026 sur le site de “Courrier international”. Le “fléau” de l’amour moderne, les plus beaux départements français, le blocus du détroit d’Ormuz et la situation en Russie : voici nos dix articles les plus lus.",
+          "date": "Sun, 27 Dec 2026 08:32:10 +0100"
         },
         {
           "source": "France 24",
-          "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-          "snippet": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
-          "date": "Sat, 26 Dec 2026 10:36:46 GMT"
+          "title": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
+          "snippet": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
+          "date": "Sun, 27 Dec 2026 11:38:56 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+          "link": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+          "snippet": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée.",
+          "date": "Sun, 27 Dec 2026 11:17:54 GMT"
         }
       ]
     }
