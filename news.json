@@ -1,50 +1,57 @@
 {
-  "updated_at": "28/12/2026 à 16:09 UTC",
+  "updated_at": "29/12/2026 à 14:51 UTC",
   "categories": {
     "Crypto": {
-      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "summary": "- Renforcement de la répression en Russie avec des peines de prison pour le minage illégal, tandis que la Corée du Sud et le Vietnam assouplissent et structurent leur régulation financière.\n- Menaces réglementaires et institutionnelles majeures pesant sur l'USDT aux États-Unis et transition de Wall Street vers les actions tokenisées.\n- Mouvements notables des acteurs du marché, marqués par l'arrêt des activités crypto d'Artemis après son rachat et les arbitrages financiers de Strategy.\n- Évolution technique du réseau Bitcoin avec une baisse notable de sa difficulté de minage.",
       "articles": [
         {
-          "source": "Journal du Coin",
-          "title": "Bitcoin : la difficulté de minage perd 5,94 % et 2026 devrait finir en baisse, une première",
-          "link": "https://journalducoin.com/actualites/bitcoin-difficulte-minage-baisse-2026-premiere/",
-          "snippet": "La difficulté de minage de Bitcoin a reculé de 5,94 % le 27 décembre. L’année 2026 devrait être la première à se terminer sur une baisse. L’article Bitcoin : la difficulté de minage perd 5,94 % et 2026 devrait finir en baisse, une première est apparu en premier sur Journal du Coin .",
-          "date": "Mon, 28 Dec 2026 10:24:00 +0000"
+          "source": "The Block",
+          "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+          "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+          "snippet": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+          "date": "Tue, 29 Dec 2026 04:36:52 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+          "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+          "snippet": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+          "date": "Tue, 29 Dec 2026 08:12:31 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Que s’est-il passé sur Solana cette année ?",
-          "link": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/",
-          "snippet": "Entre explosion des actions tokenisées, records de transactions et préparation à l'ère post-quantique, Solana (SOL) boucle une année 2026 dense. La blockchain s'est imposée comme l’un des terrains de jeu favoris des émetteurs de produits financiers on-chain, ainsi que des réseaux décentralisés d'inf",
-          "date": "Mon, 28 Dec 2026 10:50:08 +0000"
+          "title": "L'USDT de Tether interdit aux États-Unis dès 2028 ?",
+          "link": "https://cryptoast.fr/usdt-tether-etats-unis-genius-act-juillet-2028/",
+          "snippet": "L’USDT pourrait être retiré de l’offre des plateformes crypto pour leurs clients aux États-Unis à partir du 18 juillet 2028. Pour conserver cet accès, Tether devra remplir les conditions du GENIUS Act. Le groupe a déjà lancé l’USAT, un autre stablecoin conçu pour le marché américain. L’article L'USD",
+          "date": "Tue, 29 Dec 2026 11:42:00 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "XRP : un anonyme veut détruire 24 milliards de $ de tokens de Ripple",
-          "link": "https://cryptoast.fr/xrp-un-anonyme-veut-detruire-24-milliards-de-de-tokens-de-ripple/",
-          "snippet": "Un développeur anonyme propose de détruire les 30,8 milliards de XRP que Ripple garde sous séquestre, soit près d'un tiers de l'offre et environ 24 milliards de dollars. Sur le papier, les validateurs du réseau pourraient le décider sans l'accord de l'entreprise, mais la proposition est très contest",
-          "date": "Mon, 28 Dec 2026 09:03:47 +0000"
+          "title": "Wall Street bascule vers les actions tokenisées dès le premier semestre 2027",
+          "link": "https://cryptoast.fr/wall-street-actions-tokenisees-2027-nasdaq-morgan-stanley/",
+          "snippet": "Les grandes places boursières et institutions bancaires ont bien compris tout l’intérêt de la tokenisation des actifs du monde réel (RWA) sur les blockchains, ouvertes 24h/24 et 7j/7, avec une rapidité et des coûts de transaction nettement meilleurs que ceux de la finance traditionnelle. Dès le prem",
+          "date": "Tue, 29 Dec 2026 10:25:01 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+          "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+          "snippet": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
+          "date": "Mon, 28 Dec 2026 18:45:16 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Bitcoin n'avait jamais connu ça : la difficulté de minage finit l'année en baisse",
-          "link": "https://cryptoast.fr/bitcoin-navait-jamais-connu-ca-la-difficulte-de-minage-finit-lannee-en-baisse/",
-          "snippet": "C'est une première dans l'histoire de Bitcoin : la difficulté de minage va finir l'année plus bas qu'elle ne l'avait commencée, avec une chute de 14,6 %. Ni le krach de 2018 ni l'interdiction du minage en Chine n'avaient eu cet effet. Cette fois, le cours a presque été divisé par deux, et une partie",
-          "date": "Mon, 28 Dec 2026 06:55:36 +0000"
+          "title": "Votre plateforme crypto réclame votre numéro fiscal : que se passe-t-il si vous refusez ?",
+          "link": "https://cryptoast.fr/plateforme-crypto-reclame-numero-fiscal-que-passe-si-refusez/",
+          "snippet": "À l'approche du 1er janvier 2027, Meria, Coinbase et Gate demandent à leurs clients de renseigner ou de confirmer leur numéro fiscal. Refuser peut conduire au blocage de votre compte, sans empêcher le fisc d'être informé de vos opérations, même si vous avez retiré toutes vos cryptomonnaies en 2026. ",
+          "date": "Tue, 29 Dec 2026 12:20:41 +0000"
         },
         {
-          "source": "Cryptoast",
-          "title": "Le nombre de cyberincidents bancaires explose : Bitcoin peut-il servir de plan B ?",
-          "link": "https://cryptoast.fr/90-cyberincidents-bancaires-2026-bitcoin-renforce/",
-          "snippet": "Les banques ont signalé 90 cyberincidents à la Banque centrale européenne en 2026, soit deux fois plus qu’en 2025. Et les attaques contre les banques se multiplient aussi à l'international. Alors que l’intelligence artificielle accélère la découverte de failles, Bitcoin peut-il servir de plan B quan",
-          "date": "Sun, 27 Dec 2026 11:10:30 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Satoshi Nakamoto : ce que révèlent les premiers PDF du livre blanc de Bitcoin",
-          "link": "https://cryptoast.fr/satoshi-nakamoto-pdf-livre-blanc-bitcoin/",
-          "snippet": "Les premiers PDF du livre blanc de Bitcoin pouvaient-ils trahir l’identité de Satoshi Nakamoto ? En examinant trois versions du document, Conor Grogan, enquêteur chez Coinbase, a retrouvé le même dossier temporaire, qui livre certains indices. L’article Satoshi Nakamoto : ce que révèlent les premier",
-          "date": "Sun, 27 Dec 2026 10:18:06 +0000"
+          "source": "The Block",
+          "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+          "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+          "snippet": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+          "date": "Tue, 29 Dec 2026 09:17:57 +0000"
         },
         {
           "source": "The Block",
@@ -54,327 +61,264 @@
           "date": "Mon, 28 Dec 2026 15:58:28 +0000"
         },
         {
-          "source": "The Block",
-          "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-          "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-          "snippet": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-          "date": "Mon, 28 Dec 2026 09:51:23 +0000"
+          "source": "Cryptoast",
+          "title": "La banque nationale suisse publie une étude sur la monnaie quantique",
+          "link": "https://cryptoast.fr/banque-nationale-suisse-monnaie-quantique/",
+          "snippet": "À quoi ressemblerait une monnaie protégée par les lois de la physique quantique ? Dans une étude publiée par la Banque nationale suisse, deux chercheurs imaginent des unités numériques conçues pour résister à la contrefaçon. La banque centrale devrait toutefois vérifier chaque paiement, ce qui exclu",
+          "date": "Tue, 29 Dec 2026 09:58:19 +0000"
         },
         {
-          "source": "The Block",
-          "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-          "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-          "snippet": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-          "date": "Mon, 28 Dec 2026 09:45:58 +0000"
+          "source": "Journal du Coin",
+          "title": "Bitcoin : la difficulté de minage perd 5,94 % et 2026 devrait finir en baisse, une première",
+          "link": "https://journalducoin.com/actualites/bitcoin-difficulte-minage-baisse-2026-premiere/",
+          "snippet": "La difficulté de minage de Bitcoin a reculé de 5,94 % le 27 décembre. L’année 2026 devrait être la première à se terminer sur une baisse. L’article Bitcoin : la difficulté de minage perd 5,94 % et 2026 devrait finir en baisse, une première est apparu en premier sur Journal du Coin .",
+          "date": "Mon, 28 Dec 2026 10:24:00 +0000"
         },
         {
-          "source": "The Block",
-          "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-          "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-          "snippet": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
-          "date": "Mon, 28 Dec 2026 07:01:42 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-          "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-          "snippet": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
-          "date": "Mon, 28 Dec 2026 02:09:09 +0000"
+          "source": "Cryptoast",
+          "title": "Que s'est-il passé sur Bitcoin en 2026 ?",
+          "link": "https://cryptoast.fr/bitcoin-bilan-2026-etf-strategy-minage-quantique/",
+          "snippet": "Le Bitcoin a perdu près de 45 % depuis le début de l’année et les ETF américains au comptant se dirigent vers leur première année de sorties nettes. Dans le même temps, Strategy a ajouté plus de 180 000 BTC à sa trésorerie et le réseau a franchi le cap des 20 millions de bitcoins minés. Retour sur u",
+          "date": "Tue, 29 Dec 2026 10:00:00 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Activité inhabituelle et sujets hors-sujet dominants détectés dans le flux MultiversX aujourd'hui.\n- Présence de multiples publications concernant des sites commerciaux (SAQ), l'électricité (GND) et des jeux de lettres (Scrabble).\n- Absence d'annonces techniques majeures, de mises à jour de protocole ou de partenariats officiels pertinents pour l'écosystème.",
+      "summary": "- Flux d'actualités principalement composé de redirgivalents et de résultats de recherche Microsoft Bing sans lien direct avec une annonce protocolaire majeure.\n- Présence de contenus génériques liés à la création d'images et à des profils communautaires indépendants.\n- Absence d'informations critiques concernant des hardforks ou des mises à jour majeures du réseau MultiversX pour cette période.",
       "articles": [
         {
           "source": "X @MultiversX (Index)",
-          "title": "SAQ : Découvrez la sélection de vins, bières et spiritueux en ligne",
-          "link": "https://www.saq.com/",
-          "snippet": "La SAQ offre l'achat de boissons alcooliques (vins, bières et spiritueux) en magasin au Québec et propose aussi la vente en ligne.",
-          "date": "dim., 27 déc. 2026 21:19:00 GMT"
+          "title": "Bing",
+          "link": "https://www.bing.com/RelatedSearch",
+          "snippet": "Bing",
+          "date": "dim., 27 déc. 2026 21:48:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "SAQ: Discover our selection of wines, beers and spirits online",
-          "link": "https://www.saq.com/en/",
-          "snippet": "The SAQ offers a wide selection of alcoholic beverages (wines, beers and spirits) available in more than 400 stores in Quebec, as well as a large number of products available for online purchase.",
-          "date": "dim., 27 déc. 2026 21:55:00 GMT"
+          "title": "Search - Microsoft Bing",
+          "link": "https://in.bing.com/",
+          "snippet": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
+          "date": "sam., 26 déc. 2026 18:14:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "emploi.saq.com",
-          "link": "https://emploi.saq.com/",
-          "snippet": "Rejoignez notre communauté de talents et découvrez un emploi à votre goût!",
-          "date": "lun., 28 déc. 2026 00:47:00 GMT"
+          "title": "Bing",
+          "link": "https://www.bing.com/version",
+          "snippet": "Bing ... Versions",
+          "date": "mar., 29 déc. 2026 01:29:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "Produits | SAQ.COM",
-          "link": "https://www.saq.com/fr/produits",
-          "snippet": "Découvrez notre sélection de Produits. Livraison à domicile ou à une succursale près de chez vous.",
-          "date": "dim., 27 déc. 2026 11:54:00 GMT"
+          "title": "Guidance for retiring Microsoft Search in Bing for your organization",
+          "link": "https://learn.microsoft.com/en-us/microsoftsearch/retirement-microsoft-search-bing",
+          "snippet": "Even though Microsoft Search in Bing is retired, Microsoft Copilot Search is now available to quickly find relevant results from your organization. Copilot Search is an AI-powered universal search experience optimized for your organization.",
+          "date": "mar., 20 sept. 2022 07:31:00 GMT"
         },
         {
           "source": "X @MultiversX (Index)",
-          "title": "SAQ Inspire program",
-          "link": "https://www.saq.com/en/saqinspire",
-          "snippet": "SAQ Inspire program Note: Information on products displayed on SAQ.COM, such as the vintage or the labelling of bottles, may vary depending on the lots received and may differ from the information on products in stock online and/or in stores. Reduced prices displayed on SAQ.COM do not apply in SAQ D",
-          "date": "dim., 27 déc. 2026 17:23:00 GMT"
+          "title": "Versions antérieures de la façon dont Bing fournit les résultats de ...",
+          "link": "https://support.microsoft.com/fr-fr/bing/past-versions-how-bing-delivers-search-results",
+          "snippet": "Cette page répertorie les versions archivées de Comment Bing fournit les résultats de recherche, les plus récentes en premier. Sélectionnez une version pour afficher son contenu tel qu’il a été publié à cette date.",
+          "date": "mer., 16 déc. 2026 10:19:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Gnd : le principe de la terre en électricité - PagesJaunes.fr",
-          "link": "https://installation-electrique.pagesjaunes.fr/astuce/voir/584169/gnd-le-principe-de-la-terre-en-electricite",
-          "snippet": "Le fil de terre (ground en anglais, d’où le symbole « gnd ») est une brèche que l’on prépositionne en amont du courant afin qu’en cas d’écoulement intempestif, le courant passe d’abord et plutôt par cette brèche que par le corps humain de l’utilisateur, qui fonctionne comme une résistance.",
-          "date": "mar., 08 déc. 2026 15:58:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Fonctionnement de la prise terre GND : comment bien la relier",
-          "link": "https://www.monequerre.fr/fonctionnement-de-la-prise-terre-gnd-comment-bien-la-relier/",
-          "snippet": "La prise terre aussi appelée “ground” (d’où l’abréviation GND) permet de sécuriser un circuit électrique en créant une “brèche” en amont de l’arrivée électrique afin qu’en cas de défaut d’isolation celui qui est en contact avec la liaison ne fasse pas office de résistance électrique.",
-          "date": "ven., 25 déc. 2026 19:34:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Mise à la terre - Ne mêlons pas tout! - CMEQ",
-          "link": "https://www.cmeq.org/entrepreneurs-electriciens/actualites/fiche-dactualite/mise-a-la-terre-ne-melons-pas-tout/",
-          "snippet": "La prise de terre assure un lien de faible impédance à la terre. Le réseau et les pièces métalliques non porteuses de courant sont mis à la terre afin de relier la terre au plan équipotentiel et ainsi réduire au minimum toute différence de potentiel avec la terre.",
-          "date": "mar., 22 déc. 2026 03:39:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Que signifie GND (masse, fil de masse) ? Ce que vous devez savoir",
-          "link": "https://www.pcbasic.com/fr/blog/what_is_gnd.html",
-          "snippet": "GND est communément appelé « terre » ou « fil de terre », un circuit électrique assurant un retour commun du courant électrique ou une connexion directe à la terre. Satisfaire à la nécessité de traduire le concept de GND permet d'éviter les pannes de circuit.",
-          "date": "sam., 26 déc. 2026 04:10:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Terre (électricité) — Wikipédia",
-          "link": "https://fr.wikipedia.org/wiki/Terre_(%C3%A9lectricit%C3%A9)",
-          "snippet": "En électricité, la terre est un concept qui représente le sol (la masse terreuse, d'où son nom) en le considérant comme parfaitement conducteur et, par convention, au potentiel 0 volt.",
-          "date": "sam., 26 déc. 2026 02:37:00 GMT"
+          "title": "Create images with your words - Bing Image Creator comes to the new ...",
+          "link": "https://blogs.microsoft.com/blog/2023/03/21/create-images-with-your-words-bing-image-creator-comes-to-the-new-bing/",
+          "snippet": "Last month we introduced the new AI-powered Bing and Microsoft Edge, your copilot for the web – delivering better search, complete answers, a new chat experience and the ability to create content. Already, we have seen that chat is reinventing how people search with more than 100 million chats to da",
+          "date": "lun., 20 mars 2023 23:59:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Le mot AY est valide au scrabble - 1mot.net",
-          "link": "https://1mot.net/ay",
-          "snippet": "Le mot AY vaut 11 points au scrabble.",
-          "date": "sam., 26 déc. 2026 16:06:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Le mot AY est-il valide dans l'officiel du Scrabble ? ️",
-          "link": "https://scrabble-valide.fr/mot/ay",
-          "snippet": "Vérifiez la liste de synonymes pour le mot AY, ainsi que sa validité au Scrabble en consultant la liste officielle des mots valides",
-          "date": "dim., 27 déc. 2026 11:25:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "AY : Définition, Signification et Synonymes | Le Dictionnaire",
-          "link": "https://www.le-dictionnaire.com/definition/ay",
-          "snippet": "Cette page rassemble une définition claire du mot ay, ses principaux sens en français moderne et, lorsque c’est pertinent, des synonymes, contraires, exemples d’emploi et liens utiles.",
-          "date": "sam., 26 déc. 2026 18:22:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "« Ay » au scrabble : mot valide ? Verdict et points",
-          "link": "https://www.laculturegenerale.com/ay-scrabble-mot-valide-points-ods-anagrammeur/",
-          "snippet": "Vous hésitez à poser ay sur votre grille de Scrabble ? Deux lettres, un Y qui pèse lourd, et pourtant un doute persiste. Ce petit mot mérite qu’on s’y attarde : origine, points, pièges de confusion. Voici le verdict complet.",
-          "date": "ven., 18 déc. 2026 03:08:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Ay : définition et valeur au Scrabble | Dicocitations",
-          "link": "https://www.dicocitations.com/dico-mot-definition/164386/Ay.php",
-          "snippet": "Retrouvez la définition complète, les synonymes, les rimes et les anagrammes du mot Ay. Commune (chef lieu) dans le département 51 (Marne) en région Champagne-Ardenne (France) AY est un mot valide au Scrabble. Le mot ay vaut 11 points au Scrabble. 2 lettres, 2 voyelles et 0 consonne. Détail : A (1) ",
-          "date": "dim., 13 sept. 2026 18:16:00 GMT"
+          "title": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) - X",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pdFVhMEViTTB3ZjFRUlR5T2gwQXM4SHZmYUF2X19GUFp4TXM5dDE1ZXBkdC01TE56RHM5ZC1IUEZCQQ?oc=5",
+          "snippet": "Mon Bitcoin Et Mon Couteau (@BitcoinCouteau) X",
+          "date": "Tue, 25 Jun 2024 11:37:08 GMT"
         }
       ]
     },
     "France": {
-      "summary": "- Escalade des tensions géopolitiques : Donald Trump revendique les frappes à Cuba et menace La Havane de nouvelles représailles.\n- Diplomatie internationale : l'Iran confirme avoir reçu une proposition de négociations directes de la part du vice-président américain J.D. Vance.\n- Enjeux économiques et industriels : débat persistant sur le déclin français et annonce de l'arrivée prochaine d'un paracétamol de fabrication nationale.\n- Faits de société : avancées des enquêtes judiciaires concernant la disparition tragique de Joy Valentin à Nancy et l'accident mortel de manège à La Grande-Motte.",
+      "summary": "- Escalade géopolitique et crise humanitaire majeure à Cuba au centre des préoccupations internationales et du Conseil de sécurité de l'ONU.\n- Révélations sur l'envoi de femmes détenues russes sur le front ukrainien et difficultés économiques structurelles en Chine.\n- Actualité judiciaire et sécuritaire marquée par l'affaire Mouez Kattoursi et l'exil d'Adji Sarr.\n- Faits de société et incidents de transport illustrant les tensions quotidiennes en France.",
       "articles": [
         {
-          "source": "Le Monde",
-          "title": "EN DIRECT, Cuba : Donald Trump menace Cuba d’une nouvelle attaque « dévastatrice » en cas de riposte aux bombardements américains à La Havane",
-          "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html",
-          "snippet": "L’armée américaine a détruit, tôt lundi, une installation militaire et un chantier naval dans le port de La Havane. Lors d’une conférence de presse, lundi après-midi, le président américain a estimé que Cuba servait de « base » aux activités « menaçantes » de puissances étrangères. « Le prétexte uti",
-          "date": "Mon, 28 Dec 2026 16:14:18 +0100"
-        },
-        {
           "source": "Franceinfo",
-          "title": "Frappes américaines sur Cuba : Donald Trump salue un \"succès total\" et menace d'infliger au pays \"des dégâts terribles\"",
-          "link": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
-          "date": "Mon, 28 Dec 2026 16:32:44 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "L'Iran confirme avoir reçu un \"message\" du vice-président américain, J.D. Vance, pour instaurer des négociations directes",
-          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Téhéran a dénoncé une manœuvre relevant de \"la guerre cognitive et psychologique\" et a déploré une démarche \"suggérant que les Américains cherchent la diplomatie alors que l'Iran refuse\", provoquant \"une inversion de la réalité\".",
-          "date": "Mon, 28 Dec 2026 13:46:15 +0100"
+          "title": "A quoi peut servir la réunion du Conseil de sécurité de l’ONU après les frappes américaines sur Cuba ?",
+          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/a-quoi-peut-servir-la-reunion-du-conseil-de-securite-de-l-onu-apres-les-frappes-americaines-sur-cuba_8348303.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Sur le papier, le Conseil de sécurité peut prendre un ensemble de mesures pour maintenir la paix ou réduire les tensions, mais l'organisation risque de se heurter au droit de veto des Etats-Unis, l'un de ses cinq membres permanents.",
+          "date": "Tue, 29 Dec 2026 13:16:02 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "La France à l’heure du déclassement : le « déclin français », une notion aussi vieille que la Révolution française",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-le-declin-francais-une-notion-aussi-vieille-que-la-revolution-francaise_6826065_823448.html",
-          "snippet": "« La peur du déclassement français » (2/10). Le sentiment d’un déclassement du pays des droits de l’homme a pris de multiples formes selon les époques, et s’accentue depuis les années 1980.",
-          "date": "Mon, 28 Dec 2026 16:00:10 +0100"
+          "title": "EN DIRECT, Cuba : « La situation humanitaire est réellement catastrophique. Les habitants manquent de tout : d’électricité, d’essence, de médicaments, d’aliments, d’eau »",
+          "link": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
+          "snippet": "Deux jours après l’attaque des Etats-Unis contre une infrastructure militaire à La Havane, posez vos questions à Angeline Montoya, spécialiste de l’Amérique latine au service International du « Monde ». Elle y répondra à partir de 15 heures.",
+          "date": "Tue, 29 Dec 2026 13:11:27 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
-          "snippet": "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont rarement confiés à des militants issus des caté",
-          "date": "Mon, 28 Dec 2026 06:30:08 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Usine en Isère, accord avec les laboratoires... Ce qu'il faut savoir sur le paracétamol \"Made in France\" commercialisé dès juillet 2027",
-          "link": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Lundi 28 décembre, le ministère de l’Industrie a annoncé que les premières boîtes de paracétamol \"Made in France\" arriveront dans les pharmacies en juillet 2027. Le principe actif proviendra de la nouvelle usine de Roussillon, en Isère. Un projet décidé en 2020 pour relancer la production de médicam",
-          "date": "Mon, 28 Dec 2026 13:03:45 +0100"
+          "title": "Comment la Russie a envoyé des femmes détenues au front : « Même en prison, nous avions plus de droits qu’ici… »",
+          "link": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+          "snippet": "Le média russe indépendant « Viorstka » révèle que, dès 2024, l’armée russe a expérimenté un programme de recrutement de femmes dans les colonies pénitentiaires. Envoyées près de la première ligne de combat, ces ex-prisonnières sont confrontées aux violences sexuelles, aux menaces de mort et à l’imp",
+          "date": "Tue, 29 Dec 2026 07:00:02 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Dans le Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-          "snippet": "Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd. C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne devrait importer plus de machines industrielles de Chine qu’elle n’en a exportées.",
-          "date": "Mon, 28 Dec 2026 13:38:29 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
-          "link": "https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Agée de sept ans, la victime a été prise en charge en urgence par le CHU de Montpellier, où elle a succombé à ses blessures. Des gardes à vue sont en cours, a fait savoir le parquet.",
-          "date": "Mon, 28 Dec 2026 13:49:48 +0100"
+          "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+          "snippet": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
+          "date": "Tue, 29 Dec 2026 15:00:05 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
-          "snippet": "L’adolescente avait disparu dans la nuit du 23 au 24 décembre de son domicile de Bauzemont, un village proche de Nancy.",
-          "date": "Mon, 28 Dec 2026 15:03:04 +0100"
+          "title": "Adji Sarr, poussée à fuir le Sénégal après avoir accusé Ousmane Sonko de viol, poursuit son combat en exil : « Les juges m’ont sacrifiée pour que la paix revienne »",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/29/adji-sarr-poussee-a-fuir-le-senegal-apres-avoir-accuse-ousmane-sonko-de-viol-poursuit-son-combat-en-exil-les-juges-m-ont-sacrifiee-pour-que-la-paix-revienne_6826260_3212.html",
+          "snippet": "Après un procès en 2023 contre l’homme politique Ousmane Sonko, alors condamné pour « corruption de la jeunesse », Adji Sarr, menacée de mort, est contrainte de s’exiler dans l’urgence. Depuis la Suisse, elle revient sur son exfiltration du pays et sa bataille pour que son affaire soit rejugée.",
+          "date": "Tue, 29 Dec 2026 15:00:20 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
-          "link": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
-          "snippet": "L'adolescente avait quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. \"La thèse de l’accident reste l’hypothèse la plus vraisemblable à cette heure\", a affirmé le parquet lundi.",
-          "date": "Mon, 28 Dec 2026 15:45:14 +0100"
+          "title": "Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?",
+          "link": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]",
+          "snippet": "L'un des plus importants narcotrafiquants français a été remis en liberté surveillée après une erreur de juges, le 10 décembre. Bien qu'équipé d'un bracelet électronique, il a disparu depuis le 26 décembre.",
+          "date": "Tue, 29 Dec 2026 15:11:11 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
+          "link": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les analyses complémentaires permettront de \"confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille\", annonce le parquet de Nancy.",
+          "date": "Tue, 29 Dec 2026 15:28:54 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "\"Des heures et des heures sans la clim, sans les toilettes\" : des passagers bloqués toute la nuit dans un TGV",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/des-heures-et-des-heures-sans-la-clim-sans-les-toilettes-des-passagers-bloques-toute-la-nuit-dans-un-tgv_8348561.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Ce mardi 29 décembre, les trains vers le sud-est affichent jusqu'à trois heures de retard. Des passagers ont passé la nuit entière dans un TGV sans chauffage ni toilettes. Parti lundi à 18 heures de Paris, le train est arrivé à Toulon à 6 heures du matin.",
+          "date": "Tue, 29 Dec 2026 13:46:22 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "« Qui est l’imposteur ? », « Jure c’est à toi », « Qui des 30 ? »… : comment le « concept », format roi de YouTube, séduit aujourd’hui la télévision",
+          "link": "https://www.lemonde.fr/pixels/article/2026/12/29/qui-est-l-imposteur-jure-c-est-a-toi-qui-des-30-comment-le-concept-format-roi-de-youtube-seduit-aujourd-hui-la-television_6826252_4408996.html",
+          "snippet": "Ces vidéos enregistrent des records d’audience. A tel point que des sociétés de production, en France et à l’étranger, en rachètent désormais les droits d’adaptation.",
+          "date": "Tue, 29 Dec 2026 14:00:09 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "La série \"Harry Potter à l'école des sorciers\" bat tous les records d'audience sur HBO Max",
+          "link": "https://www.franceinfo.fr/culture/series/la-serie-harry-potter-a-l-ecole-des-sorciers-bat-tous-les-records-d-audience-sur-hbo-max_8348552.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les chiffres de lancement pulvérisent le précédent record détenu par \"House of the Dragon\" depuis 2022.",
+          "date": "Tue, 29 Dec 2026 13:39:52 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Escalade militaire majeure à Cuba suite aux frappes américaines revendiquées par Donald Trump, provoquant de vives réactions internationales.\n- Tournant politique en Serbie avec la victoire déclarée du mouvement étudiant lors de l'élection présidentielle.\n- Succès militaire ukrainien revendiqué par Volodymyr Zelensky utilisant des armements exclusivement nationaux contre la Russie.\n- Actualité internationale marquée également par des tensions géopolitiques en Asie et des enjeux technologiques et sanitaires mondiaux.",
+      "summary": "- Escalade des tensions géopolitiques autour de Cuba suite à des frappes américaines et réactions politiques internes.\n- Intensification du conflit en Ukraine marquée par des frappes russes continues et des incidents frontaliers aériens.\n- Évolutions diplomatiques et sécuritaires notables au Sahel, en Asie du Sud et en Afrique centrale.",
       "articles": [
         {
-          "source": "France 24",
-          "title": "🔴 Cuba en direct : l'objectif militaire a été \"atteint\" selon Trump qui avertit contre toute riposte",
-          "link": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
-          "snippet": "",
-          "date": "Mon, 28 Dec 2026 15:27:40 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Frappes américaines à Cuba : à Miami, les Cubains de Floride exultent",
-          "link": "https://www.courrierinternational.com/video/video-frappe-americaine-les-cubains-de-miami-exultent-ceux-de-la-havane-sont-incredules_298490",
-          "snippet": "Des centaines de personnes, majoritairement issues de la diaspora cubaine, se sont rassemblées à Miami pour célébrer l’attaque américaine sur La Havane. Retour en vidéo.",
-          "date": "Mon, 28 Dec 2026 16:39:38 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Intervention américaine à Cuba : “On n’apporte pas la liberté et la prospérité avec des bombes”",
-          "link": "https://www.courrierinternational.com/article/vu-d-europe-intervention-americaine-a-cuba-on-n-apporte-pas-la-liberte-et-la-prosperite-avec-des-bombes_298489",
-          "snippet": "La presse européenne voit d’un mauvais œil la “frappe de précision” menée par les États-Unis sur le port de La Havane. Pour nombre de journaux du Vieux Continent, cette action militaire confirme que Washington entend imposer sa domination en ne prenant en compte ni ses alliés ni le droit internation",
-          "date": "Mon, 28 Dec 2026 17:02:08 +0100"
+          "source": "BBC News World",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "date": "Tue, 29 Dec 2026 01:41:10 GMT"
         },
         {
           "source": "France 24",
-          "title": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-prise-de-parole-de-donald-trump-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-cuba",
-          "snippet": "Revivez la prise de parole de Donald Trump, président des États-Unis, quelques heures après les frappes américaines sur le port de La Havane, Cuba, ce lundi 28 décembre 2026.",
-          "date": "Mon, 28 Dec 2026 15:44:26 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Avec les frappes à Cuba, Donald Trump cherche une victoire à tout prix ?",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-avec-les-frappes-%C3%A0-cuba-donald-trump-cherche-une-victoire-%C3%A0-tout-prix",
-          "snippet": "Les frappes contre Cuba s'inscrivent dans la stratégie de Donald Trump visant à affirmer la puissance américaine sur le continent. Pour Jean-Paul Palomeros, ancien chef d’état-major de l’armée de l’Air, le président américain cherche à redorer son image auprès de son électorat en obtenant une victoi",
-          "date": "Mon, 28 Dec 2026 14:50:41 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Cuba : la communauté internationale appelle à la désescalade",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-la-communaut%C3%A9-internationale-appelle-%C3%A0-la-d%C3%A9sescalade",
-          "snippet": "Après les frappes américaines contre Cuba, la Russie et la Chine condamnent fermement l'opération et dénoncent une atteinte à la souveraineté cubaine. Le Brésil et l'Afrique du Sud critiquent également Washington, tandis que les Européens appellent à la désescalade et au respect du droit internation",
-          "date": "Mon, 28 Dec 2026 15:42:04 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "snippet": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-          "date": "Mon, 28 Dec 2026 03:10:33 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-          "snippet": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-          "date": "Sun, 27 Dec 2026 23:05:52 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-          "date": "Mon, 28 Dec 2026 10:58:53 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-          "date": "Mon, 28 Dec 2026 03:37:58 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "date": "Mon, 28 Dec 2026 08:29:23 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Ebola en RDC : un centre de santé vandalisé à Beni",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni",
-          "snippet": "🇨🇩 À Beni, dans l’Est de la RDC, des jeunes ont vandalisé samedi un centre de traitement Ebola. Une attaque qui illustre la défiance qui entrave la lutte contre Ebola dans le pays. L'épidémie a déjà fait plus de 7000 morts sur près de 14 000 cas confirmés.",
-          "date": "Mon, 28 Dec 2026 15:00:58 GMT"
+          "title": "Frappes à Cuba : \"Les Cubains ont toujours eu ce fantôme derrière eux\"",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-les-cubains-ont-toujours-eu-ce-fant%C3%B4me-derri%C3%A8re-eux",
+          "snippet": "Des frappes américaines ont touché le port de La Havane, à Cuba, ce lundi 28 décembre. \"Les Cubains ont toujours eu ce fantôme derrière eux\" : celui d'une intervention américaine, explique Pascale Mariani, correspondante de France 24 en Colombie, qui s'est récemment rendue sur l'île.",
+          "date": "Tue, 29 Dec 2026 13:55:45 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "En Indonésie, le pouvoir s’immisce dans les messes de Noël",
-          "link": "https://www.courrierinternational.com/article/politique-en-indonesie-le-pouvoir-s-immisce-dans-les-messes-de-noel_298488",
-          "snippet": "Des représentants du gouvernement et de la police ont profité des messes de Noël pour défendre la politique officielle, suscitant l’indignation de nombreux fidèles. Une pratique dénoncée comme une intrusion du pouvoir dans les lieux de culte, qui relance le débat dans la presse locale sur la liberté",
-          "date": "Mon, 28 Dec 2026 16:26:53 +0100"
+          "title": "Six articles à lire pour comprendre la crise à Cuba",
+          "link": "https://www.courrierinternational.com/article/dans-nos-archives-six-articles-a-lire-pour-comprendre-la-crise-a-cuba_298801",
+          "snippet": "Les frappes menées par les États-Unis sur La Havane lundi 28 décembre sont venues le rappeler : en 2026, le gouvernement Trump a considérablement accentué la pression sur le régime castriste, auquel il espère mettre fin. Voici quelques-uns des articles que “Courrier international” a traduits pour dé",
+          "date": "Tue, 29 Dec 2026 15:15:19 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "En France, les alternatives véganes au foie gras gagnent discrètement du terrain",
-          "link": "https://www.courrierinternational.com/article/vu-du-royaume-uni-en-france-les-alternatives-veganes-au-foie-gras-gagnent-discretement-du-terrain_298392",
-          "snippet": "Encore très prisé lors des fêtes de fin d’année, le foie gras a de plus en plus d’ennemis dans l’Hexagone, notamment chez les défenseurs de la cause animale. Mais des alternatives véganes gagnent en popularité, informe le quotidien britannique “The Times”. Reste que la majorité des Français, tempère",
-          "date": "Mon, 28 Dec 2026 15:48:23 +0100"
+          "title": "Entre deux trêves, l’Ukraine s’attend au pire",
+          "link": "https://www.courrierinternational.com/article/guerre-entre-deux-treves-l-ukraine-s-attend-au-pire_298799",
+          "snippet": "Trois cessez-le-feu ont été conclus entre Kiev et Moscou autour des fêtes. Difficilement respectés, ils offrent un répit fragile à la population sans pour autant annoncer une paix future, relatent les médias ukrainiens.",
+          "date": "Tue, 29 Dec 2026 15:37:04 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts",
+          "link": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
+          "snippet": "La Russie a frappé mardi la ville de Zaporijjia, située près du front en Ukraine. Les frappes ont fait au moins trois morts et huit blessés, selon les déclarations de la police ukrainienne.",
+          "date": "Tue, 29 Dec 2026 14:31:38 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "snippet": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+          "date": "Mon, 28 Dec 2026 20:03:17 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "snippet": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "date": "Tue, 29 Dec 2026 00:02:30 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "L'Algérie se repositionne dans le Sahel",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
+          "snippet": "🇩🇿 Alger réunit les chefs de la diplomatie du Niger et du Tchad après leurs différends. L’objectif : renouer le dialogue et apaiser les tensions au Sahel. Une initiative qui sert aussi ses ambitions sécuritaires et économiques dans la région.",
+          "date": "Tue, 29 Dec 2026 14:15:45 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Pour “El Mundo”, Rosalía est la personnalité de l’année 2026, voire de la décennie",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-pour-el-mundo-rosal-a-est-la-personnalite-de-l-annee-2026-voire-de-la-decennie_298398",
-          "snippet": "Après une année triomphale passée à interpréter sur scène son album “Lux” dans 17 pays, Rosalía est mise à l’honneur par le quotidien espagnol, qui l’a consacrée “personnalité de l’année”. L’occasion pour le titre de décrypter comment la “star mondiale” a déjà “révolutionné la musique” en une décenn",
-          "date": "Mon, 28 Dec 2026 16:50:20 +0100"
+          "title": "Au Gabon, un premier “éloignement” d’étrangers au nom de la souveraineté nationale",
+          "link": "https://www.courrierinternational.com/article/afrique-au-gabon-un-premier-eloignement-d-etrangers-au-nom-de-la-souverainete-nationale_298800",
+          "snippet": "À la suite de l’interpellation de 397 individus en situation irrégulière, Libreville a décidé d’en renvoyer une centaine dans leurs pays d’origine. Des milliers d’autres pourraient être concernés.",
+          "date": "Tue, 29 Dec 2026 15:10:16 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Panne sur l'ISS : troisième sortie spatiale pour achever les réparations",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-panne-sur-l-iss-troisi%C3%A8me-sortie-spatiale-pour-achever-les-r%C3%A9parations",
+          "snippet": "Deux astronautes de la Station spatiale internationale sont sortis dans l'espace mardi 29 décembre pour tenter d'achever la réparation d'un système de refroidissement défectueux du laboratoire de recherche en orbite, la troisième intervention du genre depuis le 24 décembre. Nous en parlons avec notr",
+          "date": "Tue, 29 Dec 2026 13:57:15 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Turquie : un immeuble de 11 étages s'effondre à Istanbul",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
+          "snippet": "Une démolition tourne mal à Istanbul ! Un immeuble de 11 étages s’est effondré le 28 décembre 2026 sur une autoroute à Istanbul, en Turquie, au lieu de s’écrouler latéralement comme prévu lors de sa démolition. Aucun blessé n’a été signalé. En revanche, plusieurs véhicules situés à proximité ont été",
+          "date": "Tue, 29 Dec 2026 13:59:16 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Au Cap-Vert, des transports à prix cassés pour rapprocher les îles",
+          "link": "https://www.courrierinternational.com/article/economie-au-cap-vert-des-transports-a-prix-casses-pour-rapprocher-les-iles_298794",
+          "snippet": "En plafonnant le prix des billets de bateau et d’avion, le gouvernement capverdien entend renforcer la cohésion territoriale de l’archipel. Mais la presse locale s’interroge sur la viabilité financière du dispositif.",
+          "date": "Tue, 29 Dec 2026 14:06:50 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "En 2026, les Sud-Coréens doivent “avoir honte de ne pas avoir honte”",
+          "link": "https://www.courrierinternational.com/article/le-mot-du-jour-en-2026-les-sud-coreens-doivent-avoir-honte-de-ne-pas-avoir-honte_298797",
+          "snippet": "Selon l’hebdomadaire “Kyosu Shinmun”, l’expression “muchijichi” est celle qui résume le mieux l’année 2026 en Corée du Sud. Comme l’indique sa définition, une tare se serait emparée de la société sud-coréenne qui n’éprouve plus de honte face à la corruption, la tricherie ou la fraude.",
+          "date": "Tue, 29 Dec 2026 14:43:30 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "snippet": "One survivor was recovered after the plane came down on Monday, authorities say.",
+          "date": "Tue, 29 Dec 2026 13:52:30 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+          "date": "Tue, 29 Dec 2026 11:19:52 GMT"
         }
       ]
     }
