@@ -1,71 +1,71 @@
 {
-  "updated_at": "30/12/2026 à 13:58 UTC",
+  "updated_at": "31/12/2026 à 14:14 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Explosion des piratages crypto avec des pertes records atteignant 9 milliards de dollars en 2026.\n- Secousses techniques et sécuritaires majeures marquées par la suspension de Bittensor et l'arrêt d'Initia suite à des failles.\n- Pression réglementaire et judiciaire accrue avec le blocage des contrats perpétuels de la CFTC et le maintien de la plainte contre Kalshi.\n- Adoption record pour Bitcoin qui franchit le million de transactions quotidiennes.",
+      "summary": "- Alerte majeure de la NSA sur la vulnérabilité des algorithmes cryptographiques face à l'IA, poussant à une migration urgente vers la sécurité post-quantique.\n- Vitalik Buterin détaille la transition stratégique d'Ethereum vers des portefeuilles résistants aux menaces quantiques.\n- Fermeture de la blockchain Initia après des piratages et transfert du jeton INIT sur Ethereum.\n- Adoption de la loi 'DEATH BETS Act' par Donald Trump interdisant les paris sur la guerre et les assassinats sur les marchés de prédiction.",
       "articles": [
         {
           "source": "The Block",
-          "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-          "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-          "snippet": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
-          "date": "Wed, 30 Dec 2026 09:01:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-          "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-          "snippet": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
-          "date": "Tue, 29 Dec 2026 18:54:26 +0000"
+          "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+          "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+          "snippet": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+          "date": "Thu, 31 Dec 2026 07:42:59 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "Bittensor suspend sa blockchain après des transferts suspects, le wTAO chute de 77 %",
-          "link": "https://cryptoast.fr/bittensor-transferts-suspects-wtao-chute-77-pourcent/",
-          "snippet": "Bittensor a rouvert son réseau après une attaque qui a entraîné des transferts estimés à quelque 38 millions de dollars en TAO. L’équipe annonce avoir corrigé la faille et récupéré une partie des fonds. Sur Ethereum, le wTAO a plongé de 77 % pendant la vague de ventes. L’article Bittensor suspend sa",
-          "date": "Wed, 30 Dec 2026 11:01:49 +0000"
+          "title": "La NSA alerte sur des algorithmes menacés par l’IA, dont certains utilisés par Bitcoin, Ethereum et Solana",
+          "link": "https://cryptoast.fr/nsa-ia-post-quantique-bitcoin-ethereum-solana-algorithmes-vulnerables/",
+          "snippet": "La National Security Agency (NSA) des États-Unis a publié ce 30 décembre 2026 un nouveau communiqué détaillant les algorithmes cryptographiques jugés les plus vulnérables face aux récentes avancées de l’intelligence artificielle (IA). Plusieurs algorithmes utilisés notamment par Bitcoin, Ethereum et",
+          "date": "Thu, 31 Dec 2026 13:55:37 +0000"
         },
         {
           "source": "The Block",
-          "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-          "snippet": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-          "date": "Tue, 29 Dec 2026 16:17:58 +0000"
+          "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "snippet": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+          "date": "Wed, 30 Dec 2026 22:00:42 +0000"
+        },
+        {
+          "source": "Journal du Coin",
+          "title": "Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum",
+          "link": "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
+          "snippet": "Après trois piratages et 6,8 millions de dollars de pertes, Initia arrête sa blockchain. L’INIT migre vers Ethereum au taux de un pour un. L’article Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum est apparu en premier sur Journal du Coin .",
+          "date": "Wed, 30 Dec 2026 12:40:00 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Krach crypto : 2 500 milliards de dollars évaporés depuis le sommet d’octobre 2025",
+          "link": "https://cryptoast.fr/krach-crypto-2500-milliards-perdus-depuis-sommet-bitcoin/",
+          "snippet": "Le marché des cryptomonnaies a perdu près de 2 500 milliards de dollars de capitalisation depuis son sommet d’octobre 2025. Si la menace quantique semble s’être imposée comme le principal moteur récent de la chute, il faut compter en plus une concurrence frontale avec l’intelligence artificielle (IA",
+          "date": "Wed, 30 Dec 2026 21:30:46 +0000"
         },
         {
           "source": "The Block",
-          "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-          "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-          "snippet": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
-          "date": "Wed, 30 Dec 2026 01:07:39 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Bitcoin dépasse pour la première fois le million de transactions en 24 heures",
-          "link": "https://cryptoast.fr/bitcoin-record-million-transactions-24-heures-runes/",
-          "snippet": "Bitcoin a confirmé plus d’un million de transactions en une journée pour la première fois le 28 décembre. Les opérations liées aux Runes ont représenté plus des trois quarts de l’activité, tandis que les frais moyens sont restés autour de 10 centimes de dollar. L’article Bitcoin dépasse pour la prem",
-          "date": "Tue, 29 Dec 2026 17:49:42 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Les 6 conseils pour se préparer à une cyberattaque majeure",
-          "link": "https://cryptoast.fr/cyberattaque-majeure-conseils-preparation/",
-          "snippet": "Que faire si une cyberattaque bloque l’accès à votre compte bancaire ou rend les paiements par carte impossibles ? Cryptoast a interrogé Frédéric Ocana, spécialiste de la cybersécurité, sur les précautions à prendre. Des espèces en petites coupures à la sauvegarde de votre portefeuille crypto, voici",
-          "date": "Wed, 30 Dec 2026 11:52:09 +0000"
+          "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+          "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+          "snippet": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+          "date": "Wed, 30 Dec 2026 22:31:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-          "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-          "snippet": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-          "date": "Tue, 29 Dec 2026 09:17:57 +0000"
+          "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+          "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+          "snippet": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+          "date": "Wed, 30 Dec 2026 19:13:50 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+          "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+          "snippet": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+          "date": "Thu, 31 Dec 2026 09:13:35 +0000"
         },
         {
           "source": "Cryptoast",
-          "title": "20 000 nouveaux bitcoins rattachés à Satoshi ?",
-          "link": "https://cryptoast.fr/bitcoin-satoshi-nakamoto-20000-btc-supplementaires-conor-grogan/",
-          "snippet": "Le chercheur Conor Grogan vient de publier une analyse détaillée sur les premières années de Bitcoin (BTC). Elle attribue à Satoshi Nakamoto environ 1,116 million de BTC, soit plus de 20 000 BTC supplémentaires par rapport aux précédentes estimations publiques qui faisaient consensus jusqu’ici. Un t",
-          "date": "Wed, 30 Dec 2026 10:25:12 +0000"
+          "title": "Aurore Lalucq veut moins de collecte de données après avoir défendu l’inverse pour les cryptos",
+          "link": "https://cryptoast.fr/aurore-lalucq-collecte-donnees-plateformes-crypto/",
+          "snippet": "Après la fuite de données du fisc, Aurore Lalucq appelle les entreprises à collecter moins d’informations. En 2022, l’eurodéputée défendait des obligations de collecte pour les plateformes crypto et avait cosigné un amendement visant à interdire les transferts de ces plateformes vers les portefeuill",
+          "date": "Wed, 30 Dec 2026 14:32:49 +0000"
         },
         {
           "source": "Cryptoast",
@@ -73,266 +73,308 @@
           "link": "https://cryptoast.fr/bitcoin-detenteur-ouvre-103-pieces-physiques-casascius-estimees-50-millions-dollars/",
           "snippet": "Le détenteur d’une quantité visiblement importante de pièces physiques Casascius du Bitcoin est en train d’encaisser sa collection, pour un total actuellement estimé à 103 unités descellées. Une opération qui représente désormais la somme de 50 millions de dollars. L’article Bitcoin : un détenteur o",
           "date": "Wed, 30 Dec 2026 12:15:58 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Le bitcoin repasse au-dessus de 51 000 dollars et fait payer les vendeurs à découvert",
+          "link": "https://cryptoast.fr/bitcoin-51000-dollars-liquidations-vendeurs-decouvert/",
+          "snippet": "Le bitcoin est repassé au-dessus de 51 000 dollars après avoir gagné plus de 6 % en 24 heures. Le rebond, amorcé peu après l’annonce d’un compromis entre développeurs sur le projet Waystone, a entraîné la liquidation de 603 millions de dollars de positions vendeuses sur l’ensemble du marché crypto. ",
+          "date": "Thu, 31 Dec 2026 08:16:47 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Retraite de l'API de recherche Bing planifiée pour 2026 avec des alternatives à anticiper.\n- Fin de support et conseils de transition pour Microsoft Search dans Bing.\n- Tests en cours sur de nouvelles fonctionnalités ergonomiques comme les recherches associées.\n- Analyse des usages et évolution historique des algorithmes de recherche.",
+      "summary": "- Déploiement majeur de quatre versions de protocole sur le mainnet, incluant Spica et Andromeda pour des performances accrues.\n- Accélération des finalités (3x plus rapide) et intégration de nouvelles fonctions sur les smart contracts et transferts ESDT/EGLD.\n- Lancement des fondations Supernova axées sur la précision temporelle et l'indexation à grande échelle.\n- Progression active de la transition vers une cryptographie résistante aux attaques quantiques.",
       "articles": [
         {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Bing Search API Retired: Replacement and Alternatives 2026",
-          "link": "https://parallel.ai/articles/bing-api-comparison",
-          "snippet": "The Bing Search API, including Bing Web Search v7, went offline on August 11, 2025, and developers now choose between Microsoft’s newer grounding and Web IQ products and independent search APIs. This guide covers the current status, how the old Bing parameters map to new endpoints, eight alternative",
-          "date": "mar., 29 déc. 2026 14:29:00 GMT"
+          "source": "X @MultiversX (Index)",
+          "title": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster fin...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83V3FYZFNwVURkWWVoN1U5ajlPaUxET2dEN2g0eHNoZk9WS2E1VkRTNnA4YzJfRl9MNWFDT1FqZ3NkWmtmckFoaVNfY18ydWZiUUhFV21ZNXk4eENVQ0t5aQ?oc=5",
+          "snippet": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster finality – 2× faster cross-shard execut X",
+          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Set...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOUtaNHlwWjIydXZKYWprdG5wdkdCLS15ZjJwZ1g4R1o4X3lmRkU4Qkx6SGFTZ0lrVGRRUDZCelkweU5MVkxQWUhSbEVrNFB1aDkzRnpWYWtNU1Z3SG5XVw?oc=5",
+          "snippet": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Setting up the largest-ever network upgra X",
+          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Post Quantum AI Safe agility is being tested as we speak. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mdVB3UU9qQXJIYXFuYkVrM19ETDVoMU9TT3lPMEQ4aS1JeUxnWVVCc2RHUmE0T29ITm1sbkhrZklPYzBDc0ZtelRxWi1ybThiMnhDR25YM011cnNSWTdkYg?oc=5",
+          "snippet": "Post Quantum AI Safe agility is being tested as we speak. X",
+          "date": "Fri, 18 Dec 2026 16:35:16 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
+          "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
+          "date": "Fri, 04 Dec 2026 17:55:50 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "It has been underway for some time. https://t.co/Nok93fA5Kj - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGZG5iWlRPTEhNcmNzUHdxWjNVbFF0UDVTU2hRYW5yTEpCSjNtaXRYaFV5YThIMjV5RHV2TU5RNk83NkJZOWM5bUNtOHFNeVd3ODh1bG15TkpIWHNTdlhVXw?oc=5",
+          "snippet": "It has been underway for some time. https://t.co/Nok93fA5Kj X",
+          "date": "Fri, 04 Dec 2026 18:07:13 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Guidance for retiring Microsoft Search in Bing for your organization",
-          "link": "https://learn.microsoft.com/en-us/microsoftsearch/retirement-microsoft-search-bing",
-          "snippet": "Even though Microsoft Search in Bing is retired, Microsoft Copilot Search is now available to quickly find relevant results from your organization. Copilot Search is an AI-powered universal search experience optimized for your organization.",
-          "date": "mar., 20 sept. 2022 07:31:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Bing Search Testing Related Searches Based On Your Browsing",
-          "link": "https://www.seroundtable.com/bing-related-searches-based-on-your-browsing-42302.html",
-          "snippet": "Bing is testing showing \"Related searches based on your browsing\" similar to how Google is/was showing this a few months ago. In Bing's test, this is below the Microsoft Ads in the search...",
-          "date": "jeu., 15 oct. 2026 07:08:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Bing Search Tests Zoomable & Sticky Related Searches",
-          "link": "https://www.seroundtable.com/bing-zoomable-sticky-related-searches-39707.html",
-          "snippet": "Microsoft is testing zoomable and sticky related searches in the Bing Search results page.",
-          "date": "ven., 04 juil. 2025 07:48:00 GMT"
+          "title": "Free Video Downloader — Paste a Link, Save MP4 | FileShot",
+          "link": "https://fileshot.io/tools/video-downloader",
+          "snippet": "Free video downloader — paste a watch-page link and save MP4, WEBM, or audio. No account, no watermarks, 1000+ sites.",
+          "date": "mer., 30 déc. 2026 16:51:00 GMT"
         },
         {
           "source": "X @beniaminmincu (Index)",
-          "title": "Bing Related Searches: Usage Analysis - iCrossing",
-          "link": "https://www.icrossing.com/insights/bing-related-searches-usage-analysis",
-          "snippet": "While Bing may never catch up to Google in search engine market share, it has the upper hand when it comes to Related Searches usage. The difference is placement: top-left (where users naturally scan) versus bottom-of-page (where few users scroll).",
-          "date": "mer., 23 déc. 2026 20:48:00 GMT"
+          "title": "Comment télécharger des vidéos depuis n'importe quel site",
+          "link": "https://fr.wikihow.com/t%C3%A9l%C3%A9charger-des-vid%C3%A9os-depuis-n%27importe-quel-site",
+          "snippet": "Comment télécharger des vidéos depuis n'importe quel site. Il n'existe pas de solution toute faite pour enregistrer gratuitement des films diffusés par différents sites web, mais vous pourrez arriver à le faire dans la plupart des cas en...",
+          "date": "ven., 25 déc. 2026 04:32:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Enregistrer une vidéo depuis un lien en MP4 - ScreenApp",
+          "link": "https://screenapp.io/fr/features/video-downloader",
+          "snippet": "Collez un lien depuis YouTube, Vimeo, TikTok, Instagram, Facebook et la plupart des autres liens vidéo publics (Twitch, Loom, Dropbox, Google Drive, Pinterest, X, Threads, Douyin, Kuaishou, Bilibili) via un importateur générique et téléchargez la vidéo traitée au format MP4.",
+          "date": "mar., 29 déc. 2026 21:17:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Service de téléchargement de vidéos gratuit - VEED.IO",
+          "link": "https://www.veed.io/fr-FR/outils/telechargement-video",
+          "snippet": "La plateforme de chargement de vidéos en ligne de VEED vous permet de partager vos vidéos avec votre public sans leur demander de télécharger un quelconque logiciel. Vos spectateurs peuvent regarder votre contenu directement depuis leur navigateur.",
+          "date": "mar., 29 déc. 2026 22:21:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Télécharger 4K Video Downloader + (gratuit) Windows, Mac, Linux - Clubic",
+          "link": "https://www.clubic.com/telecharger-fiche420326-4k-video-downloader.html",
+          "snippet": "Télécharger sur votre disque dur des vidéos depuis YouTube et pleins d'autres plateformes, y comprit celles en 4K !",
+          "date": "mar., 29 déc. 2026 08:52:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Search - Bing Blog | This is a place devoted to giving you deeper ...",
-          "link": "https://blogs.bing.com/search/",
-          "snippet": "This is a place devoted to giving you deeper insight into the news, trends, people and technology behind Bing.",
-          "date": "mar., 29 déc. 2026 05:03:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Past Versions of How Bing Delivers Search Results",
-          "link": "https://support.microsoft.com/en-us/bing/past-versions-how-bing-delivers-search-results",
-          "snippet": "This page lists the archived versions of How Bing Delivers Search Results, newest first. Select a version to view its content as it was published on that date. For the current version, see How Bing delivers search results. Was this information helpful?",
-          "date": "sam., 26 déc. 2026 10:00:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/RelatedSearch",
-          "snippet": "Bing",
-          "date": "dim., 27 déc. 2026 21:48:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Bing",
-          "link": "https://www.bing.com/version",
-          "snippet": "Bing ... Versions",
-          "date": "mar., 29 déc. 2026 01:29:00 GMT"
+          "title": "What Is Ollama? Free Local LLM Tool, Setup and Limits",
+          "link": "https://www.layer3labs.io/guides/ollama-explained",
+          "snippet": "Run ollama pull llama3.2 to download a model to local cache without launching it, or ollama run llama3.2 to pull (if needed) and open an interactive terminal chat. Any local application, script, or editor plugin can then call the model over localhost. The local tool is free and open source under the",
+          "date": "dim., 27 déc. 2026 23:50:00 GMT"
         },
         {
           "source": "X @BitcoinCouteau (Index)",
-          "title": "Microsoft Bing - Wikipedia",
-          "link": "https://en.wikipedia.org/wiki/Microsoft_Bing",
-          "snippet": "Bing offers a broad spectrum of search services, encompassing web, video, image, and map search products, all developed using ASP.NET. The transition from Live Search to Bing was announced by Microsoft CEO Steve Ballmer on May 28, 2009, at the All Things Digital conference in San Diego, California. ",
-          "date": "mar., 29 déc. 2026 11:23:00 GMT"
+          "title": "Installer Ollama sur Windows 11 : guide complet - QuelLLM.fr",
+          "link": "https://quelllm.fr/guide/installer-ollama-windows",
+          "snippet": "Télécharger Ollama pour Windows 11, l'installer, activer le GPU (CUDA) et lancer un premier modèle : le guide pas à pas 2026, avec les erreurs courantes.",
+          "date": "dim., 27 déc. 2026 09:23:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "How to Install Ollama on Windows 11: Complete Setup Guide",
+          "link": "https://mljourney.com/how-to-install-ollama-on-windows-11-complete-setup-guide/",
+          "snippet": "Install Ollama on Windows 11 with step-by-step instructions. Covers download, NVIDIA GPU setup, running your first model, WSL2 option, Open WebUI installation, and common first-run issues.",
+          "date": "mar., 29 déc. 2026 16:16:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Télécharger Ollama pour Windows, Mac, Web, Linux - 01net",
+          "link": "https://www.01net.com/telecharger/intelligence-artificielle/ollama.html",
+          "snippet": "Ollama est un logiciel open source qui permet d'exécuter des modèles de langage (LLM) en local sur votre ordinateur. Télécharger Ollama donne accès à une application de chat ou à…",
+          "date": "jeu., 24 déc. 2026 00:23:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "library - Ollama",
+          "link": "https://ollama.com/library",
+          "snippet": "Browse Ollama's library of models.",
+          "date": "mer., 30 déc. 2026 08:23:00 GMT"
         }
       ]
     },
     "France": {
-      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "summary": "- Emmanuel Macron prononce ses derniers vœux présidentiels à l'heure du bilan et de la quête d'avenir.\n- Marine Le Pen rencontre des difficultés financières pour obtenir un emprunt en vue de la présidentielle de 2027.\n- La tempête Eric place 56 départements en vigilance orange pour vent et pluie-inondation.\n- Le site de Parcoursup est victime d'une cyberattaque revendiquée par le même pirate que celui de l'Assemblée nationale.",
       "articles": [
         {
           "source": "Le Monde",
-          "title": "Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès",
-          "link": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html",
-          "snippet": "La nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention militaire.",
-          "date": "Wed, 30 Dec 2026 06:00:08 +0100"
+          "title": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+          "snippet": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
+          "date": "Thu, 31 Dec 2026 06:00:18 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le président de la République Emmanuel Macron doit présenter ses vœux de fin d'année au soir du réveillon du Nouvel An 2027. Ce seront les derniers après deux quinquennats et l'occasion pour lui de défendre son bilan après dix ans au pouvoir.",
+          "date": "Thu, 31 Dec 2026 11:09:10 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie, selon Moscou",
-          "link": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
-          "snippet": "Trois cent cinquante prisonniers de guerre russes « ont été rapatriés » depuis l’Ukraine et « se trouvent actuellement » en Biélorussie, a annoncé le ministère de la défense russe. « En échange, 350 prisonniers de guerre des forces armées ukrainiennes ont été remis », a-t-il ajouté. La Russie et l’U",
-          "date": "Wed, 30 Dec 2026 14:29:00 +0100"
+          "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "snippet": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
+          "date": "Thu, 31 Dec 2026 14:00:02 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Le difficile retour sur terre des licornes de la tech française",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
-          "snippet": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
-          "date": "Wed, 30 Dec 2026 06:00:20 +0100"
+          "title": "Avec la fin du remboursement de leurs ordonnances en 2027, les médecins non conventionnés s’interrogent sur leur devenir",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/31/avec-la-fin-du-remboursement-de-leurs-ordonnances-en-2027-les-medecins-non-conventionnes-s-interrogent-sur-leur-devenir_6826955_3224.html",
+          "snippet": "La mesure, inscrite dans la loi de financement de la Sécurité sociale pour 2026, met en émoi le millier de professionnels de « secteur 3 », pour moitié des généralistes. Elle interroge aussi le suivi de leurs patients, qui devront assumer le coût des médicaments et examens prescrits.",
+          "date": "Thu, 31 Dec 2026 09:00:03 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html",
-          "snippet": "La démission du cardinal, qui nie les violences, suit sa mise en retrait après la publication de premiers témoignages en juillet. Lors du conclave de mai 2025, il figurait parmi les possibles successeurs au pape François.",
-          "date": "Wed, 30 Dec 2026 13:38:20 +0100"
+          "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+          "snippet": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
+          "date": "Thu, 31 Dec 2026 10:20:45 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
+          "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
+          "date": "Thu, 31 Dec 2026 10:41:32 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
+          "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
+          "date": "Thu, 31 Dec 2026 12:57:48 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
+          "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les îles Kiribati ont été le premier pays à passer à la nouvelle année. Elles ont été suivies par la Nouvelle-Zélande et les Fidji.",
+          "date": "Thu, 31 Dec 2026 13:58:46 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
-          "snippet": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.",
-          "date": "Wed, 30 Dec 2026 12:42:28 +0100"
+          "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+          "snippet": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entretien au « Monde », le sociologue Stefan Aykut.",
+          "date": "Thu, 31 Dec 2026 12:00:20 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, affirme que les drones de son pays n'ont \"à aucun moment\" représenté une menace",
-          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Lundi, quelques heures après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, Cuba avait déjà démenti la présence d'\"armes offensives\".",
-          "date": "Wed, 30 Dec 2026 14:50:13 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
-          "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers\".",
-          "date": "Wed, 30 Dec 2026 13:44:44 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
-          "snippet": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
-          "date": "Wed, 30 Dec 2026 10:10:58 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
-          "link": "https://www.franceinfo.fr/faits-divers/qui-etait-joseph-menconi-visage-du-grand-banditisme-corse-assassine-a-cannes_8349569.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Lié au gang de La Brise de mer, le Bastiais, tué mardi, était mis en cause dans une dizaine d'affaires criminelles. Il comptait de nombreuses condamnations pour des vols à main armée, des évasions et un meurtre.",
-          "date": "Wed, 30 Dec 2026 12:03:46 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Alain Jérôme, figure emblématique de l'émission \"Les Dossiers de l'écran\", est mort à 90 ans",
-          "link": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le journaliste avait animé \"Les Dossiers de l'écran\" de ses débuts sur l'ORTF en 1967 à sa dernière sur Antenne 2 en 1991.",
-          "date": "Wed, 30 Dec 2026 14:47:17 +0100"
+          "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La Russie avait déjà accusé ce matin l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
+          "date": "Thu, 31 Dec 2026 15:09:40 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Escalade tendue autour de Cuba : frappes américaines, promesses de Donald Trump et inquiétudes croissantes de la population locale.\n- Conflit en Ukraine : intensité des combats souterrains et nouvelles frappes meurtulières en amont d'un éventuel cessez-le-feu.\n- Crise humanitaire critique à Gaza, où le lourd bilan humain continue de susciter l'effroi.\n- Cybersécurité : le géant Google ciblé par une attaque ayant touché son code d'IA de pointe.",
+      "summary": "- Tensions géopolitiques majeures : l'Iran met en garde les États-Unis alors que Donald Trump pèse des frappes potentielles, et signe une loi interdisant les voitures chinoises.\n- Conflit en Ukraine : une trêve de Nouvel An semble tenir entre Kiev et Moscou, accompagnée d'un nouvel échange massif de prisonniers.\n- Actualité internationale : une avalanche meurtrière frappe le Cachemire, tandis que le monde célèbre le Nouvel An sur fond d'inquiétudes sanitaires et climatiques.",
       "articles": [
         {
-          "source": "France 24",
-          "title": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ?",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-cubains-sont-ils-toujours-fid%C3%A8les-aux-castro",
-          "snippet": "Les frappes américaines sur Cuba ravivent les tensions entre Washington et La Havane, sur fond de blocus économique imposé à l'île depuis plus de soixante ans. Alors que la crise économique et les pénuries pèsent sur le quotidien des habitants, le régime castriste peut-il toujours compter sur la fid",
-          "date": "Wed, 30 Dec 2026 13:21:01 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
-          "snippet": "Donald Trump a défendu ​mardi soir sa décision d'attaquer Cuba promettant, lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine, d'éradiquer le communisme dans la région et de \"libérer\" l'île caraïbéenne.",
-          "date": "Wed, 30 Dec 2026 12:01:41 GMT"
-        },
-        {
           "source": "BBC News World",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-          "date": "Wed, 30 Dec 2026 07:34:28 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-          "date": "Tue, 29 Dec 2026 21:34:32 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "À Gaza, la barre des 75 000 morts atteinte : “Vous êtes-vous habitués à notre mort ?”",
-          "link": "https://www.courrierinternational.com/article/guerre-a-gaza-la-barre-des-75-000-morts-atteinte-vous-etes-vous-habitues-a-notre-mort_298918",
-          "snippet": "C’est avec le décès, lundi 28 décembre, d’un homme tué par l’armée israélienne alors qu’il franchissait la “ligne jaune” que le nombre de victimes a franchi cette barre symbolique. Et ce, malgré le cessez-le-feu conclu il y a plus d’un an et l’arrivée au pouvoir d’un nouveau gouvernement en Israël.",
-          "date": "Wed, 30 Dec 2026 12:45:12 +0100"
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "date": "Thu, 31 Dec 2026 12:33:17 GMT"
         },
         {
           "source": "France 24",
-          "title": "Ukraine : la bataille souterraine, nouveau visage du front",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
-          "snippet": "En Ukraine, les combats ne se jouent pas seulement dans les tranchées. Sous terre, tunnels et abris sont devenus des positions stratégiques pour les soldats ukrainiens.",
-          "date": "Wed, 30 Dec 2026 12:47:04 GMT"
+          "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
+          "snippet": "Le cessez-le-feu négocié sous l'égide des États-Unis entre l'Ukraine et la Russie à l'occasion de Nouvel An semble globalement respecté jeudi, un rare répit pour la population au lendemain d'échanges de frappes meurtrières entre les deux pays.",
+          "date": "Thu, 31 Dec 2026 13:24:57 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-          "date": "Wed, 30 Dec 2026 13:14:06 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Le Maroc et Israël ouvrent leurs ambassades : vers une normalisation dans “tous les domaines”",
-          "link": "https://www.courrierinternational.com/article/diplomatie-le-maroc-et-israel-ouvrent-leurs-ambassades-vers-une-normalisation-dans-tous-les-domaines_298919",
-          "snippet": "Six ans après les accords d’Abraham, le Maroc et Israël franchissent un cap décisif dans la normalisation de leurs relations, avec l’élévation, en décembre 2026, de leurs missions au rang d’ambassades. Cette coopération se heurte toutefois à une opinion publique marocaine largement hostile à l’État ",
-          "date": "Wed, 30 Dec 2026 13:17:02 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "En Espagne, l’entrée de l’extrême droite dans le gouvernement toujours en suspens",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-en-espagne-l-entree-de-l-extreme-droite-dans-le-gouvernement-toujours-en-suspens_298884",
-          "snippet": "Si Alberto Núñez Feijóo a obtenu le soutien de Vox pour son investiture à la tête du gouvernement espagnol, la formation d’extrême droite n’a toujours pas dit clairement si elle participera au futur exécutif.",
-          "date": "Wed, 30 Dec 2026 13:31:05 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Gemini, l’IA de Google, victime d’une cyberattaque",
-          "link": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
-          "snippet": "Google a révélé qu’un “intrus” avait “exfiltré” des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, ses deux derniers modèles d’intelligence artificielle. L’incident constitue l’un des premiers cas connus d’accès au code d’un modèle développé par une grande entreprise de la tech, soul",
-          "date": "Wed, 30 Dec 2026 13:00:11 +0100"
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "date": "Thu, 31 Dec 2026 11:25:36 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "date": "Wed, 30 Dec 2026 10:47:35 GMT"
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "date": "Thu, 31 Dec 2026 07:20:23 GMT"
         },
         {
-          "source": "Courrier International",
-          "title": "Une année de chaos international vue (et parodiée) par le journal russe “Izvestia”",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-une-annee-de-chaos-international-vue-et-parodiee-par-le-journal-russe-izvestia_298921",
-          "snippet": "De la chute de Nicolás Maduro aux frappes américaines sur Cuba, le quotidien pro-Kremlin “Izvestia” dresse dans son édition du jour un bilan géopolitique de l’année 2026. Ses pages soulignent en particulier le chaos international provoqué par les États-Unis.",
-          "date": "Wed, 30 Dec 2026 14:50:31 +0100"
+          "source": "BBC News World",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+          "date": "Thu, 31 Dec 2026 08:35:33 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "date": "Thu, 31 Dec 2026 13:29:33 GMT"
         },
         {
           "source": "France 24",
-          "title": "\"You can see everything\" : le film peut-il influencer le sort judiciaire d'Elizabeth Holmes ?",
-          "link": "https://www.france24.com/fr/am%C3%A9riques/20261230-you-can-see-everything-elisabeth-holmes-justice-theranos",
-          "snippet": "Elizabeth Holmes, ancienne star de la Silicon Valley qui promettait de révolutionner les tests sanguins avec sa start-up Theranos, fait l'objet d'un documentaire intitulé \"You Can See Everything\" qui rencontre un immense succès. Condamnée à 10 ans de prison, elle tente par tous les moyens d'écourter",
-          "date": "Wed, 30 Dec 2026 13:53:52 GMT"
+          "title": "La Finul au Liban (1978-2026) : près de cinquante ans de maintien de la paix controversé",
+          "link": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu",
+          "snippet": "Le mandat de la Force intérimaire des Nations unies au Liban (Finul) s'achève ce 31 décembre. Établie en 1978 par le Conseil de sécurité pour obtenir un retrait des troupes israéliennes du sud du Liban et rétablir la paix et la sécurité internationales, la Finul a payé un prix élevé pour tenter de c",
+          "date": "Thu, 31 Dec 2026 13:52:11 GMT"
         },
         {
           "source": "France 24",
-          "title": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
-          "snippet": "🇳🇦 À Windhoek, une fondation opère gratuitement des enfants nés avec une fente labio-palatine. En Namibie, cette malformation peut encore les exposer au rejet. Ces soins les aident ainsi à grandir sans être réduits à leur différence.",
-          "date": "Wed, 30 Dec 2026 13:20:46 GMT"
+          "title": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
+          "link": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+          "snippet": "Un mystérieux \"virus du chameau\" se propagerait en Chine, selon des publications vues des millions de fois. En réalité, trois cas de Mers, un virus connu depuis 2012, ont été confirmés, dont un mortel. Plusieurs vidéos censées illustrer cette \"épidémie\" datent par ailleurs de 2020 et de 2022.",
+          "date": "Thu, 31 Dec 2026 12:47:26 GMT"
         },
         {
-          "source": "BBC News World",
-          "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-          "date": "Wed, 30 Dec 2026 13:27:36 GMT"
+          "source": "France 24",
+          "title": "Les célébrations du Nouvel An 2027 à travers le monde",
+          "link": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+          "snippet": "Le Pacifique ouvre le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux quatre coins du monde.",
+          "date": "Thu, 31 Dec 2026 12:25:37 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Après une cyberattaque, pertes record pour le géant australien de la grande distribution Woolworths",
+          "link": "https://www.courrierinternational.com/article/le-chiffre-du-jour-apres-une-cyberattaque-pertes-record-pour-le-geant-australien-de-la-grande-distribution-woolworths_299052",
+          "snippet": "Le numéro 1 de la vente au détail du pays accuse le coup après le piratage informatique qui a exposé les données de 14 millions de clients et l’a contraint à suspendre ses ventes en ligne juste avant les fêtes. Depuis le 8 décembre, le manque à gagner dépasserait le milliard de dollars australiens.",
+          "date": "Thu, 31 Dec 2026 14:20:11 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "“Des chiffres effroyables” : une année d’incendies en Europe revue par “The Independent”",
+          "link": "https://www.courrierinternational.com/une/une-du-jour-des-chiffres-effroyables-une-annee-d-incendies-en-europe-revue-par-the-independent_299051",
+          "snippet": "Le quotidien britannique “The Independent” consacre sa dernière une de l’année, ce 31 décembre, aux incendies et canicules qui ont frappé le continent européen en 2026. Un lourd bilan qui fait craindre des étés de plus en plus éprouvants.",
+          "date": "Thu, 31 Dec 2026 14:54:08 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Le paradoxe des femmes d'extrême droite",
+          "link": "https://www.france24.com/fr/%C3%A9missions/actuelles/20261231-le-paradoxe-des-femmes-d-extr%C3%AAme-droite",
+          "snippet": "Jamais dans l’histoire l’extrême droite n’a été si populaire et ses figures féminines aussi puissantes. Giorgia Meloni est la première femme à diriger le gouvernement italien. En Allemagne, aucune femme n’avait précédé Alice Weidel à la tête de l’AfD. En France, Marine Le Pen incarne un RN à la popu",
+          "date": "Thu, 31 Dec 2026 14:08:24 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "À Montauban, Pedro Sánchez visite la tombe de Manuel Azaña : “Un miroir inconfortable du présent”",
+          "link": "https://www.courrierinternational.com/article/espagne-a-montauban-pedro-sanchez-visite-la-tombe-de-manuel-azana-un-miroir-inconfortable-du-present_299049",
+          "snippet": "Le Premier ministre espagnol, Pedro Sánchez, a rendu hommage, dans le sud de la France, au dernier président de la Seconde République, mort en exil après la fin de la guerre civile. De l’autre côté des Pyrénées, la presse souligne un déplacement chargé de symboles.",
+          "date": "Thu, 31 Dec 2026 14:45:45 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
+          "link": "https://www.courrierinternational.com/article/tendance-avec-les-mog-battles-les-jeunes-hommes-britanniques-jouent-a-celui-qui-se-fera-le-plus-male_299053",
+          "snippet": "Après les batailles d’aura, duels de rue consistant à enchaîner les mouvements de danse jusqu’à obtenir la victoire à l’applaudimètre, la fin de l’année 2026 a vu naître une autre tendance sur les réseaux sociaux. Au Royaume-Uni, des jeunes hommes s’affrontent en contractant les mâchoires lors de “m",
+          "date": "Thu, 31 Dec 2026 13:29:06 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Alexandrie : cette étrange et dangereuse coutume du Nouvel An",
+          "link": "https://www.courrierinternational.com/article/histoire-alexandrie-cette-etrange-et-dangereuse-coutume-du-nouvel-an_299050",
+          "snippet": "Dans la deuxième ville d’Égypte, on rapporte régulièrement des dégâts, voire des blessés, du fait de vaisselle et même d’objets plus volumineux jetés par la fenêtre à minuit pétant. Une tradition locale qui pourrait remonter à la présence des communautés italienne et grecque dans cet ancien haut lie",
+          "date": "Thu, 31 Dec 2026 13:23:00 +0100"
         }
       ]
     }
