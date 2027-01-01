@@ -1,15 +1,22 @@
 {
-  "updated_at": "31/12/2026 à 14:14 UTC",
+  "updated_at": "01/01/2027 à 14:48 UTC",
   "categories": {
     "Crypto": {
-      "summary": "- Alerte majeure de la NSA sur la vulnérabilité des algorithmes cryptographiques face à l'IA, poussant à une migration urgente vers la sécurité post-quantique.\n- Vitalik Buterin détaille la transition stratégique d'Ethereum vers des portefeuilles résistants aux menaces quantiques.\n- Fermeture de la blockchain Initia après des piratages et transfert du jeton INIT sur Ethereum.\n- Adoption de la loi 'DEATH BETS Act' par Donald Trump interdisant les paris sur la guerre et les assassinats sur les marchés de prédiction.",
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
       "articles": [
         {
-          "source": "The Block",
-          "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-          "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-          "snippet": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
-          "date": "Thu, 31 Dec 2026 07:42:59 +0000"
+          "source": "Journal du Coin",
+          "title": "Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre",
+          "link": "https://journalducoin.com/actualites/bittensor-piratage-portefeuilles-19-incidents-arisk/",
+          "snippet": "Arisk relie les portefeuilles du pirate de Bittensor à 19 incidents depuis septembre. Chainalysis a repéré une erreur de 1,78 million de dollars. L’article Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre est apparu en premier sur Journal du Coin .",
+          "date": "Fri, 01 Jan 2027 08:50:00 +0000"
+        },
+        {
+          "source": "Cryptoast",
+          "title": "Ethereum : un chercheur craint le vol de 500 millions de $ d'ici quelques semaines",
+          "link": "https://cryptoast.fr/ethereum-un-chercheur-craint-le-vol-de-500-millions-dollars/",
+          "snippet": "Justin Drake, un chercheur de la Fondation Ethereum, demande aux utilisateurs de Tornado Cash, RAILGUN et Privacy Pools de retirer leurs fonds dès que possible. Il craint une attaque d'ici quelques semaines, mais reconnaît n'avoir aucune preuve à montrer. Faut-il le prendre au sérieux ? L’article Et",
+          "date": "Fri, 01 Jan 2027 08:31:25 +0000"
         },
         {
           "source": "Cryptoast",
@@ -19,362 +26,235 @@
           "date": "Thu, 31 Dec 2026 13:55:37 +0000"
         },
         {
-          "source": "The Block",
-          "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-          "snippet": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
-          "date": "Wed, 30 Dec 2026 22:00:42 +0000"
-        },
-        {
-          "source": "Journal du Coin",
-          "title": "Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum",
-          "link": "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
-          "snippet": "Après trois piratages et 6,8 millions de dollars de pertes, Initia arrête sa blockchain. L’INIT migre vers Ethereum au taux de un pour un. L’article Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum est apparu en premier sur Journal du Coin .",
-          "date": "Wed, 30 Dec 2026 12:40:00 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Krach crypto : 2 500 milliards de dollars évaporés depuis le sommet d’octobre 2025",
-          "link": "https://cryptoast.fr/krach-crypto-2500-milliards-perdus-depuis-sommet-bitcoin/",
-          "snippet": "Le marché des cryptomonnaies a perdu près de 2 500 milliards de dollars de capitalisation depuis son sommet d’octobre 2025. Si la menace quantique semble s’être imposée comme le principal moteur récent de la chute, il faut compter en plus une concurrence frontale avec l’intelligence artificielle (IA",
-          "date": "Wed, 30 Dec 2026 21:30:46 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-          "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-          "snippet": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
-          "date": "Wed, 30 Dec 2026 22:31:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
-          "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-          "snippet": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
-          "date": "Wed, 30 Dec 2026 19:13:50 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-          "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-          "snippet": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-          "date": "Thu, 31 Dec 2026 09:13:35 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Aurore Lalucq veut moins de collecte de données après avoir défendu l’inverse pour les cryptos",
-          "link": "https://cryptoast.fr/aurore-lalucq-collecte-donnees-plateformes-crypto/",
-          "snippet": "Après la fuite de données du fisc, Aurore Lalucq appelle les entreprises à collecter moins d’informations. En 2022, l’eurodéputée défendait des obligations de collecte pour les plateformes crypto et avait cosigné un amendement visant à interdire les transferts de ces plateformes vers les portefeuill",
-          "date": "Wed, 30 Dec 2026 14:32:49 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Bitcoin : un détenteur ouvre 103 pièces physiques Casascius estimées à 50 millions de dollars",
-          "link": "https://cryptoast.fr/bitcoin-detenteur-ouvre-103-pieces-physiques-casascius-estimees-50-millions-dollars/",
-          "snippet": "Le détenteur d’une quantité visiblement importante de pièces physiques Casascius du Bitcoin est en train d’encaisser sa collection, pour un total actuellement estimé à 103 unités descellées. Une opération qui représente désormais la somme de 50 millions de dollars. L’article Bitcoin : un détenteur o",
-          "date": "Wed, 30 Dec 2026 12:15:58 +0000"
-        },
-        {
           "source": "Cryptoast",
           "title": "Le bitcoin repasse au-dessus de 51 000 dollars et fait payer les vendeurs à découvert",
           "link": "https://cryptoast.fr/bitcoin-51000-dollars-liquidations-vendeurs-decouvert/",
           "snippet": "Le bitcoin est repassé au-dessus de 51 000 dollars après avoir gagné plus de 6 % en 24 heures. Le rebond, amorcé peu après l’annonce d’un compromis entre développeurs sur le projet Waystone, a entraîné la liquidation de 603 millions de dollars de positions vendeuses sur l’ensemble du marché crypto. ",
           "date": "Thu, 31 Dec 2026 08:16:47 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+          "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+          "snippet": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+          "date": "Thu, 31 Dec 2026 22:32:13 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+          "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+          "snippet": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+          "date": "Thu, 31 Dec 2026 19:31:02 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+          "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+          "snippet": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+          "date": "Thu, 31 Dec 2026 19:01:38 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+          "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+          "snippet": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+          "date": "Thu, 31 Dec 2026 17:41:02 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+          "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+          "snippet": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, T",
+          "date": "Thu, 31 Dec 2026 17:00:00 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "- Déploiement majeur de quatre versions de protocole sur le mainnet, incluant Spica et Andromeda pour des performances accrues.\n- Accélération des finalités (3x plus rapide) et intégration de nouvelles fonctions sur les smart contracts et transferts ESDT/EGLD.\n- Lancement des fondations Supernova axées sur la précision temporelle et l'indexation à grande échelle.\n- Progression active de la transition vers une cryptographie résistante aux attaques quantiques.",
-      "articles": [
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster fin...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83V3FYZFNwVURkWWVoN1U5ajlPaUxET2dEN2g0eHNoZk9WS2E1VkRTNnA4YzJfRl9MNWFDT1FqZ3NkWmtmckFoaVNfY18ydWZiUUhFV21ZNXk4eENVQ0t5aQ?oc=5",
-          "snippet": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster finality – 2× faster cross-shard execut X",
-          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Set...",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOUtaNHlwWjIydXZKYWprdG5wdkdCLS15ZjJwZ1g4R1o4X3lmRkU4Qkx6SGFTZ0lrVGRRUDZCelkweU5MVkxQWUhSbEVrNFB1aDkzRnpWYWtNU1Z3SG5XVw?oc=5",
-          "snippet": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Setting up the largest-ever network upgra X",
-          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "Post Quantum AI Safe agility is being tested as we speak. - X",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mdVB3UU9qQXJIYXFuYkVrM19ETDVoMU9TT3lPMEQ4aS1JeUxnWVVCc2RHUmE0T29ITm1sbkhrZklPYzBDc0ZtelRxWi1ybThiMnhDR25YM011cnNSWTdkYg?oc=5",
-          "snippet": "Post Quantum AI Safe agility is being tested as we speak. X",
-          "date": "Fri, 18 Dec 2026 16:35:16 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
-          "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
-          "date": "Fri, 04 Dec 2026 17:55:50 GMT"
-        },
-        {
-          "source": "X @MultiversX (Index)",
-          "title": "It has been underway for some time. https://t.co/Nok93fA5Kj - X",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGZG5iWlRPTEhNcmNzUHdxWjNVbFF0UDVTU2hRYW5yTEpCSjNtaXRYaFV5YThIMjV5RHV2TU5RNk83NkJZOWM5bUNtOHFNeVd3ODh1bG15TkpIWHNTdlhVXw?oc=5",
-          "snippet": "It has been underway for some time. https://t.co/Nok93fA5Kj X",
-          "date": "Fri, 04 Dec 2026 18:07:13 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Free Video Downloader — Paste a Link, Save MP4 | FileShot",
-          "link": "https://fileshot.io/tools/video-downloader",
-          "snippet": "Free video downloader — paste a watch-page link and save MP4, WEBM, or audio. No account, no watermarks, 1000+ sites.",
-          "date": "mer., 30 déc. 2026 16:51:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Comment télécharger des vidéos depuis n'importe quel site",
-          "link": "https://fr.wikihow.com/t%C3%A9l%C3%A9charger-des-vid%C3%A9os-depuis-n%27importe-quel-site",
-          "snippet": "Comment télécharger des vidéos depuis n'importe quel site. Il n'existe pas de solution toute faite pour enregistrer gratuitement des films diffusés par différents sites web, mais vous pourrez arriver à le faire dans la plupart des cas en...",
-          "date": "ven., 25 déc. 2026 04:32:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Enregistrer une vidéo depuis un lien en MP4 - ScreenApp",
-          "link": "https://screenapp.io/fr/features/video-downloader",
-          "snippet": "Collez un lien depuis YouTube, Vimeo, TikTok, Instagram, Facebook et la plupart des autres liens vidéo publics (Twitch, Loom, Dropbox, Google Drive, Pinterest, X, Threads, Douyin, Kuaishou, Bilibili) via un importateur générique et téléchargez la vidéo traitée au format MP4.",
-          "date": "mar., 29 déc. 2026 21:17:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Service de téléchargement de vidéos gratuit - VEED.IO",
-          "link": "https://www.veed.io/fr-FR/outils/telechargement-video",
-          "snippet": "La plateforme de chargement de vidéos en ligne de VEED vous permet de partager vos vidéos avec votre public sans leur demander de télécharger un quelconque logiciel. Vos spectateurs peuvent regarder votre contenu directement depuis leur navigateur.",
-          "date": "mar., 29 déc. 2026 22:21:00 GMT"
-        },
-        {
-          "source": "X @beniaminmincu (Index)",
-          "title": "Télécharger 4K Video Downloader + (gratuit) Windows, Mac, Linux - Clubic",
-          "link": "https://www.clubic.com/telecharger-fiche420326-4k-video-downloader.html",
-          "snippet": "Télécharger sur votre disque dur des vidéos depuis YouTube et pleins d'autres plateformes, y comprit celles en 4K !",
-          "date": "mar., 29 déc. 2026 08:52:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "What Is Ollama? Free Local LLM Tool, Setup and Limits",
-          "link": "https://www.layer3labs.io/guides/ollama-explained",
-          "snippet": "Run ollama pull llama3.2 to download a model to local cache without launching it, or ollama run llama3.2 to pull (if needed) and open an interactive terminal chat. Any local application, script, or editor plugin can then call the model over localhost. The local tool is free and open source under the",
-          "date": "dim., 27 déc. 2026 23:50:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Installer Ollama sur Windows 11 : guide complet - QuelLLM.fr",
-          "link": "https://quelllm.fr/guide/installer-ollama-windows",
-          "snippet": "Télécharger Ollama pour Windows 11, l'installer, activer le GPU (CUDA) et lancer un premier modèle : le guide pas à pas 2026, avec les erreurs courantes.",
-          "date": "dim., 27 déc. 2026 09:23:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "How to Install Ollama on Windows 11: Complete Setup Guide",
-          "link": "https://mljourney.com/how-to-install-ollama-on-windows-11-complete-setup-guide/",
-          "snippet": "Install Ollama on Windows 11 with step-by-step instructions. Covers download, NVIDIA GPU setup, running your first model, WSL2 option, Open WebUI installation, and common first-run issues.",
-          "date": "mar., 29 déc. 2026 16:16:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "Télécharger Ollama pour Windows, Mac, Web, Linux - 01net",
-          "link": "https://www.01net.com/telecharger/intelligence-artificielle/ollama.html",
-          "snippet": "Ollama est un logiciel open source qui permet d'exécuter des modèles de langage (LLM) en local sur votre ordinateur. Télécharger Ollama donne accès à une application de chat ou à…",
-          "date": "jeu., 24 déc. 2026 00:23:00 GMT"
-        },
-        {
-          "source": "X @BitcoinCouteau (Index)",
-          "title": "library - Ollama",
-          "link": "https://ollama.com/library",
-          "snippet": "Browse Ollama's library of models.",
-          "date": "mer., 30 déc. 2026 08:23:00 GMT"
-        }
-      ]
+      "summary": "Aucune actualité majeure détectée sur les dernières 36 heures.",
+      "articles": []
     },
     "France": {
-      "summary": "- Emmanuel Macron prononce ses derniers vœux présidentiels à l'heure du bilan et de la quête d'avenir.\n- Marine Le Pen rencontre des difficultés financières pour obtenir un emprunt en vue de la présidentielle de 2027.\n- La tempête Eric place 56 départements en vigilance orange pour vent et pluie-inondation.\n- Le site de Parcoursup est victime d'une cyberattaque revendiquée par le même pirate que celui de l'Assemblée nationale.",
+      "summary": "- Début de la campagne présidentielle 2027 : les candidats adressent leurs vœux sur fond de critiques d'Emmanuel Macron et d'événements politiques majeurs attendus cette année.\n- Intempéries majeures : les Landes et la Gironde en vigilance rouge face à la tempête Eric, avec des mesures de prévention annoncées par le gouvernement.\n- Évolution du marché automobile français en 2026 : nette progression de Tesla et des marques chinoises portée par la transition vers l'électrique.\n- Enjeux de santé publique : association de la réduction du tabac et de l'alcool pour des politiques de prévention renforcées.",
       "articles": [
         {
-          "source": "Le Monde",
-          "title": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
-          "snippet": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
-          "date": "Thu, 31 Dec 2026 06:00:18 +0100"
+          "source": "Franceinfo",
+          "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+          "link": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
+          "date": "Fri, 01 Jan 2027 14:56:47 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
-          "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le président de la République Emmanuel Macron doit présenter ses vœux de fin d'année au soir du réveillon du Nouvel An 2027. Ce seront les derniers après deux quinquennats et l'occasion pour lui de défendre son bilan après dix ans au pouvoir.",
-          "date": "Thu, 31 Dec 2026 11:09:10 +0100"
+          "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+          "link": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+          "date": "Fri, 01 Jan 2027 07:04:13 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
-          "snippet": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-          "date": "Thu, 31 Dec 2026 14:00:02 +0100"
+          "title": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
+          "link": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
+          "snippet": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la p",
+          "date": "Fri, 01 Jan 2027 14:40:34 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+          "link": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+          "date": "Fri, 01 Jan 2027 15:35:10 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Avec la fin du remboursement de leurs ordonnances en 2027, les médecins non conventionnés s’interrogent sur leur devenir",
-          "link": "https://www.lemonde.fr/societe/article/2026/12/31/avec-la-fin-du-remboursement-de-leurs-ordonnances-en-2027-les-medecins-non-conventionnes-s-interrogent-sur-leur-devenir_6826955_3224.html",
-          "snippet": "La mesure, inscrite dans la loi de financement de la Sécurité sociale pour 2026, met en émoi le millier de professionnels de « secteur 3 », pour moitié des généralistes. Elle interroge aussi le suivi de leurs patients, qui devront assumer le coût des médicaments et examens prescrits.",
-          "date": "Thu, 31 Dec 2026 09:00:03 +0100"
+          "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+          "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+          "snippet": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
+          "date": "Fri, 01 Jan 2027 12:45:00 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-          "snippet": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-          "date": "Thu, 31 Dec 2026 10:20:45 +0100"
+          "title": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
+          "link": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
+          "snippet": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
+          "date": "Fri, 01 Jan 2027 10:00:16 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
-          "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
-          "date": "Thu, 31 Dec 2026 10:41:32 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemblée nationale revendique un vol de données",
-          "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
-          "date": "Thu, 31 Dec 2026 12:57:48 +0100"
-        },
-        {
-          "source": "Franceinfo",
-          "title": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
-          "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Les îles Kiribati ont été le premier pays à passer à la nouvelle année. Elles ont été suivies par la Nouvelle-Zélande et les Fidji.",
-          "date": "Thu, 31 Dec 2026 13:58:46 +0100"
+          "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
+          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui \"tenterait de renverser le gouvernement\" des Etats-Unis.",
+          "date": "Fri, 01 Jan 2027 15:33:53 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
-          "snippet": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entretien au « Monde », le sociologue Stefan Aykut.",
-          "date": "Thu, 31 Dec 2026 12:00:20 +0100"
+          "title": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+          "link": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
+          "snippet": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
+          "date": "Fri, 01 Jan 2027 10:00:14 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
+          "link": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
+          "snippet": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur. Un symbole de l’impasse dans laquelle se ",
+          "date": "Fri, 01 Jan 2027 12:30:04 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
-          "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
-          "snippet": "La Russie avait déjà accusé ce matin l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie.",
-          "date": "Thu, 31 Dec 2026 15:09:40 +0100"
+          "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
+          "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
+          "date": "Fri, 01 Jan 2027 13:40:06 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques majeures : l'Iran met en garde les États-Unis alors que Donald Trump pèse des frappes potentielles, et signe une loi interdisant les voitures chinoises.\n- Conflit en Ukraine : une trêve de Nouvel An semble tenir entre Kiev et Moscou, accompagnée d'un nouvel échange massif de prisonniers.\n- Actualité internationale : une avalanche meurtrière frappe le Cachemire, tandis que le monde célèbre le Nouvel An sur fond d'inquiétudes sanitaires et climatiques.",
+      "summary": "- Tensions géopolitiques au Moyen-Orient : de nouvelles frappes israéliennes à Gaza font de nombreuses victimes palestiniennes.\n- Diplomatie et relations internationales : Donald Trump commente la situation à Cuba et évoque l'Iran, tandis que Raúl Castro réagit aux pressions américaines.\n- Sécurité et crises humanitaires : déploiement de militaires ivoiriens en Haïti pour lutter contre les gangs et avalanches isolent le Cachemire.\n- Société et environnement : le Royaume-Uni adopte une loi pionnière sans tabac et la tempête Éric prive des milliers de foyers d'électricité en France.",
       "articles": [
         {
-          "source": "BBC News World",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-          "date": "Thu, 31 Dec 2026 12:33:17 GMT"
-        },
-        {
           "source": "France 24",
-          "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie",
-          "snippet": "Le cessez-le-feu négocié sous l'égide des États-Unis entre l'Ukraine et la Russie à l'occasion de Nouvel An semble globalement respecté jeudi, un rare répit pour la population au lendemain d'échanges de frappes meurtrières entre les deux pays.",
-          "date": "Thu, 31 Dec 2026 13:24:57 GMT"
+          "title": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+          "snippet": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
+          "date": "Fri, 01 Jan 2027 12:47:04 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "snippet": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-          "date": "Thu, 31 Dec 2026 11:25:36 GMT"
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "date": "Fri, 01 Jan 2027 11:03:29 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Pourquoi les États-Unis sont-ils obsédés par Cuba ?",
+          "link": "https://www.courrierinternational.com/explainer/tout-s-explique-pourquoi-les-etats-unis-sont-ils-obsedes-par-cuba_298959",
+          "snippet": "Une longue histoire commune explique l’importance symbolique de l’île aux yeux des Américains et de leurs dirigeants, ainsi que la présence d’une communauté cubaine largement anticastriste, même si cette dernière n’est pas si monolithique.",
+          "date": "Fri, 01 Jan 2027 12:23:07 +0100"
         },
         {
           "source": "BBC News World",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-          "date": "Thu, 31 Dec 2026 07:20:23 GMT"
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "snippet": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "date": "Fri, 01 Jan 2027 10:41:37 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-          "date": "Thu, 31 Dec 2026 08:35:33 GMT"
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+          "date": "Fri, 01 Jan 2027 06:13:43 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+          "snippet": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l",
+          "date": "Fri, 01 Jan 2027 13:12:54 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+          "snippet": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
+          "date": "Fri, 01 Jan 2027 13:27:18 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "La remise en cause de l’espace Schengen, un casse-tête pour les habitants de Schengen",
+          "link": "https://www.courrierinternational.com/article/reportage-la-remise-en-cause-de-l-espace-schengen-un-casse-tete-pour-les-habitants-de-schengen_286005",
+          "snippet": "La commune luxembourgeoise de Schengen, coincée entre l’Allemagne et la France, a donné son nom à l’accord de libre circulation au sein de l’Union européenne. Mais alors que plusieurs États ont rétabli les contrôles aux frontières, la situation tourne au calvaire pour ses habitants, raconte “The Iri",
+          "date": "Fri, 01 Jan 2027 15:17:08 +0100"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Que s’est-il vraiment passé dans le ranch de Jeffrey Epstein au Nouveau-Mexique ?",
+          "link": "https://www.courrierinternational.com/article/enquete-que-s-est-il-vraiment-passe-dans-le-ranch-de-jeffrey-epstein-au-nouveau-mexique_241291_1",
+          "snippet": "Luxueuse et particulièrement isolée, l’immense propriété que détenait le criminel sexuel Jeffrey Epstein dans l’État du Nouveau-Mexique, aux États-Unis, fait enfin l’objet d’une enquête approfondie. Mais il est sans doute trop tard, souligne “The New York Times”.",
+          "date": "Fri, 01 Jan 2027 13:38:01 +0100"
+        },
+        {
+          "source": "France 24",
+          "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
+          "snippet": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
+          "date": "Fri, 01 Jan 2027 13:54:47 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-          "date": "Thu, 31 Dec 2026 13:29:33 GMT"
+          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "date": "Fri, 01 Jan 2027 13:10:09 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Les “weutiir”, les calèches de Dakar qui “résistent à la modernité”",
+          "link": "https://www.courrierinternational.com/article/senegal-les-weutiir-les-caleches-de-dakar-qui-resistent-a-la-modernite_293915",
+          "snippet": "Dans la région de Dakar, on les appelle les « weutiir », déformation wolof de « voiture ». Malgré la hausse du coût de la vie, ce transport hippomobile résiste face aux “taxis-clandos” et aux motos “Jakarta”. Entre héritage colonial, transmission familiale et projets de relocalisation, les cochers t",
+          "date": "Fri, 01 Jan 2027 13:09:13 +0100"
         },
         {
           "source": "France 24",
-          "title": "La Finul au Liban (1978-2026) : près de cinquante ans de maintien de la paix controversé",
-          "link": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu",
-          "snippet": "Le mandat de la Force intérimaire des Nations unies au Liban (Finul) s'achève ce 31 décembre. Établie en 1978 par le Conseil de sécurité pour obtenir un retrait des troupes israéliennes du sud du Liban et rétablir la paix et la sécurité internationales, la Finul a payé un prix élevé pour tenter de c",
-          "date": "Thu, 31 Dec 2026 13:52:11 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
-          "snippet": "Un mystérieux \"virus du chameau\" se propagerait en Chine, selon des publications vues des millions de fois. En réalité, trois cas de Mers, un virus connu depuis 2012, ont été confirmés, dont un mortel. Plusieurs vidéos censées illustrer cette \"épidémie\" datent par ailleurs de 2020 et de 2022.",
-          "date": "Thu, 31 Dec 2026 12:47:26 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Les célébrations du Nouvel An 2027 à travers le monde",
-          "link": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-          "snippet": "Le Pacifique ouvre le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux quatre coins du monde.",
-          "date": "Thu, 31 Dec 2026 12:25:37 GMT"
+          "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+          "snippet": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
+          "date": "Fri, 01 Jan 2027 13:24:19 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Après une cyberattaque, pertes record pour le géant australien de la grande distribution Woolworths",
-          "link": "https://www.courrierinternational.com/article/le-chiffre-du-jour-apres-une-cyberattaque-pertes-record-pour-le-geant-australien-de-la-grande-distribution-woolworths_299052",
-          "snippet": "Le numéro 1 de la vente au détail du pays accuse le coup après le piratage informatique qui a exposé les données de 14 millions de clients et l’a contraint à suspendre ses ventes en ligne juste avant les fêtes. Depuis le 8 décembre, le manque à gagner dépasserait le milliard de dollars australiens.",
-          "date": "Thu, 31 Dec 2026 14:20:11 +0100"
+          "title": "J’ai pris un bain de forêt et redécouvert les bienfaits de la nature sur le bien-être mental",
+          "link": "https://www.courrierinternational.com/article/reportage-j-ai-pris-un-bain-de-foret-et-redecouvert-les-bienfaits-de-la-nature-sur-le-bien-etre-mental_286744",
+          "snippet": "En République tchèque, une reporter de l’hebdomadaire “Respekt” a fait l’expérience d’un bain de forêt dans les environs de Prague, en compagnie d’un sylvothérapeute. Loin d’être une expérience “new age”, cette immersion sensorielle a fait ses preuves dans la prévention ou le traitement de certains ",
+          "date": "Fri, 01 Jan 2027 14:21:11 +0100"
         },
         {
-          "source": "Courrier International",
-          "title": "“Des chiffres effroyables” : une année d’incendies en Europe revue par “The Independent”",
-          "link": "https://www.courrierinternational.com/une/une-du-jour-des-chiffres-effroyables-une-annee-d-incendies-en-europe-revue-par-the-independent_299051",
-          "snippet": "Le quotidien britannique “The Independent” consacre sa dernière une de l’année, ce 31 décembre, aux incendies et canicules qui ont frappé le continent européen en 2026. Un lourd bilan qui fait craindre des étés de plus en plus éprouvants.",
-          "date": "Thu, 31 Dec 2026 14:54:08 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Le paradoxe des femmes d'extrême droite",
-          "link": "https://www.france24.com/fr/%C3%A9missions/actuelles/20261231-le-paradoxe-des-femmes-d-extr%C3%AAme-droite",
-          "snippet": "Jamais dans l’histoire l’extrême droite n’a été si populaire et ses figures féminines aussi puissantes. Giorgia Meloni est la première femme à diriger le gouvernement italien. En Allemagne, aucune femme n’avait précédé Alice Weidel à la tête de l’AfD. En France, Marine Le Pen incarne un RN à la popu",
-          "date": "Thu, 31 Dec 2026 14:08:24 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "À Montauban, Pedro Sánchez visite la tombe de Manuel Azaña : “Un miroir inconfortable du présent”",
-          "link": "https://www.courrierinternational.com/article/espagne-a-montauban-pedro-sanchez-visite-la-tombe-de-manuel-azana-un-miroir-inconfortable-du-present_299049",
-          "snippet": "Le Premier ministre espagnol, Pedro Sánchez, a rendu hommage, dans le sud de la France, au dernier président de la Seconde République, mort en exil après la fin de la guerre civile. De l’autre côté des Pyrénées, la presse souligne un déplacement chargé de symboles.",
-          "date": "Thu, 31 Dec 2026 14:45:45 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
-          "link": "https://www.courrierinternational.com/article/tendance-avec-les-mog-battles-les-jeunes-hommes-britanniques-jouent-a-celui-qui-se-fera-le-plus-male_299053",
-          "snippet": "Après les batailles d’aura, duels de rue consistant à enchaîner les mouvements de danse jusqu’à obtenir la victoire à l’applaudimètre, la fin de l’année 2026 a vu naître une autre tendance sur les réseaux sociaux. Au Royaume-Uni, des jeunes hommes s’affrontent en contractant les mâchoires lors de “m",
-          "date": "Thu, 31 Dec 2026 13:29:06 +0100"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Alexandrie : cette étrange et dangereuse coutume du Nouvel An",
-          "link": "https://www.courrierinternational.com/article/histoire-alexandrie-cette-etrange-et-dangereuse-coutume-du-nouvel-an_299050",
-          "snippet": "Dans la deuxième ville d’Égypte, on rapporte régulièrement des dégâts, voire des blessés, du fait de vaisselle et même d’objets plus volumineux jetés par la fenêtre à minuit pétant. Une tradition locale qui pourrait remonter à la présence des communautés italienne et grecque dans cet ancien haut lie",
-          "date": "Thu, 31 Dec 2026 13:23:00 +0100"
+          "source": "BBC News World",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+          "snippet": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+          "date": "Fri, 01 Jan 2027 11:47:07 GMT"
         }
       ]
     }
