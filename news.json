@@ -1,9 +1,30 @@
 {
-  "updated_at": "01/01/2027 à 14:48 UTC",
+  "updated_at": "02/01/2027 à 13:25 UTC",
   "categories": {
     "Crypto": {
-      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "summary": "- Chute du Bitcoin sous les 47 000 $ et envolée du pétrole suite aux frappes sur l'Iran, impactant les marchés.\n- Blocage persistant du projet de loi historique sur la crypto en Corée du Sud en raison de désaccords majeurs.\n- Risque de piratage massif évalué à 500 millions de dollars sur Ethereum et traçage de 19 récents incidents de sécurité pour Bittensor.\n- Arrivée d'un nouveau Congrès américain sous haute surveillance réglementaire avec Elizabeth Warren et Maxine Waters.",
       "articles": [
+        {
+          "source": "Cryptoast",
+          "title": "Bitcoin chute sous les 47 000 $ après les frappes sur l'Iran, le pétrole s'envole",
+          "link": "https://cryptoast.fr/bitcoin-chute-frappes-iran-petrole-hyperliquid/",
+          "snippet": "Les États-Unis et Israël ont repris leurs frappes sur l'Iran, et Bitcoin est repassé sous les 47 000 dollars dans la nuit. Le guide suprême iranien aurait été tué, mais sa mort n'est pas confirmée. Les Bourses sont fermées jusqu'à lundi, mais le pétrole, l'or et le Nasdaq bougent déjà sur Hyperliqui",
+          "date": "Sat, 02 Jan 2027 07:56:48 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+          "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+          "snippet": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+          "date": "Fri, 01 Jan 2027 23:01:02 +0000"
+        },
+        {
+          "source": "The Block",
+          "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+          "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+          "snippet": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+          "date": "Fri, 01 Jan 2027 18:01:02 +0000"
+        },
         {
           "source": "Journal du Coin",
           "title": "Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre",
@@ -20,241 +41,319 @@
         },
         {
           "source": "Cryptoast",
-          "title": "La NSA alerte sur des algorithmes menacés par l’IA, dont certains utilisés par Bitcoin, Ethereum et Solana",
-          "link": "https://cryptoast.fr/nsa-ia-post-quantique-bitcoin-ethereum-solana-algorithmes-vulnerables/",
-          "snippet": "La National Security Agency (NSA) des États-Unis a publié ce 30 décembre 2026 un nouveau communiqué détaillant les algorithmes cryptographiques jugés les plus vulnérables face aux récentes avancées de l’intelligence artificielle (IA). Plusieurs algorithmes utilisés notamment par Bitcoin, Ethereum et",
-          "date": "Thu, 31 Dec 2026 13:55:37 +0000"
-        },
-        {
-          "source": "Cryptoast",
-          "title": "Le bitcoin repasse au-dessus de 51 000 dollars et fait payer les vendeurs à découvert",
-          "link": "https://cryptoast.fr/bitcoin-51000-dollars-liquidations-vendeurs-decouvert/",
-          "snippet": "Le bitcoin est repassé au-dessus de 51 000 dollars après avoir gagné plus de 6 % en 24 heures. Le rebond, amorcé peu après l’annonce d’un compromis entre développeurs sur le projet Waystone, a entraîné la liquidation de 603 millions de dollars de positions vendeuses sur l’ensemble du marché crypto. ",
-          "date": "Thu, 31 Dec 2026 08:16:47 +0000"
+          "title": "Bitcoin : Les 14 prévisions de Franklin Templeton entre identité de Satoshi et quantique",
+          "link": "https://cryptoast.fr/bitcoin-previsions-2027-franklin-templeton-satoshi-quantique/",
+          "snippet": "L’IA pourrait révéler l’identité de Satoshi Nakamoto en 2027, tandis que plus d’un million de BTC migreraient vers des adresses conçues pour résister aux ordinateurs quantiques. Parmi ses 14 prévisions, Franklin Templeton table aussi sur des fonds monétaires tokenisés dépassant les 50 milliards de d",
+          "date": "Sat, 02 Jan 2027 11:41:36 +0000"
         },
         {
           "source": "The Block",
-          "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-          "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-          "snippet": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
-          "date": "Thu, 31 Dec 2026 22:32:13 +0000"
+          "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+          "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+          "snippet": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+          "date": "Fri, 01 Jan 2027 20:04:02 +0000"
         },
         {
           "source": "The Block",
-          "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-          "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-          "snippet": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
-          "date": "Thu, 31 Dec 2026 19:31:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-          "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-          "snippet": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
-          "date": "Thu, 31 Dec 2026 19:01:38 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-          "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-          "snippet": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
-          "date": "Thu, 31 Dec 2026 17:41:02 +0000"
-        },
-        {
-          "source": "The Block",
-          "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-          "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-          "snippet": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, T",
-          "date": "Thu, 31 Dec 2026 17:00:00 +0000"
+          "title": "Prediction market mania: Where do they go from here?",
+          "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+          "snippet": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+          "date": "Fri, 01 Jan 2027 15:01:02 +0000"
         }
       ]
     },
     "MultiversX": {
-      "summary": "Aucune actualité majeure détectée sur les dernières 36 heures.",
-      "articles": []
-    },
-    "France": {
-      "summary": "- Début de la campagne présidentielle 2027 : les candidats adressent leurs vœux sur fond de critiques d'Emmanuel Macron et d'événements politiques majeurs attendus cette année.\n- Intempéries majeures : les Landes et la Gironde en vigilance rouge face à la tempête Eric, avec des mesures de prévention annoncées par le gouvernement.\n- Évolution du marché automobile français en 2026 : nette progression de Tesla et des marques chinoises portée par la transition vers l'électrique.\n- Enjeux de santé publique : association de la réduction du tabac et de l'alcool pour des politiques de prévention renforcées.",
+      "summary": "- Déploiement majeur des protocoles Spica et Andromeda sur le mainnet, apportant des améliorations significatives de vitesse et de nouvelles fonctionnalités.\n- Annonce des fondations Supernova visant à améliorer la précision temporelle, l'indexation et la finalité des transactions.\n- Transition en cours vers une cryptographie résistante aux attaques quantiques pour sécuriser le réseau.\n- Pistes d'exploration institutionnelles et partenariats potentiels suivis par l'écosystème.",
       "articles": [
         {
-          "source": "Franceinfo",
-          "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
-          "link": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
-          "date": "Fri, 01 Jan 2027 14:56:47 +0100"
+          "source": "X @MultiversX (Index)",
+          "title": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster fin...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83V3FYZFNwVURkWWVoN1U5ajlPaUxET2dEN2g0eHNoZk9WS2E1VkRTNnA4YzJfRl9MNWFDT1FqZ3NkWmtmckFoaVNfY18ydWZiUUhFV21ZNXk4eENVQ0t5aQ?oc=5",
+          "snippet": "Four major protocol releases shipped on mainnet • Spica delivered: – Relayed Transactions v3 – ESDT & EGLD multi-transfers – New Built-in Smart Contract Functions • Andromeda removed finality bottlenecks: – 3× faster finality – 2× faster cross-shard execut X",
+          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
         },
         {
-          "source": "Franceinfo",
-          "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
-          "link": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
-          "date": "Fri, 01 Jan 2027 07:04:13 +0100"
+          "source": "X @MultiversX (Index)",
+          "title": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Set...",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOUtaNHlwWjIydXZKYWprdG5wdkdCLS15ZjJwZ1g4R1o4X3lmRkU4Qkx6SGFTZ0lrVGRRUDZCelkweU5MVkxQWUhSbEVrNFB1aDkzRnpWYWtNU1Z3SG5XVw?oc=5",
+          "snippet": "Supernova foundations • Millisecond-precision time at protocol and VM level • Event indexing and sorting at scale • Faster finality paths and simplified proofs • Tooling assumptions updated ahead of execution changes Setting up the largest-ever network upgra X",
+          "date": "Wed, 31 Dec 2025 08:00:00 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "At MultiversX, the transition to quantum-resistant cryptography is well underway. - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWkpDaFFtV2o4VzJ0UVJiak5yRnNOOWZXbElwU1RSSzNfdW1TT3FRcXZjaC00d3lpMEpHMURUQWV3bHcwdVpFMEl3bk1sazRBU21GNWdZVE5Vd1h4VzNERg?oc=5",
+          "snippet": "At MultiversX, the transition to quantum-resistant cryptography is well underway. X",
+          "date": "Fri, 04 Dec 2026 17:55:50 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "It has been underway for some time. https://t.co/Nok93fA5Kj - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGZG5iWlRPTEhNcmNzUHdxWjNVbFF0UDVTU2hRYW5yTEpCSjNtaXRYaFV5YThIMjV5RHV2TU5RNk83NkJZOWM5bUNtOHFNeVd3ODh1bG15TkpIWHNTdlhVXw?oc=5",
+          "snippet": "It has been underway for some time. https://t.co/Nok93fA5Kj X",
+          "date": "Fri, 04 Dec 2026 18:07:13 GMT"
+        },
+        {
+          "source": "X @MultiversX (Index)",
+          "title": "Adoption, interesting - X",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QenlSQm5vd3pTbzlmM25Oa2c4ZlFsQjlVajVjU3lXSTA0MGhMakhVbnV2djBtb0dvVnNWOVU0ajVrRUMtNmtBZmxSRjUzN2R1QTFTSFdGOHdCTDl3N0RYTQ?oc=5",
+          "snippet": "Adoption, interesting X",
+          "date": "Tue, 08 Dec 2026 14:21:10 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Fannie Mae names Peter Akwaboah as acting CEO",
+          "link": "https://www.housingwire.com/articles/fannie-mae-names-acting-ceo/",
+          "snippet": "Fannie Mae appoints Peter Akwaboah as acting CEO, marking a significant leadership change as current CEO Priscilla Almodovar departs.",
+          "date": "mer., 22 oct. 2025 16:50:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Peter Akwaboah Named Acting CEO Of Fannie Mae – NMP",
+          "link": "https://nationalmortgageprofessional.com/news/peter-akwaboah-named-acting-ceo-fannie-mae",
+          "snippet": "Fannie Mae has announced several changes across its leadership structure, as current Chief Operating Officer Peter Akwaboah has been named to the dual role of acting chief executive officer, replacing outgoing President and CEO Priscilla Almodovar.",
+          "date": "mar., 21 oct. 2025 23:54:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Peter Akwaboah - Fannie Mae",
+          "link": "https://www.fanniemae.com/about-us/fannie-mae-leadership-team/peter-akwaboah",
+          "snippet": "Peter Akwaboah is Fannie Mae's Acting Chief Executive Officer, and Executive Vice President and Chief Operating Officer.",
+          "date": "sam., 19 déc. 2026 01:05:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Fannie Mae Executive Leadership Team",
+          "link": "https://www.fanniemae.com/about-us/fannie-mae-leadership-team",
+          "snippet": "Led by a team of accomplished professionals, Fannie Mae is shaping the future of the housing industry.",
+          "date": "ven., 01 janv. 2027 16:20:00 GMT"
+        },
+        {
+          "source": "X @BitcoinCouteau (Index)",
+          "title": "Fannie Mae - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Fannie_Mae",
+          "snippet": "As Daniel Mudd, then president and CEO of Fannie Mae, testified in 2007, instead the agency's underwriting requirements drove business into the arms of the private mortgage industry who marketed aggressive products without regard to future consequences: [27][28]",
+          "date": "sam., 02 janv. 2027 02:21:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Chief Minister of Telangana - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/Chief_Minister_of_Telangana",
+          "snippet": "The Chief Minister of Telangana is the head of government of the Indian state of Telangana. As per the Constitution of India, the governor of Telangana is the state's de jure head, but de facto executive authority rests with the chief minister, a template applicable to all other Indian states.",
+          "date": "sam., 02 janv. 2027 11:18:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Chief Minister – Government of Telangana",
+          "link": "https://cm.telangana.gov.in/",
+          "snippet": "Hon’ble CM Sri A. Revanth Reddy met Hon’ble Union Railway Minister Sri Ashwini Vaishnaw and sought expediting pending railway projects in Telangana. December 25, 2026 Read More →",
+          "date": "sam., 02 janv. 2027 10:57:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "K. Chandrashekar Rao - Wikipedia",
+          "link": "https://en.wikipedia.org/wiki/K._Chandrashekar_Rao",
+          "snippet": "Kalvakuntla Chandrashekar Rao (born 17 February 1954), commonly known as KCR, is an Indian politician currently representing the Gajwel Assembly constituency and who is first Chief Minister of Telangana who served for almost ten years.",
+          "date": "ven., 01 janv. 2027 22:03:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Telangana Chief Ministers List 2026 - Full CM History - BankBazaar",
+          "link": "https://www.bankbazaar.com/voter-id/chief-ministers-of-telangana.html",
+          "snippet": "Complete list of Chief Ministers of Telangana with tenure, party & constituency details. Check the current Telangana CM and full CM history here.",
+          "date": "sam., 02 janv. 2027 10:57:00 GMT"
+        },
+        {
+          "source": "X @beniaminmincu (Index)",
+          "title": "Anumula Revanth Reddy: Age, Biography, Education, Wife ... - Oneindia",
+          "link": "https://www.oneindia.com/politicians/anumula-revanth-reddy-50579.html",
+          "snippet": "Anumula Revanth Reddy is an Indian politician affiliated with the Indian National Congress. Currently, he is the Chief Minister of Telangana.",
+          "date": "jeu., 22 oct. 2026 12:43:00 GMT"
+        }
+      ]
+    },
+    "France": {
+      "summary": "Synthèse IA indisponible (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}).",
+      "articles": [
+        {
+          "source": "Le Monde",
+          "title": "EN DIRECT, Iran : Téhéran recense près de 100 morts après les bombardements américains et israéliens ; incertitude autour du sort du guide suprême iranien Mojtaba Khamenei",
+          "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
+          "snippet": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains. Le président des Etats-Unis, Donald Trump, doit s’exprimer à 15 heures. Suivez les derniers développements.",
+          "date": "Sat, 02 Jan 2027 14:22:08 +0100"
         },
         {
           "source": "Le Monde",
-          "title": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
-          "link": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
-          "snippet": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la p",
-          "date": "Fri, 01 Jan 2027 14:40:34 +0100"
+          "title": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne, en passant par le Grand-Est, 290 000 foyers toujours privés d’électricité à la mi-journée",
+          "link": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html",
+          "snippet": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
+          "date": "Sat, 02 Jan 2027 13:06:33 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Présidentielle : les sondages prennent-ils trop de place dans la campagne ?",
+          "link": "https://www.lemonde.fr/videos/video/2027/01/02/presidentielle-les-sondages-prennent-ils-trop-de-place-dans-la-campagne_6827464_1669088.html",
+          "snippet": "Et si les sondages biaisaient une élection ? A quatre mois de l’élection présidentielle, les intentions de vote scandent chaque jour la campagne politique et médiatique. Dans ce cinquième épisode du podcast vidéo « L’Heure de la présidentielle », Julie Carriat, journaliste au « Monde », et Mathieu G",
+          "date": "Sat, 02 Jan 2027 08:00:15 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Journalistes matraqués en 2020 : procès requis contre le commissaire S., haut gradé de la Préfecture de police de Paris, pour violences aggravées",
+          "link": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
+          "snippet": "Le parquet demande un procès contre ce fonctionnaire toujours en poste, acteur-clé des réformes du maintien de l’ordre dans la capitale, accusé de violences contre quatre journalistes en marge d’une manifestation, en novembre 2020.",
+          "date": "Sat, 02 Jan 2027 13:37:45 +0100"
+        },
+        {
+          "source": "Le Monde",
+          "title": "Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump",
+          "link": "https://www.lemonde.fr/international/article/2027/01/02/le-ghana-un-pays-tiers-tres-arrangeant-pour-la-politique-d-expulsion-massive-de-l-administration-trump_6827448_3210.html",
+          "snippet": "« Afrique, les expulsés de Trump » (3/4). Depuis la mi-2026, une fois par mois en moyenne, un vol atterrit à l’aéroport international d’Accra, avec à son bord des ressortissants étrangers envoyés par Washington. Malgré la mobilisation de la société civile ghanéenne, ils sont 135, depuis septembre 20",
+          "date": "Sat, 02 Jan 2027 06:00:14 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
-          "link": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
-          "date": "Fri, 01 Jan 2027 15:35:10 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-          "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-          "snippet": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
-          "date": "Fri, 01 Jan 2027 12:45:00 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
-          "link": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
-          "snippet": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
-          "date": "Fri, 01 Jan 2027 10:00:16 +0100"
+          "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins.",
+          "date": "Sat, 02 Jan 2027 14:20:42 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui \"tenterait de renverser le gouvernement\" des Etats-Unis.",
-          "date": "Fri, 01 Jan 2027 15:33:53 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
-          "link": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
-          "snippet": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
-          "date": "Fri, 01 Jan 2027 10:00:14 +0100"
-        },
-        {
-          "source": "Le Monde",
-          "title": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
-          "link": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
-          "snippet": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur. Un symbole de l’impasse dans laquelle se ",
-          "date": "Fri, 01 Jan 2027 12:30:04 +0100"
+          "title": "Guerre au Moyen-Orient : les frappes israélo-américaines ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé",
+          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Le bilan s'est également alourdi dans en Irak où des frappes, imputées aux Etats-Unis et à Israël par la coalition majoritaire au Parlement, ont fait 42 morts et 165 blessés depuis minuit.",
+          "date": "Sat, 02 Jan 2027 14:20:43 +0100"
         },
         {
           "source": "Franceinfo",
-          "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
-          "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
-          "snippet": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
-          "date": "Fri, 01 Jan 2027 13:40:06 +0100"
+          "title": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]",
+          "snippet": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouvelles frappes israélo-américaines du 2 janvier.",
+          "date": "Sat, 02 Jan 2027 12:48:37 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis.",
+          "date": "Sat, 02 Jan 2027 12:33:09 +0100"
+        },
+        {
+          "source": "Franceinfo",
+          "title": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+          "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]",
+          "snippet": "Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février.",
+          "date": "Sat, 02 Jan 2027 11:01:26 +0100"
         }
       ]
     },
     "International": {
-      "summary": "- Tensions géopolitiques au Moyen-Orient : de nouvelles frappes israéliennes à Gaza font de nombreuses victimes palestiniennes.\n- Diplomatie et relations internationales : Donald Trump commente la situation à Cuba et évoque l'Iran, tandis que Raúl Castro réagit aux pressions américaines.\n- Sécurité et crises humanitaires : déploiement de militaires ivoiriens en Haïti pour lutter contre les gangs et avalanches isolent le Cachemire.\n- Société et environnement : le Royaume-Uni adopte une loi pionnière sans tabac et la tempête Éric prive des milliers de foyers d'électricité en France.",
+      "summary": "- Une campagne de frappes massives menée par les États-Unis et Israël en Iran a fait au moins 97 morts et près de 400 blessés, ciblant notamment des sites nucléaires comme celui de Natanz.\n- L'Iran a immédiatement riposté, plaçant la population locale et les Israéliens au cœur d'une escalade militaire majeure qui inquiète la communauté internationale.\n- Cette offensive relance les tensions géopolitiques mondiales et ouvre un bras de fer politique entre le Congrès américain et la Maison-Blanche.\n- En parallèle, les opérations militaires se poursuivent à Gaza avec de nouvelles victimes, tandis que Cuba dénonce des frappes de drones américains.",
       "articles": [
         {
           "source": "France 24",
-          "title": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
-          "snippet": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
-          "date": "Fri, 01 Jan 2027 12:47:04 GMT"
+          "title": "Guerre en Iran : des frappes massives des États-Unis et Israël",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-guerre-en-iran-des-frappes-massives-des-%C3%A9tats-unis-et-isra%C3%ABl",
+          "snippet": "🔴 Israël et les États-Unis ont lancé une attaque massive contre l'Iran ce samedi 2 janvier, à 1 h 30 (heure locale). Les derniers développements ⬆️",
+          "date": "Sat, 02 Jan 2027 12:29:02 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
+          "link": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+          "snippet": "",
+          "date": "Sat, 02 Jan 2027 11:37:54 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Iran : au moins 97 morts dans les frappes israélo-américaines, le site nucléaire de Natanz visé",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-au-moins-97-morts-dans-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-le-site-nucl%C3%A9aire-de-natanz-vis%C3%A9",
+          "snippet": "Les bombardements israélo-américains se poursuivent en Iran, où le ministère iranien de la Santé fait état d’au moins 97 morts et 389 blessés. Le site nucléaire de Natanz figure parmi les cibles de cette nouvelle offensive, qui marque une nouvelle escalade militaire au Moyen-Orient. Explications ave",
+          "date": "Sat, 02 Jan 2027 12:40:21 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-aux-frappes-isra%C3%A9lo-am%C3%A9ricaines-la-population-prise-entre-deux-feux",
+          "snippet": "Alors que les bombardements israélo-américains se poursuivent en Iran, la riposte de Téhéran fait craindre des attaques contre les infrastructures énergétiques du golfe Persique et des perturbations du trafic pétrolier et des exportations de gaz. Comment la population iranienne vit-elle cette nouvel",
+          "date": "Sat, 02 Jan 2027 12:49:51 GMT"
+        },
+        {
+          "source": "France 24",
+          "title": "Face à la riposte iranienne, les Israéliens entre vigilance et sentiment de sécurité",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-face-%C3%A0-la-riposte-iranienne-les-isra%C3%A9liens-entre-vigilance-et-sentiment-de-s%C3%A9curit%C3%A9",
+          "snippet": "Après plusieurs alertes aériennes liées aux tirs de missiles iraniens, un calme relatif règne en Israël. Deux personnes ont été blessées à Jérusalem-Est. Comment les Israéliens réagissent-ils à la reprise des hostilités et à l’ampleur de la riposte iranienne ? Analyse de Claire Duhamel, ancienne cor",
+          "date": "Sat, 02 Jan 2027 12:43:51 GMT"
         },
         {
           "source": "BBC News World",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "snippet": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "date": "Sat, 02 Jan 2027 12:31:31 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "snippet": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+          "date": "Sat, 02 Jan 2027 06:53:12 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Iran : une guerre illégale dont tout le monde sortira perdant",
+          "link": "https://www.courrierinternational.com/article/vu-du-liban-iran-une-guerre-illegale-dont-tout-le-monde-sortira-perdant_299346",
+          "snippet": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l’Iran le 1er janvier. Téhéran a riposté et ciblé les monarchies du Golfe. Le régime des mollahs pourrait aussi activer le Hezbollah et c’est le Liban, une nouvelle fois, qui en paierait le prix, écrit Anthony Samrani dans “l’Orient-le-J",
+          "date": "Sat, 02 Jan 2027 11:57:26 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "date": "Sat, 02 Jan 2027 03:28:53 GMT"
+        },
+        {
+          "source": "Courrier International",
+          "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
+          "link": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062_1",
+          "snippet": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle compte notamment sur l’arme de la résolution contraignante pour empêcher le président d’attaquer de nouveau Cuba, et pour mettre fin à la guerre au Moyen-",
+          "date": "Sat, 02 Jan 2027 12:08:35 +0100"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "snippet": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "date": "Fri, 01 Jan 2027 18:18:02 GMT"
+        },
+        {
+          "source": "BBC News World",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-          "date": "Fri, 01 Jan 2027 11:03:29 GMT"
+          "date": "Fri, 01 Jan 2027 22:20:53 GMT"
         },
         {
           "source": "Courrier International",
-          "title": "Pourquoi les États-Unis sont-ils obsédés par Cuba ?",
-          "link": "https://www.courrierinternational.com/explainer/tout-s-explique-pourquoi-les-etats-unis-sont-ils-obsedes-par-cuba_298959",
-          "snippet": "Une longue histoire commune explique l’importance symbolique de l’île aux yeux des Américains et de leurs dirigeants, ainsi que la présence d’une communauté cubaine largement anticastriste, même si cette dernière n’est pas si monolithique.",
-          "date": "Fri, 01 Jan 2027 12:23:07 +0100"
-        },
-        {
-          "source": "BBC News World",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "snippet": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-          "date": "Fri, 01 Jan 2027 10:41:37 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-          "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-          "date": "Fri, 01 Jan 2027 06:13:43 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
-          "snippet": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l",
-          "date": "Fri, 01 Jan 2027 13:12:54 GMT"
-        },
-        {
-          "source": "France 24",
-          "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-          "snippet": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
-          "date": "Fri, 01 Jan 2027 13:27:18 GMT"
+          "title": "Vivre au Canada, c’est profiter des grands espaces et subir l’éloignement",
+          "link": "https://www.courrierinternational.com/article/temoignages-vivre-au-canada-c-est-profiter-des-grands-espaces-et-subir-l-eloignement_273903",
+          "snippet": "L’une est à Montréal depuis février, l’autre vit en Colombie-Britannique depuis près de vingt ans. Dans sa série “Expat Tales”, le site néo-zélandais “Stuff” donne la parole à deux Néo-Zélandaises installées au Canada.",
+          "date": "Sat, 02 Jan 2027 11:45:06 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "La remise en cause de l’espace Schengen, un casse-tête pour les habitants de Schengen",
-          "link": "https://www.courrierinternational.com/article/reportage-la-remise-en-cause-de-l-espace-schengen-un-casse-tete-pour-les-habitants-de-schengen_286005",
-          "snippet": "La commune luxembourgeoise de Schengen, coincée entre l’Allemagne et la France, a donné son nom à l’accord de libre circulation au sein de l’Union européenne. Mais alors que plusieurs États ont rétabli les contrôles aux frontières, la situation tourne au calvaire pour ses habitants, raconte “The Iri",
-          "date": "Fri, 01 Jan 2027 15:17:08 +0100"
+          "title": "Au Kenya, Neremy vend ses poulets sur WhatsApp",
+          "link": "https://www.courrierinternational.com/article/agriculture-au-kenya-neremy-vend-ses-poulets-sur-whatsapp_285176",
+          "snippet": "Neremy Mboya ne peut plus se passer de son smartphone. Comme elle, des milliers d’agriculteurs kényans se servent d’outils numériques pour vendre, apprendre et partager leurs pratiques. Une transformation radicale qui modifie aussi bien le crédit que l’adaptation au climat et les inégalités de genre",
+          "date": "Sat, 02 Jan 2027 12:30:08 +0100"
         },
         {
           "source": "Courrier International",
-          "title": "Que s’est-il vraiment passé dans le ranch de Jeffrey Epstein au Nouveau-Mexique ?",
-          "link": "https://www.courrierinternational.com/article/enquete-que-s-est-il-vraiment-passe-dans-le-ranch-de-jeffrey-epstein-au-nouveau-mexique_241291_1",
-          "snippet": "Luxueuse et particulièrement isolée, l’immense propriété que détenait le criminel sexuel Jeffrey Epstein dans l’État du Nouveau-Mexique, aux États-Unis, fait enfin l’objet d’une enquête approfondie. Mais il est sans doute trop tard, souligne “The New York Times”.",
-          "date": "Fri, 01 Jan 2027 13:38:01 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
-          "snippet": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
-          "date": "Fri, 01 Jan 2027 13:54:47 GMT"
-        },
-        {
-          "source": "BBC News World",
-          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-          "date": "Fri, 01 Jan 2027 13:10:09 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "Les “weutiir”, les calèches de Dakar qui “résistent à la modernité”",
-          "link": "https://www.courrierinternational.com/article/senegal-les-weutiir-les-caleches-de-dakar-qui-resistent-a-la-modernite_293915",
-          "snippet": "Dans la région de Dakar, on les appelle les « weutiir », déformation wolof de « voiture ». Malgré la hausse du coût de la vie, ce transport hippomobile résiste face aux “taxis-clandos” et aux motos “Jakarta”. Entre héritage colonial, transmission familiale et projets de relocalisation, les cochers t",
-          "date": "Fri, 01 Jan 2027 13:09:13 +0100"
-        },
-        {
-          "source": "France 24",
-          "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
-          "snippet": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
-          "date": "Fri, 01 Jan 2027 13:24:19 GMT"
-        },
-        {
-          "source": "Courrier International",
-          "title": "J’ai pris un bain de forêt et redécouvert les bienfaits de la nature sur le bien-être mental",
-          "link": "https://www.courrierinternational.com/article/reportage-j-ai-pris-un-bain-de-foret-et-redecouvert-les-bienfaits-de-la-nature-sur-le-bien-etre-mental_286744",
-          "snippet": "En République tchèque, une reporter de l’hebdomadaire “Respekt” a fait l’expérience d’un bain de forêt dans les environs de Prague, en compagnie d’un sylvothérapeute. Loin d’être une expérience “new age”, cette immersion sensorielle a fait ses preuves dans la prévention ou le traitement de certains ",
-          "date": "Fri, 01 Jan 2027 14:21:11 +0100"
-        },
-        {
-          "source": "BBC News World",
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-          "snippet": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-          "date": "Fri, 01 Jan 2027 11:47:07 GMT"
+          "title": "Pourquoi avoir un plan B en amour, quand on a déjà un plan A ?",
+          "link": "https://www.courrierinternational.com/stories/love-etc-pourquoi-avoir-un-plan-b-en-amour-quand-on-a-deja-un-plan-a_253808_1",
+          "snippet": "À l’occasion d’une étude menée auprès de 1 279 Américains en couple, une personne interrogée sur six a avoué avoir une “solution de rechange”, à savoir une personne pour laquelle elle quitterait son conjoint actuel si celle-ci se montrait intéressée. La presse étrangère décrypte les raisons qui peuv",
+          "date": "Sat, 02 Jan 2027 12:01:05 +0100"
         }
       ]
     }
